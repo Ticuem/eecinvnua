@@ -511,7 +511,7 @@ window.SITE_DATA = {
      ------------------------------------------------------------------ */
   i18n: {
     "meta.title": { vi: "EEC – CLB Tiếng Anh Khoa Kinh tế và Quản lý · VNUA", en: "EEC – English Club, Faculty of Economics and Management · VNUA" },
-    "brand.sub": { vi: "CLB Tiếng Anh · Khoa KT&QL", en: "English Club · FEM · VNUA" },
+    "brand.sub": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý", en: "English Club · Faculty of Economics and Management" },
     "nav.about": { vi: "Giới thiệu", en: "About" },
     "nav.achievements": { vi: "Thành tích", en: "Achievements" },
     "nav.events": { vi: "Sự kiện", en: "Events" },
