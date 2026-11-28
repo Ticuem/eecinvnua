@@ -100,6 +100,11 @@ window.SITE_DATA = {
      ------------------------------------------------------------------ */
   achievements: [
     {
+      icon: "school", year: "2018 – nay", wide: true,
+      title: { vi: "10+ thành viên nhận học bổng mỗi kỳ", en: "10+ members on scholarships every semester" },
+      desc: { vi: "Từ 2018 đến nay, mỗi học kỳ có hơn 10 thành viên EEC nhận học bổng khuyến khích học tập – minh chứng cho tinh thần học tập nghiêm túc của các thế hệ EECers.", en: "Since 2018, more than 10 EEC members have earned academic merit scholarships every semester – proof of the serious study spirit of every EEC generation." }
+    },
+    {
       icon: "medal", year: "2019",
       title: { vi: "Giải Nhất Cặp đôi Kinh tế", en: "1st Prize – “Economics Couple”" },
       desc: { vi: "Thành viên Koemseang Boray (K62KTNNE) – đại diện duy nhất của EEC – giành giải Nhất cuộc thi Cặp đôi Kinh tế.", en: "Koemseang Boray (K62KTNNE), EEC's only contestant, won 1st prize at the “Economics Couple” contest." }
@@ -112,7 +117,7 @@ window.SITE_DATA = {
     {
       icon: "handshake", year: "2024 – 2026",
       title: { vi: "Đồng hành cùng ĐH Tasmania", en: "Partnering with the University of Tasmania" },
-      desc: { vi: "Chương trình UniGO 2025 và 2026 cùng giảng viên, sinh viên ĐH Tasmania (Úc), bên cạnh giao lưu với Đại sứ quán Argentina.", en: "The UniGO Programme 2025 and 2026 with University of Tasmania staff and students, plus an exchange with the Embassy of Argentina." }
+      desc: { vi: "Chương trình UniGO 2025 và 2026 cùng giảng viên, sinh viên ĐH Tasmania (Úc).", en: "The UniGO Programme 2025 and 2026 with University of Tasmania staff and students." }
     },
     {
       icon: "star", year: "2024 – 2025",

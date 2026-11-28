@@ -95,7 +95,7 @@
 
   function renderAchievements() {
     $("#achGrid").innerHTML = D.achievements.map(function (a, i) {
-      return '<article class="ach reveal" style="--d:' + ((i % 3) * 0.1) + 's"><div class="ach__top"><span class="ach__ic">' + icon(a.icon, 26) + '</span><span class="ach__year">' + esc(L(a.year)) + "</span></div><h3>" + esc(L(a.title)) + "</h3><p>" + esc(L(a.desc)) + "</p></article>";
+      return '<article class="ach reveal' + (a.wide ? " ach--wide" : "") + '" style="--d:' + ((i % 3) * 0.1) + 's"><div class="ach__top"><span class="ach__ic">' + icon(a.icon, 26) + '</span><span class="ach__year">' + esc(L(a.year)) + "</span></div><h3>" + esc(L(a.title)) + "</h3><p>" + esc(L(a.desc)) + "</p></article>";
     }).join("");
   }
 
