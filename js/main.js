@@ -47,7 +47,7 @@
   /* Điểm lấy nét (js/focus.js, tạo bởi tools/compute_focus.py): giữ mặt người/chủ thể khi ảnh bị cắt khung */
   var FOCUS = window.IMAGE_FOCUS || {};
   function focusStyle(src) {
-    var f = src && FOCUS[src];
+    var f = src && FOCUS[String(src).replace("/thumb/", "/")];
     return f ? ' style="object-position:' + f[0] + "% " + f[1] + '%"' : "";
   }
   function imgTag(src, seed, label, alt, extra) {
@@ -62,7 +62,13 @@
   }
 
   /* Ảnh lỗi/thiếu: ảnh sự kiện -> ảnh minh hoạ; logo/hero -> ẩn đi */
+  /* Ảnh thu nhỏ (tools/make_thumbs.py): dùng cho thẻ & dải ảnh nhỏ, nhẹ hơn ~5 lần */
+  function thumbOf(src) { return src ? String(src).replace(/\/([^\/]+\.jpg)$/i, "/thumb/$1") : src; }
+  function thumbTag(src, seed, label, alt, extra) {
+    return imgTag(thumbOf(src), seed, label, alt, (extra || "") + (src ? ' data-full="' + esc(src) + '"' : ""));
+  }
   function imgFail(img) {
+    if (img.dataset.full && img.getAttribute("src") !== img.dataset.full) { img.src = img.dataset.full; return; } // thiếu ảnh thu nhỏ -> dùng ảnh gốc
     if (img.dataset.ph) { if (img.getAttribute("src") !== img.dataset.ph) img.src = img.dataset.ph; }
     else if (img.hasAttribute("data-optional")) img.parentNode && img.parentNode.removeChild(img);
   }
@@ -134,7 +140,7 @@
       if (wide) cls += " ev--wide";
       // Ảnh đại diện trên thẻ: tối đa 3 ảnh
       var shown = all.slice(0, 3);
-      var imgs = shown.map(function (src, j) { return imgTag(src, x.i + j, "#" + n + " · " + (j + 1) + "/" + total, j === 0 ? title : ""); }).join("");
+      var imgs = shown.map(function (src, j) { return thumbTag(src, x.i + j, "#" + n + " · " + (j + 1) + "/" + total, j === 0 ? title : ""); }).join("");
       return '<button type="button" class="' + cls + '" style="--d:' + ((k % 3) * 0.1) + 's" data-ev="' + x.i + '">' +
         '<div class="ev__media" data-n="' + shown.length + '"><span class="ev__year">' + e.year + "</span>" + imgs + '<span class="ev__count">' + icon("image", 14) + esc(t("ev.photos").replace("{n}", total)) + "</span></div>" +
         '<div class="ev__body"><span class="ev__num">EVENT ' + n + '</span><h3 class="ev__title">' + esc(title) + '</h3><p class="ev__summary">' + esc(L(e.summary)) + '</p><span class="ev__more">' + esc(t("ev.view")) + icon("chev-r", 16) + "</span></div></button>";
@@ -449,7 +455,7 @@
       : "";
     var thumbs = total > 1
       ? '<div class="gal__thumbs">' + all.map(function (src, k) {
-          return '<button type="button" class="gal__thumb' + (k === j ? " is-active" : "") + '" data-img="' + k + '" aria-label="' + (k + 1) + "/" + total + '">' + imgTag(src, evState.i + k, "#" + n + " · " + (k + 1) + "/" + total, "") + "</button>";
+          return '<button type="button" class="gal__thumb' + (k === j ? " is-active" : "") + '" data-img="' + k + '" aria-label="' + (k + 1) + "/" + total + '">' + thumbTag(src, evState.i + k, "#" + n + " · " + (k + 1) + "/" + total, "") + "</button>";
         }).join("") + "</div>"
       : "";
     $("#evContent").innerHTML =

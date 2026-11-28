@@ -41,5 +41,6 @@ Kéo thả cả thư mục vào **Netlify Drop** (app.netlify.com/drop), hoặc 
 ## Thêm ảnh/sự kiện mới
 1. Nén ảnh: `python tools/optimize_images.py <thư-mục-ảnh-gốc>` → chép kết quả vào `images/events/<năm-tên-sự-kiện>/1.jpg, 2.jpg…`
 2. Thêm sự kiện vào **cuối** danh sách `events` trong `js/data.js` (số EVENT tự đánh từ cũ đến mới).
-3. Tính lại điểm lấy nét (giữ mặt người khi ảnh bị cắt khung):
+3. Tạo ảnh thu nhỏ cho thẻ sự kiện (web nhẹ trên điện thoại): `python tools/make_thumbs.py`
+4. Tính lại điểm lấy nét (giữ mặt người khi ảnh bị cắt khung):
    `pip install opencv-contrib-python-headless` rồi `python tools/compute_focus.py` → cập nhật `js/focus.js`.
