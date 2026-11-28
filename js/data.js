@@ -58,14 +58,14 @@ window.SITE_DATA = {
     story: {
       vi: [
         "EEC (Economics English Club) là câu lạc bộ tiếng Anh trực thuộc Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, thành lập ngày 18/01/2018.",
-        "Ngay năm đầu, EEC cùng các CLB trong Khoa tổ chức đêm hội Passion 2018 và có chuyến đi đầu tiên tới Bảo tàng Dân tộc học Việt Nam. Từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
-        "Những năm gần đây, EEC mở rộng giao lưu quốc tế qua chương trình trao đổi với Đại học Aoyama Gakuin (Nhật Bản), chương trình UniGO cùng Đại học Tasmania (Úc), cùng nhiều workshop và cuộc thi tiếng Anh.",
+        "Ngay từ năm đầu, EEC đã cùng các CLB trong Khoa tổ chức đêm hội Passion 2018 và có chuyến đi đầu tiên tới Bảo tàng Dân tộc học Việt Nam. Dưới sự dẫn dắt, định hướng của các thầy cô Khoa Kinh tế và Phát triển Nông thôn (nay là Khoa Kinh tế và Quản lý), từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
+        "Những năm gần đây, trong xu thế hội nhập quốc tế và nhờ sự kết nối của Khoa Kinh tế và Quản lý, EEC ngày càng mở rộng giao lưu qua nhiều chương trình tiếp đón và trao đổi: Chương trình Trao đổi Sinh viên với Đại học Aoyama Gakuin (Nhật Bản), chương trình UniGO cùng Đại học Tasmania (Úc), giao lưu với Đại học South Dakota (Mỹ) và sinh viên đến từ nhiều quốc gia khác.",
         "Với tinh thần “Together to the Best”, EEC đồng hành cùng sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
       ],
       en: [
         "EEC (Economics English Club) is an English club under the Faculty of Economics and Management, Vietnam National University of Agriculture, founded on January 18, 2018.",
-        "In its very first year, EEC co-hosted Passion 2018 with the faculty's clubs and took its first trip to the Vietnam Museum of Ethnology. From a small group, EEC has grown into a home for generations of English-loving students.",
-        "In recent years, EEC has expanded its international exchanges through the student exchange with Aoyama Gakuin University (Japan) and the UniGO programme with the University of Tasmania (Australia), alongside workshops and English contests.",
+        "In its very first year, EEC co-hosted Passion 2018 with the faculty's clubs and took its first trip to the Vietnam Museum of Ethnology. Guided by the lecturers of the Faculty of Economics and Rural Development (now the Faculty of Economics and Management), EEC grew from a small group into a home for generations of English-loving students.",
+        "In recent years, amid growing international integration and with the Faculty of Economics and Management's support, EEC has expanded its exchanges through many hosting and exchange programmes: the Student Exchange Programme with Aoyama Gakuin University (Japan), the UniGO programme with the University of Tasmania (Australia), exchanges with the University of South Dakota (USA) and students from many other countries.",
         "With the spirit of “Together to the Best”, EEC helps students use English with confidence and connect with the world."
       ]
     },
@@ -457,7 +457,7 @@ window.SITE_DATA = {
       year: 2026,
       title: { vi: "Trao đổi sinh viên cùng ĐH Aoyama Gakuin (lần 3)", en: "Aoyama Gakuin University Student Exchange (3rd)" },
       summary: { vi: "Từ 02 đến 09/03/2026, Khoa KT&QL tổ chức Chương trình Trao đổi Sinh viên lần thứ 3 với ĐH Aoyama Gakuin (Nhật Bản), đúng năm kỷ niệm 70 năm thành lập Học viện và 65 năm thành lập Khoa. Sinh viên hai trường cùng học tập, thực tế tại doanh nghiệp, khám phá Mộc Châu và Hà Nội.", en: "From March 2 to 9, 2026, the Faculty hosted the 3rd Student Exchange with Aoyama Gakuin University (Japan), in the year marking VNUA's 70th and the Faculty's 65th anniversaries. Students from both universities studied together, visited companies and explored Moc Chau and Hanoi." },
-      activities: { vi: ["Bài giảng về chính quyền địa phương, liên kết sản xuất, FDI Nhật Bản và di cư lao động", "Thực tế tại JETRO, TOTO Việt Nam và “làng di cư” Tân Kỳ (Hải Phòng)", "Khám phá Mộc Châu: các HTX nông nghiệp và trang trại bò sữa", "Viếng Lăng Bác, 6 bài thuyết trình tổng kết và tiệc chia tay"], en: ["Lectures on local government, contract farming, Japanese FDI and labour migration", "Visits to JETRO, TOTO Vietnam and a migrant village in Tan Ky (Hai Phong)", "Exploring Moc Chau: farm cooperatives and a dairy farm", "Ho Chi Minh Mausoleum, 6 final presentations and a farewell party"] },
+      activities: { vi: ["Bài giảng về chính quyền địa phương, liên kết sản xuất, FDI Nhật Bản và di cư lao động", "Thực tế tại JETRO, TOTO Việt Nam và “làng di cư” Tân Kỳ (Hải Phòng)", "Khám phá Mộc Châu 3 ngày 2 đêm: các HTX nông nghiệp và trang trại bò sữa", "Viếng Lăng Bác, 6 bài thuyết trình tổng kết và tiệc chia tay"], en: ["Lectures on local government, contract farming, Japanese FDI and labour migration", "Visits to JETRO, TOTO Vietnam and a migrant village in Tan Ky (Hai Phong)", "A 3-day, 2-night trip to Moc Chau: farm cooperatives and a dairy farm", "Ho Chi Minh Mausoleum, 6 final presentations and a farewell party"] },
       images: [
         "images/events/2026-aoyama-gakuin-3/1.jpg",
         "images/events/2026-aoyama-gakuin-3/2.jpg",
