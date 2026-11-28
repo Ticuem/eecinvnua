@@ -631,12 +631,6 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .modal__close:hover { transform: rotate(90deg); background: #fff; }
 .modal__panel--up { max-width: 880px; }
 .modal__panel--ev { max-width: 1040px; }
-.modal__panel--egg { max-width: 960px; background: var(--g950); }
-.egg { padding: 64px 16px 14px; } /* chừa chỗ cho nút X phía trên video */
-.egg__video { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #000; }
-.egg__video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.egg__link { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 700; color: rgba(255, 255, 255, .7); }
-.egg__link:hover { color: var(--gold); }
 
 /* Upcoming popup */
 .up { display: grid; grid-template-columns: .9fr 1.1fr; }
