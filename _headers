@@ -8,6 +8,16 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Cross-Origin-Opener-Policy: same-origin
 
-# Ảnh: cho trình duyệt lưu đệm 1 ngày để lần sau mở nhanh hơn
+# Trang, CSS, JS: luôn kiểm tra bản mới (cập nhật / đóng-mở web có hiệu lực ngay, không bị bản cũ lưu đệm)
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Ảnh: lưu đệm 1 giờ để mở nhanh hơn
 /images/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=3600
