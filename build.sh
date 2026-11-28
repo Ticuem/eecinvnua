@@ -19,6 +19,6 @@ if [ -f MAINTENANCE ]; then
   printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
   echo "⚠️  CHẾ ĐỘ TẠM ĐÓNG: dist/ chỉ có trang thông báo ($(find dist -type f | wc -l) file)."
 else
-  cp -r index.html 404.html _headers robots.txt css js images dist/
+  cp -r index.html 404.html _headers robots.txt sitemap.xml css js images dist/
   echo "Đã tạo dist/ với $(find dist -type f | wc -l) file."
 fi
