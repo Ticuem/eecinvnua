@@ -644,7 +644,11 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 }
 
 /* Event gallery popup */
-.gal { display: grid; grid-template-columns: 1.35fr 1fr; }
+.gal { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; }
+@media (min-width: 861px) {
+  .gal__viewer { position: sticky; top: 0; }
+  .gal { background: linear-gradient(to right, var(--g950) calc(100% * 1.35 / 2.35), #fff 0); }
+}
 .gal__viewer { background: var(--g950); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
 .gal__main { position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: #000; }
 /* Xem ảnh lớn: hiện TRỌN ảnh (không cắt), nền là chính ảnh đó làm mờ */

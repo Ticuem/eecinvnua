@@ -59,13 +59,13 @@ window.SITE_DATA = {
       vi: [
         "EEC (Economics English Club) là câu lạc bộ tiếng Anh trực thuộc Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, thành lập ngày 18/01/2018.",
         "Ngay năm đầu, EEC cùng các CLB trong Khoa tổ chức đêm hội Passion 2018 và có chuyến đi đầu tiên tới Bảo tàng Dân tộc học Việt Nam. Từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
-        "Những năm gần đây, EEC mở rộng giao lưu quốc tế cùng sinh viên Đại học Aoyama Gakuin (Nhật Bản), sinh viên Tasmania (Úc) và nhiều workshop, chương trình hội nhập.",
+        "Những năm gần đây, EEC mở rộng giao lưu quốc tế qua chương trình trao đổi với Đại học Aoyama Gakuin (Nhật Bản), chương trình UniGO cùng Đại học Tasmania (Úc), cùng nhiều workshop và cuộc thi tiếng Anh.",
         "Với tinh thần “Together to the Best”, EEC đồng hành cùng sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
       ],
       en: [
         "EEC (Economics English Club) is an English club under the Faculty of Economics and Management, Vietnam National University of Agriculture, founded on January 18, 2018.",
         "In its very first year, EEC co-hosted Passion 2018 with the faculty's clubs and took its first trip to the Vietnam Museum of Ethnology. From a small group, EEC has grown into a home for generations of English-loving students.",
-        "In recent years, EEC has expanded its international exchanges with students from Aoyama Gakuin University (Japan) and Tasmania (Australia), alongside workshops and integration programmes.",
+        "In recent years, EEC has expanded its international exchanges through the student exchange with Aoyama Gakuin University (Japan) and the UniGO programme with the University of Tasmania (Australia), alongside workshops and English contests.",
         "With the spirit of “Together to the Best”, EEC helps students use English with confidence and connect with the world."
       ]
     },
@@ -73,14 +73,14 @@ window.SITE_DATA = {
       { icon: "calendar", label: { vi: "Ngày thành lập", en: "Founded" }, value: { vi: "18/01/2018", en: "January 18, 2018" } },
       { icon: "building", label: { vi: "Trực thuộc", en: "Under" }, value: { vi: "Liên chi đoàn Khoa Kinh tế và Quản lý", en: "Youth Union of the Faculty of Economics and Management" } },
       { icon: "school", label: { vi: "Đơn vị", en: "Institution" }, value: { vi: "Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam", en: "Faculty of Economics and Management – Vietnam National University of Agriculture" } },
-      { icon: "pin", label: { vi: "Địa chỉ", en: "Address" }, value: { vi: "Trâu Quỳ, Gia Lâm, Hà Nội", en: "Trau Quy, Gia Lam, Hanoi" } },
+      { icon: "pin", label: { vi: "Địa chỉ", en: "Address" }, value: { vi: "Tòa nhà Bùi Huy Đáp, Học viện Nông nghiệp Việt Nam – 236 Ngô Xuân Quảng, xã Gia Lâm, Hà Nội", en: "Bui Huy Dap Building, Vietnam National University of Agriculture – 236 Ngo Xuan Quang, Gia Lam, Hanoi" } },
       { icon: "quote", label: { vi: "Khẩu hiệu", en: "Slogan" }, value: { vi: "Together to the Best", en: "Together to the Best" } }
     ],
     stats: [
       { value: "auto-years", suffix: "+", label: { vi: "Năm hoạt động", en: "Years active" } },
       { value: "auto-events", suffix: "", label: { vi: "Sự kiện tiêu biểu", en: "Signature events" } },
       { value: 8, suffix: "", label: { vi: "Thế hệ Ban chủ nhiệm", en: "Leadership generations" } },
-      { value: 3, suffix: "", label: { vi: "Mùa giao lưu cùng ĐH Aoyama Gakuin", en: "Exchange seasons with Aoyama Gakuin" } }
+      { value: 200, suffix: "+", label: { vi: "Thành viên qua nhiều thế hệ", en: "Members across generations" } }
     ],
     /* Các đời Chủ nhiệm (tên chính) & Phó chủ nhiệm (trong note) – sắp xếp từ cũ đến mới */
     leaders: [
@@ -110,14 +110,14 @@ window.SITE_DATA = {
       desc: { vi: "Đồng hành cùng chương trình giao lưu sinh viên với Đại học Aoyama Gakuin (Nhật Bản) trong 3 năm liên tiếp.", en: "Partnered in the student exchange programme with Aoyama Gakuin University (Japan) three years in a row." }
     },
     {
-      icon: "handshake", year: "2024 – 2025",
-      title: { vi: "Kết nối sinh viên quốc tế", en: "Connecting with international students" },
-      desc: { vi: "Giao lưu cùng sinh viên Tasmania (Úc) và tham gia Triển lãm Nghệ thuật Công nghệ Nông nghiệp Argentina.", en: "Met students from Tasmania (Australia) and joined the Argentine Agricultural Technology Art Exhibition." }
+      icon: "handshake", year: "2024 – 2026",
+      title: { vi: "Đồng hành cùng ĐH Tasmania", en: "Partnering with the University of Tasmania" },
+      desc: { vi: "Chương trình UniGO 2025 và 2026 cùng giảng viên, sinh viên ĐH Tasmania (Úc), bên cạnh giao lưu với Đại sứ quán Argentina.", en: "The UniGO Programme 2025 and 2026 with University of Tasmania staff and students, plus an exchange with the Embassy of Argentina." }
     },
     {
       icon: "star", year: "2024 – 2025",
       title: { vi: "Workshop cùng doanh nghiệp & SDGs", en: "Workshops with partners & on SDGs" },
-      desc: { vi: "Tổ chức AEON Workshop (2024) và SDGs Workshop về các Mục tiêu Phát triển Bền vững (2025).", en: "Hosted the AEON Workshop (2024) and an SDGs Workshop on the Sustainable Development Goals (2025)." }
+      desc: { vi: "AEON Workshop (2024), EUNOIA: SDGs Workshop và Orientation 2025 cùng diễn giả, doanh nghiệp và cựu thành viên.", en: "The AEON Workshop (2024), EUNOIA: SDGs Workshop and Orientation 2025 with speakers, companies and alumni." }
     },
     {
       icon: "users", year: "2018 – nay",
@@ -125,9 +125,9 @@ window.SITE_DATA = {
       desc: { vi: "Từ người sáng lập Lê Văn Dũng đến nay, mỗi thế hệ Ban chủ nhiệm đều tiếp nối và phát triển CLB.", en: "From founder Lê Văn Dũng to today, every leadership team has carried the club forward." }
     },
     {
-      icon: "trophy", year: "2018 – 2026",
-      title: { vi: "20 sự kiện tiêu biểu", en: "20 signature events" },
-      desc: { vi: "Từ Passion 2018 đến UniGO Program 2026: giao lưu văn hoá, workshop, định hướng thành viên và nhiều hơn nữa.", en: "From Passion 2018 to UniGO Program 2026: cultural exchanges, workshops, member orientations and more." }
+      icon: "trophy", year: "2024 – 2025",
+      title: { vi: "2 lần giải Ba Get Ready for English", en: "Two 3rd places at Get Ready for English" },
+      desc: { vi: "Đội THE STAR (2024) giành giải Ba và giải Nhất tiết mục tài năng; đội Baby Shark (2025) giành giải Ba chung cuộc.", en: "Team THE STAR (2024) took 3rd place and the best performance award; team Baby Shark (2025) took 3rd place overall." }
     }
   ],
 
@@ -203,9 +203,9 @@ window.SITE_DATA = {
     },
     {
       year: 2023,
-      title: { vi: "Cultural Exchange: Tết Khmer", en: "Cultural Exchange: Khmer New Year" },
-      summary: { vi: "Giao lưu văn hoá, cùng tìm hiểu Tết cổ truyền của người Khmer.", en: "A cultural exchange exploring the traditional Khmer New Year." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "Giao lưu văn hoá – Tết Khmer", en: "Cultural Exchange – Khmer New Year" },
+      summary: { vi: "Mừng Tết Khmer cùng sinh viên Campuchia và lưu học sinh tại KTX Lưu học sinh (16/04/2023).", en: "Celebrating Khmer New Year with Cambodian and international students at the international dormitory (April 16, 2023)." },
+      activities: { vi: ["Sinh viên Campuchia đón Tết cổ truyền ngay tại Học viện", "Sinh viên các nước trải nghiệm, tìm hiểu văn hoá Khmer", "Mở đầu chuỗi chương trình trao đổi văn hoá năm 2023"], en: ["Cambodian students celebrated their traditional New Year on campus", "Students from many countries experienced Khmer culture", "Kicked off the 2023 series of cultural exchanges"] },
       images: [
         "images/events/2023-tet-khmer/1.jpg",
         "images/events/2023-tet-khmer/2.jpg",
@@ -215,8 +215,8 @@ window.SITE_DATA = {
     {
       year: 2023,
       title: { vi: "Orientation 2023", en: "Orientation 2023" },
-      summary: { vi: "Buổi Orientation 2023 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2023 – welcoming and connecting EEC members." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      summary: { vi: "Buổi định hướng cho sinh viên mọi khoá, mọi khoa trong Học viện (30/11/2023).", en: "An orientation session for students of all years and faculties (November 30, 2023)." },
+      activities: { vi: ["4 diễn giả: TS. Lê Thị Thanh Loan, ThS. Vũ Thị Mỹ Huệ, chị Nguyễn Thị Ngọc Quỳnh, anh Nguyễn Đình Anh Duy", "Chia sẻ kinh nghiệm và định hướng học tập", "Tường lời chúc trong lễ bế mạc"], en: ["4 speakers: Dr. Le Thi Thanh Loan, M.Econ Vu Thi My Hue, Ms. Nguyen Thi Ngoc Quynh, Mr. Nguyen Dinh Anh Duy", "Practical advice and study direction", "A wishes wall at the closing ceremony"] },
       images: [
         "images/events/2023-orientation/1.jpg",
         "images/events/2023-orientation/2.jpg",
@@ -230,34 +230,9 @@ window.SITE_DATA = {
     },
     {
       year: 2024,
-      title: { vi: "Gặp gỡ sinh viên Tasmania", en: "Meeting Tasmania Students" },
-      summary: { vi: "Buổi gặp gỡ, giao lưu với sinh viên đến từ Tasmania (Úc).", en: "A meet-up and exchange with students from Tasmania, Australia." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
-      images: [
-        "images/events/2024-tasmania/1.jpg",
-        "images/events/2024-tasmania/2.jpg",
-        "images/events/2024-tasmania/3.jpg",
-        "images/events/2024-tasmania/4.jpg",
-        "images/events/2024-tasmania/5.jpg"
-      ]
-    },
-    {
-      year: 2024,
-      title: { vi: "Get Ready for English 2024", en: "Get Ready for English 2024" },
-      summary: { vi: "Sự kiện Get Ready for English 2024 của EEC.", en: "EEC's Get Ready for English 2024 event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
-      images: [
-        "images/events/2024-get-ready-for-english/1.jpg",
-        "images/events/2024-get-ready-for-english/2.jpg",
-        "images/events/2024-get-ready-for-english/3.jpg",
-        "images/events/2024-get-ready-for-english/4.jpg"
-      ]
-    },
-    {
-      year: 2024,
-      title: { vi: "Giao lưu văn hoá cùng ĐH Aoyama Gakuin (lần 1)", en: "Aoyama Gakuin University Cultural Exchange (1st)" },
-      summary: { vi: "Chương trình giao lưu văn hoá lần thứ nhất với sinh viên Đại học Aoyama Gakuin (Nhật Bản).", en: "The first cultural exchange programme with students of Aoyama Gakuin University (Japan)." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "Trao đổi sinh viên cùng ĐH Aoyama Gakuin (lần 1)", en: "Aoyama Gakuin University Student Exchange (1st)" },
+      summary: { vi: "Chương trình trao đổi sinh viên quốc tế giữa VNUA và ĐH Aoyama Gakuin, Nhật Bản (04–11/03/2024).", en: "The international student exchange between VNUA and Aoyama Gakuin University, Japan (March 4–11, 2024)." },
+      activities: { vi: ["Thành viên EEC cùng học tập và kết bạn với sinh viên Nhật Bản", "Cơ hội được Ban chủ nhiệm Khoa kết nối"], en: ["EEC members studied and made friends with Japanese students", "An opportunity made possible by the Faculty's leadership"] },
       images: [
         "images/events/2024-aoyama-gakuin/1.jpg",
         "images/events/2024-aoyama-gakuin/2.jpg",
@@ -272,9 +247,9 @@ window.SITE_DATA = {
     },
     {
       year: 2024,
-      title: { vi: "AEON Workshop", en: "AEON Workshop" },
-      summary: { vi: "Buổi workshop AEON do EEC tổ chức dành cho sinh viên.", en: "The AEON Workshop organised by EEC for students." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "AEON Workshop: Bí kíp chinh phục nhà tuyển dụng", en: "AEON Workshop: Winning Over Recruiters" },
+      summary: { vi: "Workshop kỹ năng ứng tuyển cùng đối tác AEON Vietnam, thu hút đông đảo sinh viên VNUA.", en: "A job-application skills workshop with partner AEON Vietnam, attended by many VNUA students." },
+      activities: { vi: ["Giao lưu với chuyên gia tuyển dụng AEON Vietnam", "Bí kíp ứng tuyển và phỏng vấn hiệu quả", "Quà tặng giá trị từ AEON Vietnam"], en: ["Meeting recruitment experts from AEON Vietnam", "Tips for effective applications and interviews", "Gifts from AEON Vietnam"] },
       images: [
         "images/events/2024-aeon-workshop/1.jpg",
         "images/events/2024-aeon-workshop/2.jpg",
@@ -289,10 +264,52 @@ window.SITE_DATA = {
       ]
     },
     {
+      year: 2024,
+      title: { vi: "Get Ready for English 2024", en: "Get Ready for English 2024" },
+      summary: { vi: "Đội THE STAR giành giải Ba chung cuộc và giải Nhất tiết mục tài năng.", en: "Team THE STAR won 3rd place overall and 1st prize for the most talented performance." },
+      activities: { vi: ["Thành viên: Bui Thi Thu Huong, Phan Minh Chau, Do Nguyen Minh Duc, Cao Tuan Minh, Nguyen Truong Xuan", "Giải Ba chung cuộc", "Giải Nhất tiết mục tài năng"], en: ["Members: Bui Thi Thu Huong, Phan Minh Chau, Do Nguyen Minh Duc, Cao Tuan Minh, Nguyen Truong Xuan", "3rd place overall", "1st prize – most talented performance"] },
+      images: [
+        "images/events/2024-get-ready-for-english/1.jpg",
+        "images/events/2024-get-ready-for-english/2.jpg",
+        "images/events/2024-get-ready-for-english/3.jpg",
+        "images/events/2024-get-ready-for-english/4.jpg"
+      ]
+    },
+    {
+      year: 2024,
+      title: { vi: "Gặp gỡ sinh viên ĐH Tasmania", en: "Meeting a University of Tasmania Student" },
+      summary: { vi: "Trò chuyện cùng anh Bharath Dinakaran – du học sinh Ấn Độ tại ĐH Tasmania, Úc (08/11).", en: "A talk with Bharath Dinakaran, an Indian student at the University of Tasmania, Australia (November 8)." },
+      activities: { vi: ["Nông nghiệp bền vững và vai trò của ruồi trong thụ phấn", "Q&A về khác biệt và tương đồng giữa các nền văn hoá"], en: ["Sustainable farming and the role of flies in pollination", "Q&A on cultural differences and similarities"] },
+      images: [
+        "images/events/2024-tasmania/1.jpg",
+        "images/events/2024-tasmania/2.jpg",
+        "images/events/2024-tasmania/3.jpg",
+        "images/events/2024-tasmania/4.jpg",
+        "images/events/2024-tasmania/5.jpg"
+      ]
+    },
+    {
       year: 2025,
-      title: { vi: "Giao lưu cùng ĐH Aoyama Gakuin (lần 2)", en: "Aoyama Gakuin University Student Exchange (2nd)" },
-      summary: { vi: "Chương trình giao lưu sinh viên lần thứ hai với Đại học Aoyama Gakuin (Nhật Bản).", en: "The second student exchange programme with Aoyama Gakuin University (Japan)." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      title: { vi: "UniGO Program 2025 – ĐH Tasmania", en: "UniGO Program 2025 – University of Tasmania" },
+      summary: { vi: "Hai ngày giao lưu cùng sinh viên ĐH Tasmania (UTAS, Úc), 14–15/01/2025.", en: "Two days with students from the University of Tasmania (UTAS, Australia), January 14–15, 2025." },
+      activities: { vi: ["Toạ đàm của TS. Nguyễn Hữu Nhuần về chuyển đổi số trong nông hộ nhỏ", "Tham quan vườn ong và khuôn viên VNUA", "Bóc bánh chưng, tìm hiểu Tết cổ truyền Việt Nam"], en: ["Talk by Dr. Nguyen Huu Nhuan on digital transformation for smallholders", "Visiting the VNUA bee farm and campus", "Unwrapping bánh chưng and learning about Vietnamese Tết"] },
+      images: [
+        "images/events/2025-unigo-program/1.jpg",
+        "images/events/2025-unigo-program/2.jpg",
+        "images/events/2025-unigo-program/3.jpg",
+        "images/events/2025-unigo-program/4.jpg",
+        "images/events/2025-unigo-program/5.jpg",
+        "images/events/2025-unigo-program/6.jpg",
+        "images/events/2025-unigo-program/7.jpg",
+        "images/events/2025-unigo-program/8.jpg",
+        "images/events/2025-unigo-program/9.jpg"
+      ]
+    },
+    {
+      year: 2025,
+      title: { vi: "Trao đổi sinh viên cùng ĐH Aoyama Gakuin (lần 2)", en: "Aoyama Gakuin University Student Exchange (2nd)" },
+      summary: { vi: "8 ngày trao đổi cùng sinh viên Nhật Bản: bài giảng chuyên đề, doanh nghiệp và thực địa nông thôn.", en: "Eight days with Japanese students: specialist lectures, company visits and rural field study." },
+      activities: { vi: ["Bài giảng của PGS.TS. Nguyễn Phượng Lê, GS. Fujita Koichi, TS. Lưu Văn Duy, TS. Lê Thị Thanh Loan", "Tham quan JICA, JETRO và nhà máy Canon", "Khảo sát nông thôn tại Bắc Ninh, Bắc Giang, Hải Dương", "Khám phá Hà Nội, báo cáo tổng kết và chia tay"], en: ["Lectures by Assoc. Prof. Nguyen Phuong Le, Prof. Fujita Koichi, Dr. Luu Van Duy, Dr. Le Thi Thanh Loan", "Visits to JICA, JETRO and the Canon factory", "Rural field study in Bac Ninh, Bac Giang and Hai Duong", "Exploring Hanoi, final reports and farewell"] },
       images: [
         "images/events/2025-aoyama-gakuin-2/1.jpg",
         "images/events/2025-aoyama-gakuin-2/2.jpg",
@@ -320,48 +337,9 @@ window.SITE_DATA = {
     },
     {
       year: 2025,
-      title: { vi: "Get Ready for English 2025", en: "Get Ready for English 2025" },
-      summary: { vi: "Sự kiện Get Ready for English 2025 của EEC.", en: "EEC's Get Ready for English 2025 event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
-      images: [
-        "images/events/2025-get-ready-for-english/1.jpg",
-        "images/events/2025-get-ready-for-english/2.jpg",
-        "images/events/2025-get-ready-for-english/3.jpg",
-        "images/events/2025-get-ready-for-english/4.jpg",
-        "images/events/2025-get-ready-for-english/5.jpg",
-        "images/events/2025-get-ready-for-english/6.jpg",
-        "images/events/2025-get-ready-for-english/7.jpg",
-        "images/events/2025-get-ready-for-english/8.jpg",
-        "images/events/2025-get-ready-for-english/9.jpg"
-      ]
-    },
-    {
-      year: 2025,
-      title: { vi: "Triển lãm Nghệ thuật Công nghệ Nông nghiệp Argentina", en: "The Argentine Agricultural Technology Art Exhibition" },
-      summary: { vi: "Triển lãm nghệ thuật về công nghệ nông nghiệp của Argentina.", en: "An art exhibition on Argentine agricultural technology." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
-      images: [
-        "images/events/2025-argentine-exhibition/1.jpg",
-        "images/events/2025-argentine-exhibition/2.jpg",
-        "images/events/2025-argentine-exhibition/3.jpg",
-        "images/events/2025-argentine-exhibition/4.jpg"
-      ]
-    },
-    {
-      year: 2025,
-      title: { vi: "Sinh viên 5 Tốt 2025", en: "Five-Merit Student 2025" },
-      summary: { vi: "Sinh viên 5 Tốt năm 2025.", en: "Five-Merit Student 2025." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
-      images: [
-        "images/events/2025-sinh-vien-5-tot/1.jpg",
-        "images/events/2025-sinh-vien-5-tot/2.jpg"
-      ]
-    },
-    {
-      year: 2025,
-      title: { vi: "SDGs Workshop", en: "SDGs Workshop" },
-      summary: { vi: "Workshop về các Mục tiêu Phát triển Bền vững (SDGs) của Liên Hợp Quốc.", en: "A workshop on the United Nations Sustainable Development Goals (SDGs)." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      title: { vi: "EUNOIA: SDGs Workshop", en: "EUNOIA: SDGs Workshop" },
+      summary: { vi: "Workshop về 17 Mục tiêu Phát triển Bền vững của Liên Hợp Quốc (17/05/2025).", en: "A workshop on the UN's 17 Sustainable Development Goals (May 17, 2025)." },
+      activities: { vi: ["Diễn giả: TS. Bùi Thị Lâm và anh Nguyễn Đình Anh Duy (nguyên Chủ nhiệm EEC)", "Phần trình bày của 4 đội thi", "Nâng cao nhận thức của sinh viên về SDGs"], en: ["Speakers: Dr. Bui Thi Lam and Nguyen Dinh Anh Duy (former EEC President)", "Presentations by 4 competing teams", "Raising students' awareness of the SDGs"] },
       images: [
         "images/events/2025-sdgs-workshop/1.jpg",
         "images/events/2025-sdgs-workshop/2.jpg",
@@ -388,9 +366,26 @@ window.SITE_DATA = {
     },
     {
       year: 2025,
+      title: { vi: "Get Ready for English 2025", en: "Get Ready for English 2025" },
+      summary: { vi: "Đội Baby Shark của EEC giành giải Ba chung cuộc.", en: "EEC's team Baby Shark won 3rd place overall." },
+      activities: { vi: ["Thành viên: Tran Dang Thanh, Nguyen Thi Minh Phuong, Vu Huu Tuan Minh, Nguyen Dinh Huy, Duong Thi Kim Ngan", "Ấn tượng với tinh thần đồng đội và phong cách trình bày cuốn hút"], en: ["Members: Tran Dang Thanh, Nguyen Thi Minh Phuong, Vu Huu Tuan Minh, Nguyen Dinh Huy, Duong Thi Kim Ngan", "Stood out for teamwork and an engaging presentation style"] },
+      images: [
+        "images/events/2025-get-ready-for-english/1.jpg",
+        "images/events/2025-get-ready-for-english/2.jpg",
+        "images/events/2025-get-ready-for-english/3.jpg",
+        "images/events/2025-get-ready-for-english/4.jpg",
+        "images/events/2025-get-ready-for-english/5.jpg",
+        "images/events/2025-get-ready-for-english/6.jpg",
+        "images/events/2025-get-ready-for-english/7.jpg",
+        "images/events/2025-get-ready-for-english/8.jpg",
+        "images/events/2025-get-ready-for-english/9.jpg"
+      ]
+    },
+    {
+      year: 2025,
       title: { vi: "Orientation 2025", en: "Orientation 2025" },
-      summary: { vi: "Buổi Orientation 2025 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2025 – welcoming and connecting EEC members." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      summary: { vi: "Định hướng học tiếng Anh cho sinh viên chương trình Chất lượng cao Khoa KT&QL (17/12/2025).", en: "English-learning orientation for the Faculty's high-quality programme students (December 17, 2025)." },
+      activities: { vi: ["Thầy Nguyễn Quốc Khánh (ODIN) chia sẻ hành trình đạt IELTS 8.0", "Anh Trần Đức Minh và anh Nguyễn Đình Anh Duy kể về học tập và du học Ireland", "Sinh viên viết lại hành trình học tập và đặt mục tiêu"], en: ["Mr. Nguyen Quoc Khanh (ODIN) on his journey to IELTS 8.0", "Alumni Tran Duc Minh and Nguyen Dinh Anh Duy on studying in Ireland", "Students mapped their learning journey and goals"] },
       images: [
         "images/events/2025-orientation/1.jpg",
         "images/events/2025-orientation/2.jpg",
@@ -405,26 +400,64 @@ window.SITE_DATA = {
     },
     {
       year: 2025,
-      title: { vi: "UniGO Program 2025", en: "UniGO Program 2025" },
-      summary: { vi: "Chương trình UniGO Program 2025 cùng EEC.", en: "The UniGO Program 2025 with EEC." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      title: { vi: "Triển lãm Tranh Công nghệ Nông nghiệp Argentina", en: "The Argentine Agricultural Technology Art Exhibition" },
+      summary: { vi: "Tham gia triển lãm do Đại sứ quán Argentina phối hợp cùng VNUA tổ chức (18/12/2025).", en: "Joined the exhibition hosted by the Embassy of Argentina and VNUA (December 18, 2025)." },
+      activities: { vi: ["Tìm hiểu thành tựu nông nghiệp và công nghệ sinh học của Argentina", "Giao lưu, chụp ảnh cùng Ngài Marcos Antonio Bednarski", "Thưởng thức bánh Empanadas truyền thống"], en: ["Argentina's achievements in agriculture and biotechnology", "Meeting H.E. Marcos Antonio Bednarski", "Tasting traditional empanadas"] },
       images: [
-        "images/events/2025-unigo-program/1.jpg",
-        "images/events/2025-unigo-program/2.jpg",
-        "images/events/2025-unigo-program/3.jpg",
-        "images/events/2025-unigo-program/4.jpg",
-        "images/events/2025-unigo-program/5.jpg",
-        "images/events/2025-unigo-program/6.jpg",
-        "images/events/2025-unigo-program/7.jpg",
-        "images/events/2025-unigo-program/8.jpg",
-        "images/events/2025-unigo-program/9.jpg"
+        "images/events/2025-argentine-exhibition/1.jpg",
+        "images/events/2025-argentine-exhibition/2.jpg",
+        "images/events/2025-argentine-exhibition/3.jpg",
+        "images/events/2025-argentine-exhibition/4.jpg"
+      ]
+    },
+    {
+      year: 2025,
+      title: { vi: "Sinh viên 5 Tốt 2025", en: "Five-Merit Students 2025" },
+      summary: { vi: "Ghi nhận nỗ lực bền bỉ của các thành viên EEC suốt năm 2025 trên hành trình rèn luyện toàn diện.", en: "Recognising EEC members' steady effort throughout 2025 to grow in every area." },
+      activities: { vi: ["Đạo đức tốt – Học tập tốt – Thể lực tốt – Tình nguyện tốt – Hội nhập tốt", "Thành quả từ sự cố gắng chung của cả tập thể EEC"], en: ["Good ethics, studies, health, volunteering and integration", "The result of the whole EEC team's effort"] },
+      images: [
+        "images/events/2025-sinh-vien-5-tot/1.jpg",
+        "images/events/2025-sinh-vien-5-tot/2.jpg"
       ]
     },
     {
       year: 2026,
-      title: { vi: "Giao lưu cùng ĐH Aoyama Gakuin (lần 3)", en: "Aoyama Gakuin University Student Exchange (3rd)" },
-      summary: { vi: "Chương trình giao lưu sinh viên lần thứ ba với Đại học Aoyama Gakuin (Nhật Bản), tháng 3/2026.", en: "The third student exchange programme with Aoyama Gakuin University (Japan), March 2026." },
-      activities: { vi: ["Cùng sinh viên Nhật Bản tham quan Lăng Chủ tịch Hồ Chí Minh (08/03/2026)"], en: ["Visited the Ho Chi Minh Mausoleum with Japanese students (March 8, 2026)"] },
+      title: { vi: "UniGO Program 2026 – ĐH Tasmania", en: "UniGO Program 2026 – University of Tasmania" },
+      summary: { vi: "Bốn ngày giao lưu học thuật và văn hoá cùng giảng viên, sinh viên ĐH Tasmania (13–16/01/2026).", en: "Four days of academic and cultural exchange with University of Tasmania staff and students (January 13–16, 2026)." },
+      activities: { vi: ["Hội thảo về hệ thống lương thực, thị trường nông nghiệp và chuỗi cung ứng", "Food Tour, trò chơi “Tam sao thất bản tiếng Việt”, nấu món Việt", "Thực địa HTX Quyết Thắng (Hưng Yên) và Ecopark", "Trò chơi dân gian, nhảy sạp và làm gốm Bát Tràng"], en: ["Seminar on food systems, agricultural markets and supply chains", "Food tour, a Vietnamese “telephone” game and cooking Vietnamese dishes", "Field visit to Quyet Thang Cooperative (Hung Yen) and Ecopark", "Folk games, bamboo dance and Bat Trang pottery"] },
+      images: [
+        "images/events/2026-unigo-program/1.jpg",
+        "images/events/2026-unigo-program/2.jpg",
+        "images/events/2026-unigo-program/3.jpg",
+        "images/events/2026-unigo-program/4.jpg",
+        "images/events/2026-unigo-program/5.jpg",
+        "images/events/2026-unigo-program/6.jpg",
+        "images/events/2026-unigo-program/7.jpg",
+        "images/events/2026-unigo-program/8.jpg",
+        "images/events/2026-unigo-program/9.jpg",
+        "images/events/2026-unigo-program/10.jpg",
+        "images/events/2026-unigo-program/11.jpg",
+        "images/events/2026-unigo-program/12.jpg",
+        "images/events/2026-unigo-program/13.jpg",
+        "images/events/2026-unigo-program/14.jpg",
+        "images/events/2026-unigo-program/15.jpg",
+        "images/events/2026-unigo-program/16.jpg",
+        "images/events/2026-unigo-program/17.jpg",
+        "images/events/2026-unigo-program/18.jpg",
+        "images/events/2026-unigo-program/19.jpg",
+        "images/events/2026-unigo-program/20.jpg",
+        "images/events/2026-unigo-program/21.jpg",
+        "images/events/2026-unigo-program/22.jpg",
+        "images/events/2026-unigo-program/23.jpg",
+        "images/events/2026-unigo-program/24.jpg",
+        "images/events/2026-unigo-program/25.jpg"
+      ]
+    },
+    {
+      year: 2026,
+      title: { vi: "Trao đổi sinh viên cùng ĐH Aoyama Gakuin (lần 3)", en: "Aoyama Gakuin University Student Exchange (3rd)" },
+      summary: { vi: "Năm thứ 3 của chương trình trao đổi với ĐH Aoyama Gakuin, Nhật Bản (02–09/03/2026).", en: "The third year of the exchange with Aoyama Gakuin University, Japan (March 2–9, 2026)." },
+      activities: { vi: ["Bài giảng về chính quyền địa phương, liên kết sản xuất, FDI Nhật Bản và di cư lao động", "Thực tế tại JETRO, TOTO Việt Nam và “làng di cư” Tân Kỳ (Hải Phòng)", "Khám phá Mộc Châu: các HTX nông nghiệp và trang trại bò sữa", "Viếng Lăng Bác, 6 bài thuyết trình tổng kết và tiệc chia tay"], en: ["Lectures on local government, contract farming, Japanese FDI and labour migration", "Visits to JETRO, TOTO Vietnam and a migrant village in Tan Ky (Hai Phong)", "Exploring Moc Chau: farm cooperatives and a dairy farm", "Ho Chi Minh Mausoleum, 6 final presentations and a farewell party"] },
       images: [
         "images/events/2026-aoyama-gakuin-3/1.jpg",
         "images/events/2026-aoyama-gakuin-3/2.jpg",
@@ -456,39 +489,6 @@ window.SITE_DATA = {
         "images/events/2026-aoyama-gakuin-3/28.jpg",
         "images/events/2026-aoyama-gakuin-3/29.jpg",
         "images/events/2026-aoyama-gakuin-3/30.jpg"
-      ]
-    },
-    {
-      year: 2026,
-      title: { vi: "UniGO Program 2026", en: "UniGO Program 2026" },
-      summary: { vi: "Chương trình UniGO Program 2026 cùng EEC.", en: "The UniGO Program 2026 with EEC." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
-      images: [
-        "images/events/2026-unigo-program/1.jpg",
-        "images/events/2026-unigo-program/2.jpg",
-        "images/events/2026-unigo-program/3.jpg",
-        "images/events/2026-unigo-program/4.jpg",
-        "images/events/2026-unigo-program/5.jpg",
-        "images/events/2026-unigo-program/6.jpg",
-        "images/events/2026-unigo-program/7.jpg",
-        "images/events/2026-unigo-program/8.jpg",
-        "images/events/2026-unigo-program/9.jpg",
-        "images/events/2026-unigo-program/10.jpg",
-        "images/events/2026-unigo-program/11.jpg",
-        "images/events/2026-unigo-program/12.jpg",
-        "images/events/2026-unigo-program/13.jpg",
-        "images/events/2026-unigo-program/14.jpg",
-        "images/events/2026-unigo-program/15.jpg",
-        "images/events/2026-unigo-program/16.jpg",
-        "images/events/2026-unigo-program/17.jpg",
-        "images/events/2026-unigo-program/18.jpg",
-        "images/events/2026-unigo-program/19.jpg",
-        "images/events/2026-unigo-program/20.jpg",
-        "images/events/2026-unigo-program/21.jpg",
-        "images/events/2026-unigo-program/22.jpg",
-        "images/events/2026-unigo-program/23.jpg",
-        "images/events/2026-unigo-program/24.jpg",
-        "images/events/2026-unigo-program/25.jpg"
       ]
     }
   ],
@@ -560,7 +560,7 @@ window.SITE_DATA = {
     "ft.fb": { vi: "Trang chủ Facebook", en: "Facebook Page" },
     "ft.msg": { vi: "Liên hệ Messenger", en: "Chat on Messenger" },
     "ft.ig": { vi: "Instagram", en: "Instagram" },
-    "ft.address": { vi: "Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, Trâu Quỳ, Gia Lâm, Hà Nội", en: "Faculty of Economics and Management, VNUA, Trau Quy, Gia Lam, Hanoi" },
+    "ft.address": { vi: "Tòa nhà Bùi Huy Đáp, Học viện Nông nghiệp Việt Nam – 236 Ngô Xuân Quảng, xã Gia Lâm, Hà Nội", en: "Bui Huy Dap Building, Vietnam National University of Agriculture – 236 Ngo Xuan Quang, Gia Lam, Hanoi" },
     "ft.rights": { vi: "Bản quyền thuộc về EEC – CLB Tiếng Anh Khoa Kinh tế và Quản lý.", en: "All rights reserved by EEC – English Club, Faculty of Economics and Management." },
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "close": { vi: "Đóng", en: "Close" }
