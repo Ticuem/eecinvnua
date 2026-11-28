@@ -309,9 +309,7 @@ window.SITE_DATA = {
         "images/events/2025-aoyama-gakuin-2/19.jpg",
         "images/events/2025-aoyama-gakuin-2/20.jpg",
         "images/events/2025-aoyama-gakuin-2/21.jpg",
-        "images/events/2025-aoyama-gakuin-2/22.jpg",
-        "images/events/2025-aoyama-gakuin-2/23.jpg",
-        "images/events/2025-aoyama-gakuin-2/24.jpg"
+        "images/events/2025-aoyama-gakuin-2/22.jpg"
       ]
     },
     {
