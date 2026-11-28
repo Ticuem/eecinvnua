@@ -88,7 +88,7 @@ window.SITE_DATA = {
       { term: "2020 – 2022", name: "Nguyễn Thị Thu Huyền", note: { vi: "Phó CN: Nguyễn Thị Linh, Hoàng Linh Anh", en: "Vice Presidents: Nguyễn Thị Linh, Hoàng Linh Anh" } },
       { term: "2022 – 2023", name: "Nguyễn Đình Anh Duy", note: { vi: "Phó CN: Hoàng Hồng Nhung", en: "Vice President: Hoàng Hồng Nhung" } },
       { term: "2023 – 2024", name: "Vũ Việt Trung", note: { vi: "Phó CN: Bùi Thị Thu Hường, Nguyễn Văn Phú", en: "Vice Presidents: Bùi Thị Thu Hường, Nguyễn Văn Phú" } },
-      { term: "2024 – 2025", name: "Nguyễn Minh Chinh", note: { vi: "Phó CN: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt", en: "Vice Presidents: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt" } },
+      { term: "2024 – 2025", name: "Nguyễn Minh Chính", note: { vi: "Phó CN: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt", en: "Vice Presidents: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt" } },
       { term: "2025 – 2026", name: "Nguyễn Trường Xuan", note: { vi: "Đương nhiệm · Phó CN: Dương Thị Kim Ngân, Trần Đức Duy", en: "Current · Vice Presidents: Dương Thị Kim Ngân, Trần Đức Duy" } }
     ]
   },
