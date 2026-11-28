@@ -37,3 +37,9 @@ Nên nén ảnh (~1600px, < 400KB) để web tải nhanh.
 
 ## Đưa lên mạng (miễn phí)
 Kéo thả cả thư mục vào **Netlify Drop** (app.netlify.com/drop), hoặc dùng GitHub Pages / Vercel.
+
+## Thêm ảnh/sự kiện mới
+1. Nén ảnh: `python tools/optimize_images.py <thư-mục-ảnh-gốc>` → chép kết quả vào `images/events/<năm-tên-sự-kiện>/1.jpg, 2.jpg…`
+2. Thêm sự kiện vào **cuối** danh sách `events` trong `js/data.js` (số EVENT tự đánh từ cũ đến mới).
+3. Tính lại điểm lấy nét (giữ mặt người khi ảnh bị cắt khung):
+   `pip install opencv-contrib-python-headless` rồi `python tools/compute_focus.py` → cập nhật `js/focus.js`.

@@ -129,29 +129,122 @@ window.SITE_DATA = {
   ],
 
   /* ------------------------------------------------------------------
-     5. SỰ KIỆN ĐÃ TỔ CHỨC (mới nhất ở trên)
+     5. SỰ KIỆN ĐÃ TỔ CHỨC (cũ nhất ở trên → mới nhất ở dưới; số EVENT đánh theo thứ tự này)
      - Mỗi sự kiện có thể có BAO NHIÊU ẢNH CŨNG ĐƯỢC.
        Thẻ ngoài trang hiện vài ảnh đại diện, bấm vào để xem cả bộ.
      - Ảnh đặt trong images/events/<tên-thư-mục>/1.jpg, 2.jpg, ...
      - activities: các hoạt động đã làm (để trống thì ẩn mục này)
      ------------------------------------------------------------------ */
   events: [
+    // Thêm sự kiện mới vào CUỐI danh sách
     {
-      year: 2024,
-      title: { vi: "AEON Workshop", en: "AEON Workshop" },
-      summary: { vi: "Buổi workshop AEON do EEC tổ chức dành cho sinh viên.", en: "The AEON Workshop organised by EEC for students." },
+      year: 2018,
+      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
+      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
       activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
       images: [
-        "images/events/2024-aeon-workshop/1.jpg",
-        "images/events/2024-aeon-workshop/2.jpg",
-        "images/events/2024-aeon-workshop/3.jpg",
-        "images/events/2024-aeon-workshop/4.jpg",
-        "images/events/2024-aeon-workshop/5.jpg",
-        "images/events/2024-aeon-workshop/6.jpg",
-        "images/events/2024-aeon-workshop/7.jpg",
-        "images/events/2024-aeon-workshop/8.jpg",
-        "images/events/2024-aeon-workshop/9.jpg",
-        "images/events/2024-aeon-workshop/10.jpg"
+        "images/events/2018-trip/1.jpg",
+        "images/events/2018-trip/2.jpg",
+        "images/events/2018-trip/3.jpg",
+        "images/events/2018-trip/4.jpg"
+      ]
+    },
+    {
+      year: 2018,
+      title: { vi: "Passion 2018", en: "Passion 2018" },
+      summary: { vi: "Sự kiện Passion 2018 của EEC.", en: "EEC's Passion 2018 event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2018-passion/1.jpg",
+        "images/events/2018-passion/2.jpg",
+        "images/events/2018-passion/3.jpg",
+        "images/events/2018-passion/4.jpg",
+        "images/events/2018-passion/5.jpg",
+        "images/events/2018-passion/6.jpg"
+      ]
+    },
+    {
+      year: 2019,
+      title: { vi: "Cặp đôi Kinh tế", en: "Economics Couple" },
+      summary: { vi: "Sự kiện Cặp đôi Kinh tế năm 2019.", en: "The 2019 “Economics Couple” event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2019-cap-doi-kinh-te/1.jpg"
+      ]
+    },
+    {
+      year: 2019,
+      title: { vi: "Sinh nhật CLB", en: "Club Birthday" },
+      summary: { vi: "Kỷ niệm sinh nhật CLB Tiếng Anh EEC.", en: "Celebrating the EEC English Club's birthday." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2019-sinh-nhat/1.jpg",
+        "images/events/2019-sinh-nhat/2.jpg"
+      ]
+    },
+    {
+      year: 2020,
+      title: { vi: "Noel 2020", en: "Christmas 2020" },
+      summary: { vi: "Đêm hội Giáng sinh 2020 của EEC.", en: "EEC's Christmas celebration in 2020." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2020-noel/1.jpg",
+        "images/events/2020-noel/2.jpg",
+        "images/events/2020-noel/3.jpg",
+        "images/events/2020-noel/4.jpg",
+        "images/events/2020-noel/5.jpg"
+      ]
+    },
+    {
+      year: 2023,
+      title: { vi: "Cultural Exchange: Tết Khmer", en: "Cultural Exchange: Khmer New Year" },
+      summary: { vi: "Giao lưu văn hoá, cùng tìm hiểu Tết cổ truyền của người Khmer.", en: "A cultural exchange exploring the traditional Khmer New Year." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2023-tet-khmer/1.jpg",
+        "images/events/2023-tet-khmer/2.jpg",
+        "images/events/2023-tet-khmer/3.jpg"
+      ]
+    },
+    {
+      year: 2023,
+      title: { vi: "Orientation 2023", en: "Orientation 2023" },
+      summary: { vi: "Buổi Orientation 2023 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2023 – welcoming and connecting EEC members." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2023-orientation/1.jpg",
+        "images/events/2023-orientation/2.jpg",
+        "images/events/2023-orientation/3.jpg",
+        "images/events/2023-orientation/4.jpg",
+        "images/events/2023-orientation/5.jpg",
+        "images/events/2023-orientation/6.jpg",
+        "images/events/2023-orientation/7.jpg",
+        "images/events/2023-orientation/8.jpg"
+      ]
+    },
+    {
+      year: 2024,
+      title: { vi: "Gặp gỡ sinh viên Tasmania", en: "Meeting Tasmania Students" },
+      summary: { vi: "Buổi gặp gỡ, giao lưu với sinh viên đến từ Tasmania (Úc).", en: "A meet-up and exchange with students from Tasmania, Australia." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-tasmania/1.jpg",
+        "images/events/2024-tasmania/2.jpg",
+        "images/events/2024-tasmania/3.jpg",
+        "images/events/2024-tasmania/4.jpg",
+        "images/events/2024-tasmania/5.jpg"
+      ]
+    },
+    {
+      year: 2024,
+      title: { vi: "Get Ready for English 2024", en: "Get Ready for English 2024" },
+      summary: { vi: "Sự kiện Get Ready for English 2024 của EEC.", en: "EEC's Get Ready for English 2024 event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-get-ready-for-english/1.jpg",
+        "images/events/2024-get-ready-for-english/2.jpg",
+        "images/events/2024-get-ready-for-english/3.jpg",
+        "images/events/2024-get-ready-for-english/4.jpg"
       ]
     },
     {
@@ -173,112 +266,224 @@ window.SITE_DATA = {
     },
     {
       year: 2024,
-      title: { vi: "Get Ready for English 2024", en: "Get Ready for English 2024" },
-      summary: { vi: "Sự kiện Get Ready for English 2024 của EEC.", en: "EEC's Get Ready for English 2024 event." },
+      title: { vi: "AEON Workshop", en: "AEON Workshop" },
+      summary: { vi: "Buổi workshop AEON do EEC tổ chức dành cho sinh viên.", en: "The AEON Workshop organised by EEC for students." },
       activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
       images: [
-        "images/events/2024-get-ready-for-english/1.jpg",
-        "images/events/2024-get-ready-for-english/2.jpg",
-        "images/events/2024-get-ready-for-english/3.jpg",
-        "images/events/2024-get-ready-for-english/4.jpg"
+        "images/events/2024-aeon-workshop/1.jpg",
+        "images/events/2024-aeon-workshop/2.jpg",
+        "images/events/2024-aeon-workshop/3.jpg",
+        "images/events/2024-aeon-workshop/4.jpg",
+        "images/events/2024-aeon-workshop/5.jpg",
+        "images/events/2024-aeon-workshop/6.jpg",
+        "images/events/2024-aeon-workshop/7.jpg",
+        "images/events/2024-aeon-workshop/8.jpg",
+        "images/events/2024-aeon-workshop/9.jpg",
+        "images/events/2024-aeon-workshop/10.jpg"
       ]
     },
     {
-      year: 2024,
-      title: { vi: "Gặp gỡ sinh viên Tasmania", en: "Meeting Tasmania Students" },
-      summary: { vi: "Buổi gặp gỡ, giao lưu với sinh viên đến từ Tasmania (Úc).", en: "A meet-up and exchange with students from Tasmania, Australia." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "Giao lưu cùng ĐH Aoyama Gakuin (lần 2)", en: "Aoyama Gakuin University Student Exchange (2nd)" },
+      summary: { vi: "Chương trình giao lưu sinh viên lần thứ hai với Đại học Aoyama Gakuin (Nhật Bản).", en: "The second student exchange programme with Aoyama Gakuin University (Japan)." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2024-tasmania/1.jpg",
-        "images/events/2024-tasmania/2.jpg",
-        "images/events/2024-tasmania/3.jpg",
-        "images/events/2024-tasmania/4.jpg",
-        "images/events/2024-tasmania/5.jpg"
+        "images/events/2025-aoyama-gakuin-2/1.jpg",
+        "images/events/2025-aoyama-gakuin-2/2.jpg",
+        "images/events/2025-aoyama-gakuin-2/3.jpg",
+        "images/events/2025-aoyama-gakuin-2/4.jpg",
+        "images/events/2025-aoyama-gakuin-2/5.jpg",
+        "images/events/2025-aoyama-gakuin-2/6.jpg",
+        "images/events/2025-aoyama-gakuin-2/7.jpg",
+        "images/events/2025-aoyama-gakuin-2/8.jpg",
+        "images/events/2025-aoyama-gakuin-2/9.jpg",
+        "images/events/2025-aoyama-gakuin-2/10.jpg",
+        "images/events/2025-aoyama-gakuin-2/11.jpg",
+        "images/events/2025-aoyama-gakuin-2/12.jpg",
+        "images/events/2025-aoyama-gakuin-2/13.jpg",
+        "images/events/2025-aoyama-gakuin-2/14.jpg",
+        "images/events/2025-aoyama-gakuin-2/15.jpg",
+        "images/events/2025-aoyama-gakuin-2/16.jpg",
+        "images/events/2025-aoyama-gakuin-2/17.jpg",
+        "images/events/2025-aoyama-gakuin-2/18.jpg",
+        "images/events/2025-aoyama-gakuin-2/19.jpg",
+        "images/events/2025-aoyama-gakuin-2/20.jpg",
+        "images/events/2025-aoyama-gakuin-2/21.jpg",
+        "images/events/2025-aoyama-gakuin-2/22.jpg",
+        "images/events/2025-aoyama-gakuin-2/23.jpg",
+        "images/events/2025-aoyama-gakuin-2/24.jpg"
       ]
     },
     {
-      year: 2023,
-      title: { vi: "Orientation 2023", en: "Orientation 2023" },
-      summary: { vi: "Buổi Orientation 2023 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2023 – welcoming and connecting EEC members." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "Get Ready for English 2025", en: "Get Ready for English 2025" },
+      summary: { vi: "Sự kiện Get Ready for English 2025 của EEC.", en: "EEC's Get Ready for English 2025 event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2023-orientation/1.jpg",
-        "images/events/2023-orientation/2.jpg",
-        "images/events/2023-orientation/3.jpg",
-        "images/events/2023-orientation/4.jpg",
-        "images/events/2023-orientation/5.jpg",
-        "images/events/2023-orientation/6.jpg",
-        "images/events/2023-orientation/7.jpg",
-        "images/events/2023-orientation/8.jpg"
+        "images/events/2025-get-ready-for-english/1.jpg",
+        "images/events/2025-get-ready-for-english/2.jpg",
+        "images/events/2025-get-ready-for-english/3.jpg",
+        "images/events/2025-get-ready-for-english/4.jpg",
+        "images/events/2025-get-ready-for-english/5.jpg",
+        "images/events/2025-get-ready-for-english/6.jpg",
+        "images/events/2025-get-ready-for-english/7.jpg",
+        "images/events/2025-get-ready-for-english/8.jpg",
+        "images/events/2025-get-ready-for-english/9.jpg"
       ]
     },
     {
-      year: 2023,
-      title: { vi: "Cultural Exchange: Tết Khmer", en: "Cultural Exchange: Khmer New Year" },
-      summary: { vi: "Giao lưu văn hoá, cùng tìm hiểu Tết cổ truyền của người Khmer.", en: "A cultural exchange exploring the traditional Khmer New Year." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "Triển lãm Nghệ thuật Công nghệ Nông nghiệp Argentina", en: "The Argentine Agricultural Technology Art Exhibition" },
+      summary: { vi: "Triển lãm nghệ thuật về công nghệ nông nghiệp của Argentina.", en: "An art exhibition on Argentine agricultural technology." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2023-tet-khmer/1.jpg",
-        "images/events/2023-tet-khmer/2.jpg",
-        "images/events/2023-tet-khmer/3.jpg"
+        "images/events/2025-argentine-exhibition/1.jpg",
+        "images/events/2025-argentine-exhibition/2.jpg",
+        "images/events/2025-argentine-exhibition/3.jpg",
+        "images/events/2025-argentine-exhibition/4.jpg"
       ]
     },
     {
-      year: 2020,
-      title: { vi: "Noel 2020", en: "Christmas 2020" },
-      summary: { vi: "Đêm hội Giáng sinh 2020 của EEC.", en: "EEC's Christmas celebration in 2020." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "Sinh viên 5 Tốt 2025", en: "Five-Merit Student 2025" },
+      summary: { vi: "Sinh viên 5 Tốt năm 2025.", en: "Five-Merit Student 2025." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2020-noel/1.jpg",
-        "images/events/2020-noel/2.jpg",
-        "images/events/2020-noel/3.jpg",
-        "images/events/2020-noel/4.jpg",
-        "images/events/2020-noel/5.jpg"
+        "images/events/2025-sinh-vien-5-tot/1.jpg",
+        "images/events/2025-sinh-vien-5-tot/2.jpg"
       ]
     },
     {
-      year: 2019,
-      title: { vi: "Sinh nhật CLB", en: "Club Birthday" },
-      summary: { vi: "Kỷ niệm sinh nhật CLB Tiếng Anh EEC.", en: "Celebrating the EEC English Club's birthday." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "SDGs Workshop", en: "SDGs Workshop" },
+      summary: { vi: "Workshop về các Mục tiêu Phát triển Bền vững (SDGs) của Liên Hợp Quốc.", en: "A workshop on the United Nations Sustainable Development Goals (SDGs)." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2019-sinh-nhat/1.jpg",
-        "images/events/2019-sinh-nhat/2.jpg"
+        "images/events/2025-sdgs-workshop/1.jpg",
+        "images/events/2025-sdgs-workshop/2.jpg",
+        "images/events/2025-sdgs-workshop/3.jpg",
+        "images/events/2025-sdgs-workshop/4.jpg",
+        "images/events/2025-sdgs-workshop/5.jpg",
+        "images/events/2025-sdgs-workshop/6.jpg",
+        "images/events/2025-sdgs-workshop/7.jpg",
+        "images/events/2025-sdgs-workshop/8.jpg",
+        "images/events/2025-sdgs-workshop/9.jpg",
+        "images/events/2025-sdgs-workshop/10.jpg",
+        "images/events/2025-sdgs-workshop/11.jpg",
+        "images/events/2025-sdgs-workshop/12.jpg",
+        "images/events/2025-sdgs-workshop/13.jpg",
+        "images/events/2025-sdgs-workshop/14.jpg",
+        "images/events/2025-sdgs-workshop/15.jpg",
+        "images/events/2025-sdgs-workshop/16.jpg",
+        "images/events/2025-sdgs-workshop/17.jpg",
+        "images/events/2025-sdgs-workshop/18.jpg",
+        "images/events/2025-sdgs-workshop/19.jpg",
+        "images/events/2025-sdgs-workshop/20.jpg",
+        "images/events/2025-sdgs-workshop/21.jpg"
       ]
     },
     {
-      year: 2019,
-      title: { vi: "Cặp đôi Kinh tế", en: "Economics Couple" },
-      summary: { vi: "Sự kiện Cặp đôi Kinh tế năm 2019.", en: "The 2019 “Economics Couple” event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "Orientation 2025", en: "Orientation 2025" },
+      summary: { vi: "Buổi Orientation 2025 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2025 – welcoming and connecting EEC members." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2019-cap-doi-kinh-te/1.jpg"
+        "images/events/2025-orientation/1.jpg",
+        "images/events/2025-orientation/2.jpg",
+        "images/events/2025-orientation/3.jpg",
+        "images/events/2025-orientation/4.jpg",
+        "images/events/2025-orientation/5.jpg",
+        "images/events/2025-orientation/6.jpg",
+        "images/events/2025-orientation/7.jpg",
+        "images/events/2025-orientation/8.jpg",
+        "images/events/2025-orientation/9.jpg"
       ]
     },
     {
-      year: 2018,
-      title: { vi: "Passion 2018", en: "Passion 2018" },
-      summary: { vi: "Sự kiện Passion 2018 của EEC.", en: "EEC's Passion 2018 event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2025,
+      title: { vi: "UniGO Program 2025", en: "UniGO Program 2025" },
+      summary: { vi: "Chương trình UniGO Program 2025 cùng EEC.", en: "The UniGO Program 2025 with EEC." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2018-passion/1.jpg",
-        "images/events/2018-passion/2.jpg",
-        "images/events/2018-passion/3.jpg",
-        "images/events/2018-passion/4.jpg",
-        "images/events/2018-passion/5.jpg",
-        "images/events/2018-passion/6.jpg"
+        "images/events/2025-unigo-program/1.jpg",
+        "images/events/2025-unigo-program/2.jpg",
+        "images/events/2025-unigo-program/3.jpg",
+        "images/events/2025-unigo-program/4.jpg",
+        "images/events/2025-unigo-program/5.jpg",
+        "images/events/2025-unigo-program/6.jpg",
+        "images/events/2025-unigo-program/7.jpg",
+        "images/events/2025-unigo-program/8.jpg",
+        "images/events/2025-unigo-program/9.jpg"
       ]
     },
     {
-      year: 2018,
-      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
-      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      year: 2026,
+      title: { vi: "Giao lưu cùng ĐH Aoyama Gakuin (lần 3)", en: "Aoyama Gakuin University Student Exchange (3rd)" },
+      summary: { vi: "Chương trình giao lưu sinh viên lần thứ ba với Đại học Aoyama Gakuin (Nhật Bản).", en: "The third student exchange programme with Aoyama Gakuin University (Japan)." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
       images: [
-        "images/events/2018-trip/1.jpg",
-        "images/events/2018-trip/2.jpg",
-        "images/events/2018-trip/3.jpg",
-        "images/events/2018-trip/4.jpg"
+        "images/events/2026-aoyama-gakuin-3/1.jpg",
+        "images/events/2026-aoyama-gakuin-3/2.jpg",
+        "images/events/2026-aoyama-gakuin-3/3.jpg",
+        "images/events/2026-aoyama-gakuin-3/4.jpg",
+        "images/events/2026-aoyama-gakuin-3/5.jpg",
+        "images/events/2026-aoyama-gakuin-3/6.jpg",
+        "images/events/2026-aoyama-gakuin-3/7.jpg",
+        "images/events/2026-aoyama-gakuin-3/8.jpg",
+        "images/events/2026-aoyama-gakuin-3/9.jpg",
+        "images/events/2026-aoyama-gakuin-3/10.jpg",
+        "images/events/2026-aoyama-gakuin-3/11.jpg",
+        "images/events/2026-aoyama-gakuin-3/12.jpg",
+        "images/events/2026-aoyama-gakuin-3/13.jpg",
+        "images/events/2026-aoyama-gakuin-3/14.jpg",
+        "images/events/2026-aoyama-gakuin-3/15.jpg",
+        "images/events/2026-aoyama-gakuin-3/16.jpg",
+        "images/events/2026-aoyama-gakuin-3/17.jpg",
+        "images/events/2026-aoyama-gakuin-3/18.jpg",
+        "images/events/2026-aoyama-gakuin-3/19.jpg",
+        "images/events/2026-aoyama-gakuin-3/20.jpg",
+        "images/events/2026-aoyama-gakuin-3/21.jpg",
+        "images/events/2026-aoyama-gakuin-3/22.jpg",
+        "images/events/2026-aoyama-gakuin-3/23.jpg",
+        "images/events/2026-aoyama-gakuin-3/24.jpg",
+        "images/events/2026-aoyama-gakuin-3/25.jpg",
+        "images/events/2026-aoyama-gakuin-3/26.jpg",
+        "images/events/2026-aoyama-gakuin-3/27.jpg",
+        "images/events/2026-aoyama-gakuin-3/28.jpg",
+        "images/events/2026-aoyama-gakuin-3/29.jpg"
+      ]
+    },
+    {
+      year: 2026,
+      title: { vi: "UniGO Program 2026", en: "UniGO Program 2026" },
+      summary: { vi: "Chương trình UniGO Program 2026 cùng EEC.", en: "The UniGO Program 2026 with EEC." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      images: [
+        "images/events/2026-unigo-program/1.jpg",
+        "images/events/2026-unigo-program/2.jpg",
+        "images/events/2026-unigo-program/3.jpg",
+        "images/events/2026-unigo-program/4.jpg",
+        "images/events/2026-unigo-program/5.jpg",
+        "images/events/2026-unigo-program/6.jpg",
+        "images/events/2026-unigo-program/7.jpg",
+        "images/events/2026-unigo-program/8.jpg",
+        "images/events/2026-unigo-program/9.jpg",
+        "images/events/2026-unigo-program/10.jpg",
+        "images/events/2026-unigo-program/11.jpg",
+        "images/events/2026-unigo-program/12.jpg",
+        "images/events/2026-unigo-program/13.jpg",
+        "images/events/2026-unigo-program/14.jpg",
+        "images/events/2026-unigo-program/15.jpg",
+        "images/events/2026-unigo-program/16.jpg",
+        "images/events/2026-unigo-program/17.jpg",
+        "images/events/2026-unigo-program/18.jpg",
+        "images/events/2026-unigo-program/19.jpg",
+        "images/events/2026-unigo-program/20.jpg",
+        "images/events/2026-unigo-program/21.jpg",
+        "images/events/2026-unigo-program/22.jpg",
+        "images/events/2026-unigo-program/23.jpg",
+        "images/events/2026-unigo-program/24.jpg",
+        "images/events/2026-unigo-program/25.jpg"
       ]
     }
   ],

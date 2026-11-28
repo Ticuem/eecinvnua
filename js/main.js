@@ -44,9 +44,15 @@
       "<text x='400' y='375' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='#fff' opacity='.9'>" + label + "</text></svg>";
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
+  /* Điểm lấy nét (js/focus.js, tạo bởi tools/compute_focus.py): giữ mặt người/chủ thể khi ảnh bị cắt khung */
+  var FOCUS = window.IMAGE_FOCUS || {};
+  function focusStyle(src) {
+    var f = src && FOCUS[src];
+    return f ? ' style="object-position:' + f[0] + "% " + f[1] + '%"' : "";
+  }
   function imgTag(src, seed, label, alt, extra) {
     var ph = placeholder(seed, label);
-    return '<img src="' + esc(src || ph) + '" data-ph="' + ph + '" alt="' + esc(alt || "") + '" loading="lazy" ' + (extra || "") + ">";
+    return '<img src="' + esc(src || ph) + '" data-ph="' + ph + '" alt="' + esc(alt || "") + '" loading="lazy"' + focusStyle(src) + " " + (extra || "") + ">";
   }
 
   /* Danh sách ảnh của 1 sự kiện (luôn có ít nhất 1 ảnh để hiển thị) */
@@ -96,7 +102,7 @@
   function renderFilters() {
     var years = [];
     D.events.forEach(function (e) { if (years.indexOf(e.year) < 0) years.push(e.year); });
-    years.sort(function (a, b) { return b - a; });
+    years.sort(function (a, b) { return a - b; });
     var items = [{ k: "all", label: t("ev.all"), n: D.events.length }].concat(years.map(function (y) {
       return { k: String(y), label: y, n: D.events.filter(function (e) { return e.year === y; }).length };
     }));
@@ -433,13 +439,16 @@
         }).join("") + "</div>"
       : "";
     $("#evContent").innerHTML =
-      '<div class="gal__viewer"><div class="gal__main">' + imgTag(all[j], evState.i + j, "#" + n + " · " + (j + 1) + "/" + total, L(e.title) + " – " + (j + 1), fade ? 'class="fade"' : "") +
+      '<div class="gal__viewer"><div class="gal__main"' + bgStyle(all[j]) + ">" + imgTag(all[j], evState.i + j, "#" + n + " · " + (j + 1) + "/" + total, L(e.title) + " – " + (j + 1), fade ? 'class="fade"' : "") +
         nav + '<span class="gal__counter">' + (j + 1) + " / " + total + "</span></div>" + thumbs + "</div>" +
       '<div class="gal__info"><span class="gal__year">' + e.year + '</span><h3 id="evTitle">' + esc(L(e.title)) + "</h3><p>" + esc(L(e.summary)) + "</p>" +
         (acts.length ? "<h4>" + esc(t("ev.did")) + '</h4><ul class="did">' + acts.map(function (a, k) {
           return '<li style="--d:' + (0.1 + k * 0.08) + 's"><span class="ic">' + icon("check", 14) + "</span><span>" + esc(a) + "</span></li>";
         }).join("") + "</ul>" : "") + "</div>";
   }
+  // url() trong biến CSS bị tính theo vị trí file CSS -> dùng đường dẫn tuyệt đối
+  function absUrl(src) { try { return new URL(src, document.baseURI).href; } catch (e) { return src; } }
+  function bgStyle(src) { return src ? " style=\"--bg:url('" + esc(absUrl(src)) + "')\"" : ""; }
   function galGo(dir) {
     var total = imgList(D.events[evState.i]).length;
     if (total < 2) return;
@@ -454,6 +463,7 @@
     var wrap = document.createElement("div");
     wrap.innerHTML = imgTag(all[j], evState.i + j, "#" + n + " · " + (j + 1) + "/" + total, L(e.title) + " – " + (j + 1), 'class="fade"');
     main.replaceChild(wrap.firstChild, old);
+    if (all[j]) main.style.setProperty("--bg", 'url("' + absUrl(all[j]) + '")');
     $(".gal__counter", main).textContent = (j + 1) + " / " + total;
     $$(".gal__thumb", evModal).forEach(function (b, k) {
       b.classList.toggle("is-active", k === j);
