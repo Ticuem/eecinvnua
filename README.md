@@ -59,4 +59,8 @@ Quên bước 3–4 web vẫn chạy, chỉ là nặng hơn / cắt khung kém �
   trong `_headers`, nếu không trình duyệt sẽ chặn đoạn script đó.
 - Email được lưu dạng `["tên", "tên-miền"]` trong `data.js` để bot quét thư rác không đọc được.
 
+## Tạm đóng / mở lại web
+- **Đóng:** tạo file `MAINTENANCE` (nội dung tuỳ ý) ở thư mục gốc rồi đẩy lên GitHub → mọi người chỉ thấy trang thông báo `maintenance.html`.
+- **Mở lại:** xoá file `MAINTENANCE` rồi đẩy lên GitHub → web trở lại nguyên vẹn sau ~20 giây.
+
 Xem thử trên máy: mở `index.html`, hoặc trong VS Code cài extension **Live Server** → *Open with Live Server*.
