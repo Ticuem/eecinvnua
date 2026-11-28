@@ -75,7 +75,8 @@
   function renderStats() {
     var A = D.about;
     $("#stats").innerHTML = A.stats.map(function (s, i) {
-      var val = s.value === "auto-years" ? Math.max(1, new Date().getFullYear() - A.foundedYear) : s.value;
+      var val = s.value === "auto-years" ? Math.max(1, new Date().getFullYear() - A.foundedYear)
+        : s.value === "auto-events" ? D.events.length : s.value;
       return '<div class="stat reveal" style="--d:' + (i * 0.08) + 's"><div class="stat__num"><span data-count="' + val + '">0</span><em>' + esc(s.suffix) + '</em></div><div class="stat__label">' + esc(L(s.label)) + "</div></div>";
     }).join("");
   }

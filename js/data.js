@@ -17,9 +17,9 @@ window.SITE_DATA = {
      ------------------------------------------------------------------ */
   social: {
     facebook: "https://www.facebook.com/eecinvnua",
-    messenger: "https://m.me/eecinvnua",
-    instagram: "https://www.instagram.com/eecinvnua", // ⚠️ kiểm tra lại đúng tài khoản Instagram
-    email: "" // ví dụ: "eec.vnua@gmail.com" – để trống thì sẽ ẩn
+    messenger: "https://www.facebook.com/messages/t/565743097110690",
+    instagram: "https://www.instagram.com/vnua.eec/",
+    email: "vnua.eec@gmail.com" // để trống thì sẽ ẩn
   },
 
   /* ------------------------------------------------------------------
@@ -53,41 +53,44 @@ window.SITE_DATA = {
      3. GIỚI THIỆU (ABOUT US)
      ------------------------------------------------------------------ */
   about: {
-    foundedYear: 2017,          // dùng để tính "số năm hoạt động"
-    foundedDate: { vi: "15/03/2017", en: "March 15, 2017" },
+    foundedYear: 2018,          // dùng để tính "số năm hoạt động"
+    foundedDate: { vi: "18/01/2018", en: "January 18, 2018" },
     story: {
       vi: [
-        "CLB Tiếng Anh Khoa Kinh tế và Quản lý (EEC) được thành lập với mong muốn tạo ra một môi trường thân thiện, năng động để sinh viên rèn luyện tiếng Anh và kỹ năng mềm ngay tại giảng đường.",
-        "Khởi đầu chỉ với một nhóm nhỏ những sinh viên yêu thích tiếng Anh, đến nay EEC đã trở thành ngôi nhà chung của hàng trăm thành viên qua nhiều thế hệ, với các hoạt động sinh hoạt định kỳ, cuộc thi học thuật, workshop và hoạt động thiện nguyện.",
-        "Với tinh thần “Speak up – Stand out”, EEC luôn đồng hành cùng sinh viên trên hành trình tự tin hội nhập."
+        "EEC (Economics English Club) là câu lạc bộ tiếng Anh trực thuộc Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, thành lập ngày 18/01/2018.",
+        "Ngay năm đầu, EEC cùng các CLB trong Khoa tổ chức đêm hội Passion 2018 và có chuyến đi đầu tiên tới Bảo tàng Dân tộc học Việt Nam. Từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
+        "Những năm gần đây, EEC mở rộng giao lưu quốc tế cùng sinh viên Đại học Aoyama Gakuin (Nhật Bản), sinh viên Tasmania (Úc) và nhiều workshop, chương trình hội nhập.",
+        "Với tinh thần “Together to the Best”, EEC đồng hành cùng sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
       ],
       en: [
-        "The English Club of the Faculty of Economics and Management (EEC) was founded to create a friendly, dynamic environment where students can practise English and soft skills right on campus.",
-        "Starting with a small group of English lovers, EEC has grown into a home for hundreds of members across many generations, with regular meetups, academic contests, workshops and volunteer projects.",
-        "With the spirit of “Speak up – Stand out”, EEC walks alongside students on their journey to confident global integration."
+        "EEC (Economics English Club) is an English club under the Faculty of Economics and Management, Vietnam National University of Agriculture, founded on January 18, 2018.",
+        "In its very first year, EEC co-hosted Passion 2018 with the faculty's clubs and took its first trip to the Vietnam Museum of Ethnology. From a small group, EEC has grown into a home for generations of English-loving students.",
+        "In recent years, EEC has expanded its international exchanges with students from Aoyama Gakuin University (Japan) and Tasmania (Australia), alongside workshops and integration programmes.",
+        "With the spirit of “Together to the Best”, EEC helps students use English with confidence and connect with the world."
       ]
     },
     facts: [
-      { icon: "calendar", label: { vi: "Ngày thành lập", en: "Founded" }, value: { vi: "15/03/2017", en: "March 15, 2017" } },
+      { icon: "calendar", label: { vi: "Ngày thành lập", en: "Founded" }, value: { vi: "18/01/2018", en: "January 18, 2018" } },
       { icon: "building", label: { vi: "Trực thuộc", en: "Under" }, value: { vi: "Liên chi đoàn Khoa Kinh tế và Quản lý", en: "Youth Union of the Faculty of Economics and Management" } },
       { icon: "school", label: { vi: "Đơn vị", en: "Institution" }, value: { vi: "Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam", en: "Faculty of Economics and Management – Vietnam National University of Agriculture" } },
       { icon: "pin", label: { vi: "Địa chỉ", en: "Address" }, value: { vi: "Trâu Quỳ, Gia Lâm, Hà Nội", en: "Trau Quy, Gia Lam, Hanoi" } },
-      { icon: "quote", label: { vi: "Khẩu hiệu", en: "Slogan" }, value: { vi: "Speak up – Stand out", en: "Speak up – Stand out" } }
+      { icon: "quote", label: { vi: "Khẩu hiệu", en: "Slogan" }, value: { vi: "Together to the Best", en: "Together to the Best" } }
     ],
     stats: [
       { value: "auto-years", suffix: "+", label: { vi: "Năm hoạt động", en: "Years active" } },
-      { value: 500, suffix: "+", label: { vi: "Thành viên qua các thế hệ", en: "Members over the years" } },
-      { value: 60, suffix: "+", label: { vi: "Sự kiện đã tổ chức", en: "Events organized" } },
-      { value: 12, suffix: "", label: { vi: "Giải thưởng & khen thưởng", en: "Awards & honours" } }
+      { value: "auto-events", suffix: "", label: { vi: "Sự kiện tiêu biểu", en: "Signature events" } },
+      { value: 8, suffix: "", label: { vi: "Thế hệ Ban chủ nhiệm", en: "Leadership generations" } },
+      { value: 3, suffix: "", label: { vi: "Mùa giao lưu cùng ĐH Aoyama Gakuin", en: "Exchange seasons with Aoyama Gakuin" } }
     ],
-    /* Các đời Chủ nhiệm – sắp xếp từ cũ đến mới */
+    /* Các đời Chủ nhiệm (tên chính) & Phó chủ nhiệm (trong note) – sắp xếp từ cũ đến mới */
     leaders: [
-      { term: "2017 – 2018", name: "Nguyễn Văn A", note: { vi: "Chủ nhiệm sáng lập · K59", en: "Founding President · K59" } },
-      { term: "2018 – 2019", name: "Trần Thị B", note: { vi: "K60 · Kinh tế", en: "K60 · Economics" } },
-      { term: "2019 – 2021", name: "Lê Văn C", note: { vi: "K61 · Quản trị kinh doanh", en: "K61 · Business Administration" } },
-      { term: "2021 – 2022", name: "Phạm Thị D", note: { vi: "K63 · Kinh tế nông nghiệp", en: "K63 · Agricultural Economics" } },
-      { term: "2022 – 2024", name: "Hoàng Văn E", note: { vi: "K65 · Kinh tế đầu tư", en: "K65 · Investment Economics" } },
-      { term: "2024 – nay", name: "Vũ Thị F", note: { vi: "Chủ nhiệm đương nhiệm · K67", en: "Current President · K67" } }
+      { term: "2018 – 2019", name: "Lê Văn Dũng", note: { vi: "Chủ nhiệm sáng lập", en: "Founding President" } },
+      { term: "2019 – 2020", name: "Tạ Quốc Anh", note: { vi: "Phó CN: Nguyễn Thu Bình", en: "Vice President: Nguyễn Thu Bình" } },
+      { term: "2020 – 2022", name: "Nguyễn Thị Thu Huyền", note: { vi: "Phó CN: Nguyễn Thị Linh, Hoàng Linh Anh", en: "Vice Presidents: Nguyễn Thị Linh, Hoàng Linh Anh" } },
+      { term: "2022 – 2023", name: "Nguyễn Đình Anh Duy", note: { vi: "Phó CN: Hoàng Hồng Nhung", en: "Vice President: Hoàng Hồng Nhung" } },
+      { term: "2023 – 2024", name: "Vũ Việt Trung", note: { vi: "Phó CN: Bùi Thị Thu Hường, Nguyễn Văn Phú", en: "Vice Presidents: Bùi Thị Thu Hường, Nguyễn Văn Phú" } },
+      { term: "2024 – 2025", name: "Nguyễn Minh Chinh", note: { vi: "Phó CN: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt", en: "Vice Presidents: Bùi Thị Bích Ngọc, Đỗ Tiến Đạt" } },
+      { term: "2025 – 2026", name: "Nguyễn Trường Xuan", note: { vi: "Đương nhiệm · Phó CN: Dương Thị Kim Ngân, Trần Đức Duy", en: "Current · Vice Presidents: Dương Thị Kim Ngân, Trần Đức Duy" } }
     ]
   },
 
@@ -97,34 +100,34 @@ window.SITE_DATA = {
      ------------------------------------------------------------------ */
   achievements: [
     {
-      icon: "trophy", year: "2024",
-      title: { vi: "CLB học thuật tiêu biểu", en: "Outstanding Academic Club" },
-      desc: { vi: "Được Học viện Nông nghiệp Việt Nam khen thưởng vì những đóng góp cho phong trào học thuật sinh viên.", en: "Honoured by VNUA for contributions to the student academic movement." }
+      icon: "medal", year: "2019",
+      title: { vi: "Giải Nhất Cặp đôi Kinh tế", en: "1st Prize – “Economics Couple”" },
+      desc: { vi: "Thành viên Koemseang Boray (K62KTNNE) – đại diện duy nhất của EEC – giành giải Nhất cuộc thi Cặp đôi Kinh tế.", en: "Koemseang Boray (K62KTNNE), EEC's only contestant, won 1st prize at the “Economics Couple” contest." }
     },
     {
-      icon: "medal", year: "2023",
-      title: { vi: "Giải Nhất Olympic Tiếng Anh", en: "1st Prize – English Olympiad" },
-      desc: { vi: "Thành viên CLB đạt giải Nhất cuộc thi Olympic Tiếng Anh cấp Học viện.", en: "Club members won 1st prize at the university-level English Olympiad." }
+      icon: "globe", year: "2024 – 2026",
+      title: { vi: "3 mùa giao lưu cùng Aoyama Gakuin", en: "3 exchange seasons with Aoyama Gakuin" },
+      desc: { vi: "Đồng hành cùng chương trình giao lưu sinh viên với Đại học Aoyama Gakuin (Nhật Bản) trong 3 năm liên tiếp.", en: "Partnered in the student exchange programme with Aoyama Gakuin University (Japan) three years in a row." }
     },
     {
-      icon: "star", year: "2023",
-      title: { vi: "Bằng khen Đoàn Thanh niên", en: "Youth Union Certificate of Merit" },
-      desc: { vi: "Ghi nhận thành tích xuất sắc trong công tác Đoàn và phong trào thanh niên.", en: "Recognised for excellent work in Youth Union activities." }
+      icon: "handshake", year: "2024 – 2025",
+      title: { vi: "Kết nối sinh viên quốc tế", en: "Connecting with international students" },
+      desc: { vi: "Giao lưu cùng sinh viên Tasmania (Úc) và tham gia Triển lãm Nghệ thuật Công nghệ Nông nghiệp Argentina.", en: "Met students from Tasmania (Australia) and joined the Argentine Agricultural Technology Art Exhibition." }
     },
     {
-      icon: "users", year: "2017 – nay",
-      title: { vi: "500+ thành viên", en: "500+ members" },
-      desc: { vi: "Hơn 500 sinh viên đã sinh hoạt và trưởng thành cùng EEC qua các thế hệ.", en: "More than 500 students have grown with EEC across generations." }
+      icon: "star", year: "2024 – 2025",
+      title: { vi: "Workshop cùng doanh nghiệp & SDGs", en: "Workshops with partners & on SDGs" },
+      desc: { vi: "Tổ chức AEON Workshop (2024) và SDGs Workshop về các Mục tiêu Phát triển Bền vững (2025).", en: "Hosted the AEON Workshop (2024) and an SDGs Workshop on the Sustainable Development Goals (2025)." }
     },
     {
-      icon: "handshake", year: "2022",
-      title: { vi: "Đối tác đồng hành", en: "Trusted partnerships" },
-      desc: { vi: "Hợp tác cùng các trung tâm Anh ngữ và doanh nghiệp tổ chức workshop, học bổng cho sinh viên.", en: "Partnering with language centres and companies for workshops and scholarships." }
+      icon: "users", year: "2018 – nay",
+      title: { vi: "8 thế hệ Ban chủ nhiệm", en: "8 leadership generations" },
+      desc: { vi: "Từ người sáng lập Lê Văn Dũng đến nay, mỗi thế hệ Ban chủ nhiệm đều tiếp nối và phát triển CLB.", en: "From founder Lê Văn Dũng to today, every leadership team has carried the club forward." }
     },
     {
-      icon: "globe", year: "2025",
-      title: { vi: "Giao lưu quốc tế", en: "International exchange" },
-      desc: { vi: "Tổ chức giao lưu văn hoá với sinh viên quốc tế đang học tập tại Học viện.", en: "Hosted cultural exchanges with international students at VNUA." }
+      icon: "trophy", year: "2018 – 2026",
+      title: { vi: "20 sự kiện tiêu biểu", en: "20 signature events" },
+      desc: { vi: "Từ Passion 2018 đến UniGO Program 2026: giao lưu văn hoá, workshop, định hướng thành viên và nhiều hơn nữa.", en: "From Passion 2018 to UniGO Program 2026: cultural exchanges, workshops, member orientations and more." }
     }
   ],
 
@@ -140,8 +143,8 @@ window.SITE_DATA = {
     {
       year: 2018,
       title: { vi: "Passion 2018", en: "Passion 2018" },
-      summary: { vi: "Sự kiện Passion 2018 của EEC.", en: "EEC's Passion 2018 event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      summary: { vi: "Đêm prom đầu tiên của khối CLB Khoa Kinh tế & PTNT – dấu mốc mở đầu hành trình của EEC.", en: "The first prom night of the faculty's clubs – the milestone that began EEC's journey." },
+      activities: { vi: ["Đêm tiệc prom cùng các CLB trong Khoa", "Bình chọn King & Queen của đêm hội", "Gắn kết thành viên EEC từ những ngày đầu"], en: ["A prom night with the faculty's clubs", "Crowning the night's King & Queen", "Bonding EEC members from day one"] },
       images: [
         "images/events/2018-passion/1.jpg",
         "images/events/2018-passion/2.jpg",
@@ -153,9 +156,9 @@ window.SITE_DATA = {
     },
     {
       year: 2018,
-      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
-      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "Chuyến đi đầu tiên của EEC", en: "EEC's 1st Trip" },
+      summary: { vi: "Chuyến đi đầu tiên của EEC tới Bảo tàng Dân tộc học Việt Nam.", en: "EEC's first trip, to the Vietnam Museum of Ethnology." },
+      activities: { vi: ["Tìm hiểu văn hoá các dân tộc Việt Nam", "Thuyết trình bằng tiếng Anh về điều mỗi người ấn tượng"], en: ["Learning about Vietnam's ethnic cultures", "English presentations on what impressed each member"] },
       images: [
         "images/events/2018-trip/1.jpg",
         "images/events/2018-trip/2.jpg",
@@ -165,18 +168,21 @@ window.SITE_DATA = {
     },
     {
       year: 2019,
-      title: { vi: "Cặp đôi Kinh tế", en: "Economics Couple" },
-      summary: { vi: "Sự kiện Cặp đôi Kinh tế năm 2019.", en: "The 2019 “Economics Couple” event." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "Cặp đôi Kinh tế", en: "Economics Couple Contest" },
+      summary: { vi: "Đại diện duy nhất của EEC – Koemseang Boray (K62KTNNE) – giành giải Nhất cuộc thi.", en: "EEC's only contestant, Koemseang Boray (K62KTNNE), won 1st prize." },
+      activities: { vi: ["Giải Nhất cuộc thi Cặp đôi Kinh tế", "Koemseang Boray – Kinh tế Nông nghiệp, sau học thạc sĩ tại Chiang Mai University"], en: ["1st prize at the Economics Couple contest", "Koemseang Boray – Agricultural Economics, later a master's student at Chiang Mai University"] },
       images: [
-        "images/events/2019-cap-doi-kinh-te/1.jpg"
+        "images/events/2019-cap-doi-kinh-te/1.jpg",
+        "images/events/2019-cap-doi-kinh-te/2.jpg",
+        "images/events/2019-cap-doi-kinh-te/3.jpg",
+        "images/events/2019-cap-doi-kinh-te/4.jpg"
       ]
     },
     {
       year: 2019,
-      title: { vi: "Sinh nhật CLB", en: "Club Birthday" },
-      summary: { vi: "Kỷ niệm sinh nhật CLB Tiếng Anh EEC.", en: "Celebrating the EEC English Club's birthday." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "Sinh nhật 1 tuổi EEC", en: "EEC's 1st Birthday" },
+      summary: { vi: "Gặp mặt đầu năm và mừng sinh nhật 1 tuổi của CLB (17/01/2019).", en: "New Year gathering and the club's 1st birthday (January 17, 2019)." },
+      activities: { vi: ["Sự góp mặt của anh Lê Văn Dũng – Chủ nhiệm sáng lập", "Văn nghệ và trò chơi giữa các thành viên", "Tri ân Nhà trường, Khoa và thầy cô đã đồng hành"], en: ["Founding president Lê Văn Dũng joined the celebration", "Performances and games among members", "Thanks to the university, faculty and teachers for their support"] },
       images: [
         "images/events/2019-sinh-nhat/1.jpg",
         "images/events/2019-sinh-nhat/2.jpg"
@@ -184,9 +190,9 @@ window.SITE_DATA = {
     },
     {
       year: 2020,
-      title: { vi: "Noel 2020", en: "Christmas 2020" },
-      summary: { vi: "Đêm hội Giáng sinh 2020 của EEC.", en: "EEC's Christmas celebration in 2020." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      title: { vi: "XMAS PRO x EEC", en: "XMAS PRO x EEC" },
+      summary: { vi: "Buổi sinh hoạt Giáng sinh ấm áp của đại gia đình EEC.", en: "A cosy Christmas gathering of the EEC family." },
+      activities: { vi: ["Cây thông, bánh kẹo và trò chơi Giáng sinh", "Âm nhạc và giao lưu giữa các thành viên"], en: ["Christmas tree, sweets and games", "Music and time together"] },
       images: [
         "images/events/2020-noel/1.jpg",
         "images/events/2020-noel/2.jpg",
@@ -417,8 +423,8 @@ window.SITE_DATA = {
     {
       year: 2026,
       title: { vi: "Giao lưu cùng ĐH Aoyama Gakuin (lần 3)", en: "Aoyama Gakuin University Student Exchange (3rd)" },
-      summary: { vi: "Chương trình giao lưu sinh viên lần thứ ba với Đại học Aoyama Gakuin (Nhật Bản).", en: "The third student exchange programme with Aoyama Gakuin University (Japan)." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm
+      summary: { vi: "Chương trình giao lưu sinh viên lần thứ ba với Đại học Aoyama Gakuin (Nhật Bản), tháng 3/2026.", en: "The third student exchange programme with Aoyama Gakuin University (Japan), March 2026." },
+      activities: { vi: ["Cùng sinh viên Nhật Bản tham quan Lăng Chủ tịch Hồ Chí Minh (08/03/2026)"], en: ["Visited the Ho Chi Minh Mausoleum with Japanese students (March 8, 2026)"] },
       images: [
         "images/events/2026-aoyama-gakuin-3/1.jpg",
         "images/events/2026-aoyama-gakuin-3/2.jpg",
@@ -448,7 +454,8 @@ window.SITE_DATA = {
         "images/events/2026-aoyama-gakuin-3/26.jpg",
         "images/events/2026-aoyama-gakuin-3/27.jpg",
         "images/events/2026-aoyama-gakuin-3/28.jpg",
-        "images/events/2026-aoyama-gakuin-3/29.jpg"
+        "images/events/2026-aoyama-gakuin-3/29.jpg",
+        "images/events/2026-aoyama-gakuin-3/30.jpg"
       ]
     },
     {
@@ -547,7 +554,7 @@ window.SITE_DATA = {
     "join.text": { vi: "Nhắn tin cho EEC để nhận thông tin tuyển thành viên và các sự kiện sắp tới.", en: "Message EEC to hear about recruitment and upcoming events." },
     "join.btn": { vi: "Nhắn tin qua Messenger", en: "Message us on Messenger" },
 
-    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam. Speak up – Stand out.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture. Speak up – Stand out." },
+    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam. Together to the Best.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture. Together to the Best." },
     "ft.links": { vi: "Liên kết nhanh", en: "Quick links" },
     "ft.connect": { vi: "Kết nối với EEC", en: "Connect with EEC" },
     "ft.fb": { vi: "Trang chủ Facebook", en: "Facebook Page" },
