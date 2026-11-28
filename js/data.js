@@ -565,8 +565,6 @@ window.SITE_DATA = {
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
     "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
-    "mail.copy": { vi: "Sao chép", en: "Copy" },
-    "mail.copied": { vi: "Đã sao chép ✓", en: "Copied ✓" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };

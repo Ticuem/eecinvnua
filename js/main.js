@@ -141,23 +141,6 @@
     if (S.email) {
       $(".js-email-wrap").hidden = false;
       $(".js-email-text").textContent = S.email;
-      // Sao chép email (dùng khi máy không có ứng dụng email mặc định)
-      var copyBtn = $(".js-copy-email");
-      copyBtn.addEventListener("click", function () {
-        function done() {
-          copyBtn.textContent = t("mail.copied");
-          copyBtn.classList.add("is-done");
-          setTimeout(function () { copyBtn.textContent = t("mail.copy"); copyBtn.classList.remove("is-done"); }, 1800);
-        }
-        function fallback() {
-          var r = document.createRange(); r.selectNodeContents($(".js-email-text"));
-          var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
-          try { document.execCommand("copy"); } catch (e) {}
-          done();
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(S.email).then(done, fallback);
-        else fallback();
-      });
     }
     $("#year").textContent = new Date().getFullYear();
   }
