@@ -499,7 +499,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .ev__body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
 .ev__num { font-size: 12px; font-weight: 800; color: var(--g500); letter-spacing: .1em; }
 .ev__title { font-size: 19px; font-weight: 800; color: var(--g900); margin: 6px 0 8px; }
-.ev__summary { font-size: 15px; color: var(--muted); flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ev__summary { font-size: 15px; color: var(--muted); flex: 1; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .ev__more { margin-top: 16px; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; color: var(--g700); }
 .ev__more svg { transition: transform .35s var(--ease); }
 .ev:hover .ev__more svg { transform: translateX(5px); }
