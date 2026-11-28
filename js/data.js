@@ -129,7 +129,7 @@ window.SITE_DATA = {
   ],
 
   /* ------------------------------------------------------------------
-     5. SỰ KIỆN ĐÃ TỔ CHỨC (cũ nhất ở trên → mới nhất ở dưới; số EVENT đánh theo thứ tự này)
+     5. SỰ KIỆN ĐÃ TỔ CHỨC (ghi từ cũ nhất → mới nhất; số EVENT đánh theo thứ tự này, web tự hiển thị mới nhất lên trên)
      - Mỗi sự kiện có thể có BAO NHIÊU ẢNH CŨNG ĐƯỢC.
        Thẻ ngoài trang hiện vài ảnh đại diện, bấm vào để xem cả bộ.
      - Ảnh đặt trong images/events/<tên-thư-mục>/1.jpg, 2.jpg, ...

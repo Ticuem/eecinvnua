@@ -102,7 +102,7 @@
   function renderFilters() {
     var years = [];
     D.events.forEach(function (e) { if (years.indexOf(e.year) < 0) years.push(e.year); });
-    years.sort(function (a, b) { return a - b; });
+    years.sort(function (a, b) { return b - a; });
     var items = [{ k: "all", label: t("ev.all"), n: D.events.length }].concat(years.map(function (y) {
       return { k: String(y), label: y, n: D.events.filter(function (e) { return e.year === y; }).length };
     }));
@@ -114,7 +114,8 @@
 
   function renderEvents(mode) {
     var list = D.events.map(function (e, i) { return { e: e, i: i }; })
-      .filter(function (x) { return currentFilter === "all" || String(x.e.year) === currentFilter; });
+      .filter(function (x) { return currentFilter === "all" || String(x.e.year) === currentFilter; })
+      .reverse(); // hiển thị mới nhất ở trên, cũ nhất ở cuối (số EVENT vẫn đánh từ cũ -> mới)
     $("#evGrid").innerHTML = list.map(function (x, k) {
       var e = x.e, n = pad(x.i + 1), title = L(e.title);
       var all = imgList(e), total = all.length;
