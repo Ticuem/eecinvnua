@@ -117,7 +117,7 @@ window.SITE_DATA = {
     {
       icon: "star", year: "2024 – 2025",
       title: { vi: "Workshop cùng doanh nghiệp & SDGs", en: "Workshops with partners & on SDGs" },
-      desc: { vi: "AEON Workshop (2024), EUNOIA: SDGs Workshop và Orientation 2025 cùng diễn giả, doanh nghiệp và cựu thành viên.", en: "The AEON Workshop (2024), EUNOIA: SDGs Workshop and Orientation 2025 with speakers, companies and alumni." }
+      desc: { vi: "AEON Workshop (2024), EUNOIA: SDGs Workshop (2025) và Orientation 2025 cùng diễn giả, doanh nghiệp và cựu thành viên.", en: "The AEON Workshop (2024), EUNOIA: SDGs Workshop (2025) and Orientation 2025 with speakers, companies and alumni." }
     },
     {
       icon: "users", year: "2018 – nay",
