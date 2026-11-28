@@ -340,6 +340,7 @@
     }, reduceMotion ? 0 : 380);
     if (m.id === "upModal") session.set("eec-up-seen", "1");
     if (m.id === "evModal") evState.open = false;
+    if (m.id === "eggModal") setTimeout(function () { $("#eggContent").innerHTML = ""; }, reduceMotion ? 0 : 380); // dừng video
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   }
   $$(".modal").forEach(function (m) {
@@ -526,6 +527,21 @@
     renderFilters();
     renderEvents("pop");
   });
+
+  /* =================================================================
+     EASTER EGG: bấm "Liên kết nhanh" ở chân trang -> pop-up video YouTube
+     (video chỉ tải khi mở, gỡ khi đóng để dừng phát)
+     ================================================================= */
+  var egg = D.easterEgg || {}, eggModal = $("#eggModal"), eggTrigger = $("#eggTrigger");
+  if (egg.youtubeId && eggModal && eggTrigger) {
+    eggTrigger.addEventListener("click", function () {
+      var id = encodeURIComponent(egg.youtubeId);
+      $("#eggContent").innerHTML =
+        '<div class="egg__video"><iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1" title="EEC video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+        '<a class="egg__link" href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">' + esc(t("egg.watch")) + ' ↗</a>';
+      openModal(eggModal);
+    });
+  }
 
   /* =================================================================
      KHỞI ĐỘNG

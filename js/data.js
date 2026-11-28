@@ -49,6 +49,14 @@ window.SITE_DATA = {
   },
 
   /* ------------------------------------------------------------------
+     EASTER EGG: bấm tiêu đề "Liên kết nhanh" ở chân trang để mở video.
+     youtubeId: phần sau "watch?v=" của link YouTube. Để "" để tắt.
+     ------------------------------------------------------------------ */
+  easterEgg: {
+    youtubeId: "h6qdlXQEHVU"
+  },
+
+  /* ------------------------------------------------------------------
      3. GIỚI THIỆU (ABOUT US)
      ------------------------------------------------------------------ */
   about: {
@@ -570,6 +578,7 @@ window.SITE_DATA = {
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
     "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
+    "egg.watch": { vi: "Xem trên YouTube", en: "Watch on YouTube" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };
