@@ -48,7 +48,7 @@ Quên bước 3–4 web vẫn chạy, chỉ là nặng hơn / cắt khung kém �
    → *Save and Deploy*. Web chạy tại `https://<tên-dự-án>.pages.dev`.
 3. Mỗi lần đẩy code lên GitHub, Cloudflare **tự cập nhật web** sau ~1 phút.
 4. Sau khi có địa chỉ web, sửa `og:image` trong `index.html` thành đường dẫn đầy đủ
-   (VD `https://eecinvnua.pages.dev/images/og.jpg`) để Facebook/Zalo hiện ảnh khi chia sẻ link.
+   (hiện đã đặt là `https://eecinvnua.pages.dev/images/og.jpg`) để Facebook/Zalo hiện ảnh khi chia sẻ link.
 5. (Tuỳ chọn) Gắn tên miền riêng: Cloudflare Pages → *Custom domains*.
 
 ## Bảo mật
