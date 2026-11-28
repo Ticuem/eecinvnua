@@ -419,10 +419,11 @@ window.SITE_DATA = {
       year: 2025,
       title: { vi: "Sinh viên 5 Tốt 2025", en: "Five-Merit Students 2025" },
       summary: { vi: "Danh hiệu Sinh viên 5 Tốt năm 2025 là trái ngọt của các thành viên EEC sau một năm nỗ lực bền bỉ, rèn luyện toàn diện từ học tập, tình nguyện đến hội nhập. Tiêu biểu, anh Nguyễn Minh Chính vinh dự đạt danh hiệu Sinh viên 5 Tốt cấp Thành phố.", en: "The 2025 Five-Merit Student titles reward EEC members for a year of steady, all-round effort – from studies and volunteering to international integration. Notably, Nguyễn Minh Chính was honoured as a city-level Five-Merit Student." },
-      activities: { vi: ["Nhiều thành viên EEC đạt danh hiệu Sinh viên 5 Tốt năm 2025", "Tiêu biểu: anh Nguyễn Minh Chính – Sinh viên 5 Tốt cấp Thành phố", "Đạo đức tốt – Học tập tốt – Thể lực tốt – Tình nguyện tốt – Hội nhập tốt"], en: ["Many EEC members earned the 2025 Five-Merit Student title", "Notably: Nguyễn Minh Chính – city-level Five-Merit Student", "Good ethics, studies, health, volunteering and integration"] },
+      activities: { vi: ["Nhiều thành viên EEC đạt danh hiệu Sinh viên 5 Tốt năm 2025", "Tiêu biểu: anh Nguyễn Minh Chính – Sinh viên 5 Tốt cấp Thành phố", "Lễ tuyên dương Sinh viên 5 Tốt cấp Học viện năm học 2024–2025 (08/01/2026)", "Đạo đức tốt – Học tập tốt – Thể lực tốt – Tình nguyện tốt – Hội nhập tốt"], en: ["Many EEC members earned the 2025 Five-Merit Student title", "Notably: Nguyễn Minh Chính – city-level Five-Merit Student", "VNUA-level Five-Merit Student awards ceremony, 2024–2025 school year (January 8, 2026)", "Good ethics, studies, health, volunteering and integration"] },
       images: [
         "images/events/2025-sinh-vien-5-tot/1.jpg",
-        "images/events/2025-sinh-vien-5-tot/2.jpg"
+        "images/events/2025-sinh-vien-5-tot/2.jpg",
+        "images/events/2025-sinh-vien-5-tot/3.jpg"
       ]
     },
     {
