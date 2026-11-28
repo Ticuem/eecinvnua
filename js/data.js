@@ -4,10 +4,9 @@
    Toàn bộ nội dung website nằm trong file này. Chỉ cần sửa file này,
    KHÔNG cần đụng vào HTML/CSS/JS khác.
 
-   • Mỗi đoạn chữ có 2 phiên bản: { vi: "...", en: "..." }
-   • ⚠️ Các thông tin dưới đây là DỮ LIỆU MẪU – hãy thay bằng thông tin thật
-     của CLB (ngày thành lập, các đời chủ nhiệm, thành tích, sự kiện...).
-   • Ảnh: chép ảnh vào thư mục /images theo đúng tên file ghi bên dưới.
+   • Mỗi đoạn chữ có 2 phiên bản: { vi: "...", en: "..." } – sửa cả hai.
+   • Ảnh sự kiện: images/events/<năm-tên-sự-kiện>/1.jpg, 2.jpg...
+     Sau khi thêm ảnh, chạy các lệnh trong README.md (ảnh thu nhỏ, điểm lấy nét).
      Nếu thiếu ảnh, website tự hiển thị ảnh minh hoạ thay thế.
    ===================================================================== */
 

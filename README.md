@@ -1,46 +1,53 @@
-# Website EEC – CLB Tiếng Anh Khoa Kinh tế và Quản lý (VNUA)
+# EEC – Economics English Club · Khoa Kinh tế và Quản lý (VNUA)
 
-Website 1 trang, song ngữ Việt/Anh (mặc định tiếng Việt). Không cần cài đặt gì: mở `index.html` là chạy.
+Website giới thiệu CLB Tiếng Anh EEC – 1 trang, song ngữ Việt/Anh (mặc định tiếng Việt).
+HTML/CSS/JS thuần, **không cần cài đặt hay build**: mở `index.html` là chạy.
 
 ## Cấu trúc
 ```
-index.html        – khung trang
-css/style.css     – giao diện (tông đỏ đô + vàng)
-js/data.js        – ⭐ TOÀN BỘ NỘI DUNG: sửa file này
-js/main.js        – logic (đa ngôn ngữ, đếm ngược, pop-up, gallery, hoạt ảnh)
-images/           – ảnh
+index.html            khung trang
+css/style.css         giao diện (đỏ đô + vàng)
+js/data.js            ⭐ TOÀN BỘ NỘI DUNG – thường chỉ cần sửa file này
+js/main.js            logic: đổi ngôn ngữ, pop-up sự kiện, thư viện ảnh, hoạt ảnh
+js/focus.js           điểm lấy nét của ảnh (tự tạo bằng tools/compute_focus.py)
+images/logo.png       logo CLB · images/og.jpg ảnh hiện khi chia sẻ link (1200×630)
+images/events/        ảnh sự kiện: <năm-tên>/1.jpg… và bản thu nhỏ trong <năm-tên>/thumb/
+brand/                bộ logo gốc độ phân giải cao
+tools/                công cụ xử lý ảnh (Python)
 ```
 
-## Cập nhật nội dung (chỉ sửa `js/data.js`)
-- **Sự kiện sắp diễn ra**: mục `upcomingEvent` – đặt `enabled: true`, sửa `start`/`end`
-  (VD `"2026-12-20T18:00:00+07:00"`), tên, chủ đề, địa điểm, link đăng ký.
-  Pop-up tự mở khi vào trang (1 lần/phiên), thanh thông báo có đếm ngược;
-  tự chuyển "Đang diễn ra" khi tới giờ, tự ẩn khi kết thúc.
-- **Giới thiệu**: `about` – ngày thành lập, tiểu sử, các đời chủ nhiệm, số liệu.
-- **Thành tích**: `achievements`.
-- **Sự kiện**: `events` – mỗi sự kiện bao nhiêu ảnh cũng được (mới nhất ở trên).
-- **Mạng xã hội**: `social` – Facebook, Messenger, Instagram, email.
+## Sửa nội dung (`js/data.js`)
+Mỗi đoạn chữ có 2 bản `{ vi: "...", en: "..." }` – nhớ sửa cả hai.
 
-⚠️ Thông tin hiện tại là **dữ liệu mẫu** – cần thay bằng thông tin thật của CLB.
-
-## Ảnh
-Chép ảnh vào `images/` đúng tên (thiếu ảnh nào web tự hiện ảnh minh hoạ):
-| File | Dùng cho |
+| Mục | Nội dung |
 |---|---|
-| `images/logo.png` | Logo CLB (vuông, nền trong suốt càng tốt) |
-| `images/hero.jpg` | Ảnh tròn lớn ở đầu trang (tuỳ chọn) |
-| `images/upcoming.jpg` | Poster sự kiện sắp diễn ra |
-| `images/events/<tên-sự-kiện>/1.jpg, 2.jpg…` | Ảnh sự kiện (bao nhiêu ảnh cũng được) |
-| `images/og.jpg` | Ảnh hiển thị khi chia sẻ link (1200×630) |
+| `social` | Facebook, Messenger, Instagram, email |
+| `upcomingEvent` | Pop-up + thanh đếm ngược sự kiện sắp tới. Đang **tắt** (`enabled: false`). Bật: đổi thành `true`, sửa `start`/`end` (VD `"2026-12-20T18:00:00+07:00"`), tên, chủ đề, địa điểm, link đăng ký, ảnh `images/upcoming.jpg`. Tự ẩn khi sự kiện kết thúc. |
+| `about` | Câu chuyện, thông tin CLB, số liệu, các đời Chủ nhiệm |
+| `achievements` | Thành tích (web tự sắp xếp mới nhất ở trên). `wide: true` = thẻ nổi bật rộng hết hàng |
+| `events` | Sự kiện – ghi từ **cũ → mới**, thêm sự kiện mới vào **cuối**. Web tự đánh số EVENT và hiển thị mới nhất ở trên |
 
-Nên nén ảnh (~1600px, < 400KB) để web tải nhanh.
+## Thêm sự kiện / ảnh mới
+Cần Python 3: `pip install pillow opencv-contrib-python-headless`
+1. Nén ảnh gốc: `python tools/optimize_images.py "<thư-mục-ảnh>"` → chép ảnh đã nén vào
+   `images/events/<năm-tên-sự-kiện>/` và đặt tên `1.jpg, 2.jpg, …` (đuôi `.jpg` viết thường).
+2. Thêm sự kiện vào cuối danh sách `events` trong `js/data.js`.
+3. Tạo ảnh thu nhỏ (web nhẹ trên điện thoại): `python tools/make_thumbs.py`
+4. Tính điểm lấy nét (giữ khuôn mặt khi ảnh bị cắt khung): `python tools/compute_focus.py`
 
-## Đưa lên mạng (miễn phí)
-Kéo thả cả thư mục vào **Netlify Drop** (app.netlify.com/drop), hoặc dùng GitHub Pages / Vercel.
+Quên bước 3–4 web vẫn chạy, chỉ là nặng hơn / cắt khung kém đẹp hơn.
 
-## Thêm ảnh/sự kiện mới
-1. Nén ảnh: `python tools/optimize_images.py <thư-mục-ảnh-gốc>` → chép kết quả vào `images/events/<năm-tên-sự-kiện>/1.jpg, 2.jpg…`
-2. Thêm sự kiện vào **cuối** danh sách `events` trong `js/data.js` (số EVENT tự đánh từ cũ đến mới).
-3. Tạo ảnh thu nhỏ cho thẻ sự kiện (web nhẹ trên điện thoại): `python tools/make_thumbs.py`
-4. Tính lại điểm lấy nét (giữ mặt người khi ảnh bị cắt khung):
-   `pip install opencv-contrib-python-headless` rồi `python tools/compute_focus.py` → cập nhật `js/focus.js`.
+## Đưa lên mạng: GitHub + Cloudflare Pages (miễn phí)
+1. **GitHub** – tạo repo (VD `eec-website`), đẩy toàn bộ thư mục này lên nhánh `main`.
+2. **Cloudflare Pages** – dash.cloudflare.com → *Workers & Pages* → *Create* → *Pages* →
+   *Connect to Git* → chọn repo → cấu hình:
+   - Framework preset: **None**
+   - Build command: **để trống**
+   - Build output directory: **`/`**
+   → *Save and Deploy*. Web chạy tại `https://<tên-dự-án>.pages.dev`.
+3. Từ đó mỗi lần đẩy code lên GitHub, Cloudflare **tự cập nhật web** sau ~1 phút.
+4. Sau khi có địa chỉ web, sửa `og:image` trong `index.html` thành đường dẫn đầy đủ
+   (VD `https://eec-vnua.pages.dev/images/og.jpg`) để Facebook/Zalo hiện ảnh khi chia sẻ link.
+5. (Tuỳ chọn) Gắn tên miền riêng: Cloudflare Pages → *Custom domains*.
+
+Xem thử trên máy: mở `index.html`, hoặc trong VS Code cài extension **Live Server** → *Open with Live Server*.
