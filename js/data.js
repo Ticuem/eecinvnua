@@ -60,7 +60,7 @@ window.SITE_DATA = {
         "EEC (Economics English Club) là câu lạc bộ tiếng Anh trực thuộc Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, thành lập ngày 18/01/2018.",
         "Ngay từ năm đầu, dưới sự dẫn dắt, định hướng của các thầy cô Khoa Kinh tế và Phát triển Nông thôn (nay là Khoa Kinh tế và Quản lý), từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
         "Những năm gần đây, trong xu thế hội nhập quốc tế và nhờ sự kết nối của Khoa Kinh tế và Quản lý, EEC ngày càng mở rộng giao lưu qua nhiều chương trình tiếp đón và trao đổi: Chương trình Trao đổi Sinh viên với Đại học Aoyama Gakuin (Nhật Bản), chương trình UniGO cùng Đại học Tasmania (Úc), giao lưu với Đại học South Dakota (Mỹ) và sinh viên đến từ nhiều quốc gia khác.",
-        "Với tinh thần “Together to the Best”, EEC đồng hành cùng sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
+        "Với tinh thần “Together to the Best”, EEC đồng hành cùng các bạn sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
       ],
       en: [
         "EEC (Economics English Club) is an English club under the Faculty of Economics and Management, Vietnam National University of Agriculture, founded on January 18, 2018.",
