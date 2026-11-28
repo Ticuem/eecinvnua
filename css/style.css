@@ -46,7 +46,9 @@ body {
 body.no-scroll { overflow: hidden; }
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
-button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0; -webkit-appearance: none; appearance: none; }
+/* Nút biểu tượng: giữ icon nằm chính giữa (Safari iPhone tự thêm khoảng đệm cho nút) */
+.modal__close svg, .gal__nav svg, .to-top svg, .event-bar__close svg { display: block; flex: none; }
 h1, h2, h3, h4 { line-height: 1.2; margin: 0; letter-spacing: -.02em; }
 p { margin: 0; }
 section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
@@ -395,15 +397,20 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
   list-style: none; margin: 0; padding: 0; position: relative;
   display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 18px; min-width: 100%;
 }
-.leaders::before {
-  content: ""; position: absolute; left: 0; right: 0; top: 27px; height: 3px; border-radius: 3px;
-  background: linear-gradient(90deg, var(--g500), var(--gold));
-  transform: scaleX(0); transform-origin: left; transition: transform 1.6s var(--ease);
+/* Thanh tiến trình: mỗi mốc vẽ 1 đoạn nối tới mốc kế tiếp, chạy lần lượt 01 → 07 */
+.leader::before {
+  content: ""; position: absolute; left: 0; right: -18px; top: 27px; height: 3px; z-index: 0;
+  background: var(--g500); transform: scaleX(0); transform-origin: left;
+  transition: transform .45s linear; transition-delay: calc(var(--d, 0s) + .1s);
 }
-.leaders.is-in::before { transform: scaleX(1); }
+.leader:last-child::before { display: none; }
+.leaders.is-in .leader::before { transform: scaleX(1); }
 .leader { position: relative; padding-top: 70px; }
+/* Các thẻ hiện lần lượt khi cả dòng thời gian vào màn hình (không phụ thuộc từng thẻ có đang hiện hay không) */
+.js .leader { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: var(--d, 0s); }
+.js .leaders.is-in .leader { opacity: 1; transform: none; }
 .leader__dot {
-  position: absolute; top: 8px; left: 0; width: 42px; height: 42px; border-radius: 50%;
+  position: absolute; top: 8px; left: 0; z-index: 1; width: 42px; height: 42px; border-radius: 50%;
   background: #fff; border: 3px solid var(--g500); display: grid; place-items: center;
   font-weight: 800; font-size: 14px; color: var(--g700);
   transition: transform .4s var(--ease), background .3s, color .3s;
@@ -418,7 +425,18 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .leader__term { font-size: 13px; font-weight: 800; color: var(--gold-600); letter-spacing: .03em; }
 .leader__name { font-size: 18px; font-weight: 800; color: var(--g900); margin: 4px 0 2px; }
 .leader__note { font-size: 13px; color: var(--muted); }
-@media (max-width: 600px) { .leaders-wrap { margin: 0 -16px; padding-left: 16px; padding-right: 16px; } }
+@media (max-width: 600px) {
+  /* Điện thoại: dòng thời gian dạng dọc, thanh tiến trình chạy từ trên xuống – không cần vuốt ngang */
+  .leaders-wrap { overflow: visible; margin: 0; padding: 4px 0 0; }
+  .leaders { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: 1fr; gap: 14px; width: auto; }
+  .leader::before { left: 19px; right: auto; top: 14px; bottom: -28px; width: 3px; height: auto; transform: scaleY(0); transform-origin: top; }
+  .leaders.is-in .leader::before { transform: scaleY(1); }
+  .leader { padding-top: 0; padding-left: 60px; }
+  .leader__dot { top: 14px; }
+  .js .leader { transform: translateX(-16px); }
+  .js .leaders.is-in .leader { transform: none; }
+  .leader:hover .leader__card { transform: none; }
+}
 
 @media (max-width: 960px) {
   .about__grid { grid-template-columns: 1fr; }
@@ -520,7 +538,19 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .ev .ev__media[data-n="1"] img:first-of-type,
 .ev .ev__media[data-n="2"] img:first-of-type { grid-row: auto; }
 @media (max-width: 960px) { .ev-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .ev-grid { grid-template-columns: 1fr; gap: 18px; } }
+@media (max-width: 600px) {
+  .ev-grid { grid-template-columns: 1fr; gap: 18px; }
+  /* Điện thoại: thẻ chỉ hiện 1 ảnh đại diện, xem được TRỌN ảnh (không cắt/zoom), nền là chính ảnh đó làm mờ */
+  .ev .ev__media { display: block; aspect-ratio: 4 / 3; }
+  .ev .ev__media::before {
+    content: ""; position: absolute; inset: -30px; z-index: 0;
+    background: var(--bg) center / cover no-repeat; filter: blur(22px) brightness(.6) saturate(1.2);
+  }
+  .ev .ev__media img { display: none; }
+  .ev .ev__media img:first-of-type { display: block; position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; object-position: center !important; }
+  .ev:hover .ev__media img { transform: none; }
+  .ev__year, .ev__count { z-index: 2; }
+}
 
 /* ---------- Join ---------- */
 .join { padding: 0 0 110px; }

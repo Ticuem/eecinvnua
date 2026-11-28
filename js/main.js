@@ -94,7 +94,7 @@
       return '<li class="fact"><span class="fact__ic">' + icon(f.icon) + '</span><div><small>' + esc(L(f.label)) + "</small><span>" + esc(L(f.value)) + "</span></div></li>";
     }).join("");
     $("#leaders").innerHTML = A.leaders.map(function (p, i) {
-      return '<li class="leader reveal" style="--d:' + (0.15 + i * 0.12) + 's"><span class="leader__dot">' + pad(i + 1) + '</span><div class="leader__card"><div class="leader__term">' + esc(p.term) + '</div><div class="leader__name">' + esc(p.name) + '</div><div class="leader__note">' + esc(L(p.note)) + "</div></div></li>";
+      return '<li class="leader" style="--d:' + (0.15 + i * 0.12) + 's"><span class="leader__dot">' + pad(i + 1) + '</span><div class="leader__card"><div class="leader__term">' + esc(p.term) + '</div><div class="leader__name">' + esc(p.name) + '</div><div class="leader__note">' + esc(L(p.note)) + "</div></div></li>";
     }).join("");
     $("#leaders").classList.add("reveal-line");
   }
@@ -142,7 +142,7 @@
       var shown = all.slice(0, 3);
       var imgs = shown.map(function (src, j) { return thumbTag(src, x.i + j, "#" + n + " · " + (j + 1) + "/" + total, j === 0 ? title : ""); }).join("");
       return '<button type="button" class="' + cls + '" style="--d:' + ((k % 3) * 0.1) + 's" data-ev="' + x.i + '">' +
-        '<div class="ev__media" data-n="' + shown.length + '"><span class="ev__year">' + e.year + "</span>" + imgs + '<span class="ev__count">' + icon("image", 14) + esc(t("ev.photos").replace("{n}", total)) + "</span></div>" +
+        '<div class="ev__media" data-n="' + shown.length + '"' + bgStyle(thumbOf(all[0])) + '><span class="ev__year">' + e.year + "</span>" + imgs + '<span class="ev__count">' + icon("image", 14) + esc(t("ev.photos").replace("{n}", total)) + "</span></div>" +
         '<div class="ev__body"><span class="ev__num">EVENT ' + n + '</span><h3 class="ev__title">' + esc(title) + '</h3><p class="ev__summary">' + esc(L(e.summary)) + '</p><span class="ev__more">' + esc(t("ev.view")) + icon("chev-r", 16) + "</span></div></button>";
     }).join("");
   }
