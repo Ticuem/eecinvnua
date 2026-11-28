@@ -6,6 +6,7 @@ HTML/CSS/JS thuần, **không cần cài đặt hay build**: mở `index.html` l
 ## Cấu trúc
 ```
 index.html            khung trang
+_headers · build.sh   bảo mật & đóng gói khi đưa lên Cloudflare (xem mục Bảo mật)
 css/style.css         giao diện (đỏ đô + vàng)
 js/data.js            ⭐ TOÀN BỘ NỘI DUNG – thường chỉ cần sửa file này
 js/main.js            logic: đổi ngôn ngữ, pop-up sự kiện, thư viện ảnh, hoạt ảnh
@@ -38,16 +39,24 @@ Cần Python 3: `pip install pillow opencv-contrib-python-headless`
 Quên bước 3–4 web vẫn chạy, chỉ là nặng hơn / cắt khung kém đẹp hơn.
 
 ## Đưa lên mạng: GitHub + Cloudflare Pages (miễn phí)
-1. **GitHub** – tạo repo (VD `eec-website`), đẩy toàn bộ thư mục này lên nhánh `main`.
+1. **GitHub** – repo Private, nhánh `main`.
 2. **Cloudflare Pages** – dash.cloudflare.com → *Workers & Pages* → *Create* → *Pages* →
    *Connect to Git* → chọn repo → cấu hình:
    - Framework preset: **None**
-   - Build command: **để trống**
-   - Build output directory: **`/`**
+   - Build command: **`bash build.sh`**
+   - Build output directory: **`dist`**
    → *Save and Deploy*. Web chạy tại `https://<tên-dự-án>.pages.dev`.
-3. Từ đó mỗi lần đẩy code lên GitHub, Cloudflare **tự cập nhật web** sau ~1 phút.
+3. Mỗi lần đẩy code lên GitHub, Cloudflare **tự cập nhật web** sau ~1 phút.
 4. Sau khi có địa chỉ web, sửa `og:image` trong `index.html` thành đường dẫn đầy đủ
-   (VD `https://eec-vnua.pages.dev/images/og.jpg`) để Facebook/Zalo hiện ảnh khi chia sẻ link.
+   (VD `https://eecinvnua.pages.dev/images/og.jpg`) để Facebook/Zalo hiện ảnh khi chia sẻ link.
 5. (Tuỳ chọn) Gắn tên miền riêng: Cloudflare Pages → *Custom domains*.
+
+## Bảo mật
+- `build.sh` chỉ đưa lên web các file cần thiết (`index.html`, `css/`, `js/`, `images/`);
+  `tools/`, `brand/`, `README.md`, `.git` **không** bị công khai.
+- `_headers`: các lớp bảo vệ trình duyệt (CSP, chống nhúng trang, HTTPS bắt buộc…).
+  ⚠️ Nếu sửa đoạn `<script>` nhỏ trong `<head>` của `index.html`, phải cập nhật mã `sha256-…`
+  trong `_headers`, nếu không trình duyệt sẽ chặn đoạn script đó.
+- Email được lưu dạng `["tên", "tên-miền"]` trong `data.js` để bot quét thư rác không đọc được.
 
 Xem thử trên máy: mở `index.html`, hoặc trong VS Code cài extension **Live Server** → *Open with Live Server*.

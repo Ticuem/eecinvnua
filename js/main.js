@@ -147,14 +147,21 @@
     }).join("");
   }
 
+  // Email lưu dạng ["tên", "tên-miền"] rồi mới ghép lại khi chạy – bot quét mã nguồn không đọc được
+  function emailOf(S) {
+    var e = S && S.email;
+    if (Array.isArray(e)) return e.length === 2 ? e[0] + "@" + e[1] : "";
+    return e || "";
+  }
   function renderSocial() {
     var S = D.social;
     $$(".js-fb").forEach(function (a) { a.href = S.facebook; });
     $$(".js-msg").forEach(function (a) { a.href = S.messenger; });
     $$(".js-ig").forEach(function (a) { a.href = S.instagram; });
-    if (S.email) {
+    var email = emailOf(S);
+    if (email) {
       $(".js-email-wrap").hidden = false;
-      $(".js-email-text").textContent = S.email;
+      $(".js-email-text").textContent = email;
     }
     $("#year").textContent = new Date().getFullYear();
   }
@@ -171,8 +178,8 @@
     });
     $(".lang").setAttribute("data-active", lang);
     // mailto: mở ứng dụng email mặc định, điền sẵn người nhận + tiêu đề + lời chào theo ngôn ngữ
-    if (D.social.email) {
-      $(".js-email").href = "mailto:" + D.social.email +
+    if (emailOf(D.social)) {
+      $(".js-email").href = "mailto:" + emailOf(D.social) +
         "?subject=" + encodeURIComponent(t("mail.subject")) + "&body=" + encodeURIComponent(t("mail.body"));
     }
   }

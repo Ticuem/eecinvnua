@@ -18,7 +18,7 @@ window.SITE_DATA = {
     facebook: "https://www.facebook.com/eecinvnua",
     messenger: "https://www.facebook.com/messages/t/565743097110690",
     instagram: "https://www.instagram.com/vnua.eec/",
-    email: "vnua.eec@gmail.com" // để trống thì sẽ ẩn
+    email: ["vnua.eec", "gmail.com"] // tách đôi để bot không quét được email từ mã nguồn; để [] thì sẽ ẩn
   },
 
   /* ------------------------------------------------------------------
