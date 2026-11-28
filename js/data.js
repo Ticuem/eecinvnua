@@ -95,7 +95,7 @@ window.SITE_DATA = {
   },
 
   /* ------------------------------------------------------------------
-     4. THÀNH TÍCH
+     4. THÀNH TÍCH (web tự sắp xếp: mới nhất ở trên, cũ nhất ở dưới – theo năm kết thúc; "nay" = đang tiếp diễn)
      icon: trophy | medal | star | users | handshake | globe
      ------------------------------------------------------------------ */
   achievements: [

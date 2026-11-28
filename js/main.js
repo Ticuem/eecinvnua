@@ -94,7 +94,15 @@
   }
 
   function renderAchievements() {
-    $("#achGrid").innerHTML = D.achievements.map(function (a, i) {
+    // Sắp xếp: mới nhất ở trên (theo năm kết thúc, "nay" = đang tiếp diễn), cũ nhất ở dưới
+    function yrs(a) {
+      var y = String(L(a.year)), nums = (y.match(/\d{4}/g) || ["0"]).map(Number);
+      return { end: /nay|now|present/i.test(y) ? 9999 : nums[nums.length - 1], start: nums[0] };
+    }
+    var list = D.achievements.map(function (a, i) { return { a: a, i: i, y: yrs(a) }; })
+      .sort(function (p, q) { return (q.y.end - p.y.end) || (q.y.start - p.y.start) || (p.i - q.i); })
+      .map(function (x) { return x.a; });
+    $("#achGrid").innerHTML = list.map(function (a, i) {
       return '<article class="ach reveal' + (a.wide ? " ach--wide" : "") + '" style="--d:' + ((i % 3) * 0.1) + 's"><div class="ach__top"><span class="ach__ic">' + icon(a.icon, 26) + '</span><span class="ach__year">' + esc(L(a.year)) + "</span></div><h3>" + esc(L(a.title)) + "</h3><p>" + esc(L(a.desc)) + "</p></article>";
     }).join("");
   }
