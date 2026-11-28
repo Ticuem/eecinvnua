@@ -176,10 +176,10 @@ window.SITE_DATA = {
       summary: { vi: "Cuộc thi Cặp đôi Kinh tế do Liên chi hội Khoa Kinh tế & PTNT tổ chức. Đại diện duy nhất của EEC – anh Koemseang Boray (K62KTNNE, Kinh tế Nông nghiệp) – xuất sắc giành giải Nhất.", en: "The Economics Couple contest, organised by the Student Union of the Faculty of Economics & Rural Development. EEC's only contestant, Koemseang Boray (K62KTNNE, Agricultural Economics), won 1st prize." },
       activities: { vi: ["Giải Nhất cuộc thi Cặp đôi Kinh tế", "Koemseang Boray – Kinh tế Nông nghiệp, sau học thạc sĩ tại Chiang Mai University"], en: ["1st prize at the Economics Couple contest", "Koemseang Boray – Agricultural Economics, later a master's student at Chiang Mai University"] },
       images: [
+        "images/events/2019-cap-doi-kinh-te/4.jpg",
         "images/events/2019-cap-doi-kinh-te/1.jpg",
         "images/events/2019-cap-doi-kinh-te/2.jpg",
-        "images/events/2019-cap-doi-kinh-te/3.jpg",
-        "images/events/2019-cap-doi-kinh-te/4.jpg"
+        "images/events/2019-cap-doi-kinh-te/3.jpg"
       ]
     },
     {
