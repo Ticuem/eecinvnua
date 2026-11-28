@@ -29,7 +29,7 @@ window.SITE_DATA = {
      - Pop-up tự ẩn sau khi sự kiện kết thúc.
      ------------------------------------------------------------------ */
   upcomingEvent: {
-    enabled: true,
+    enabled: false, // TẠM TẮT – bật lại (true) khi có sự kiện sắp tới
     start: "2026-12-20T18:00:00+07:00",
     end: "2026-12-20T21:30:00+07:00",
     title: { vi: "EEC Christmas Night 2026", en: "EEC Christmas Night 2026" },
