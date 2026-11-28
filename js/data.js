@@ -129,109 +129,157 @@ window.SITE_DATA = {
   ],
 
   /* ------------------------------------------------------------------
-     5. SỰ KIỆN ĐÃ TỔ CHỨC (10 sự kiện × 4 ảnh)
-     Ảnh đặt tên: images/events/e1-1.jpg, e1-2.jpg, e1-3.jpg, e1-4.jpg ...
+     5. SỰ KIỆN ĐÃ TỔ CHỨC (mới nhất ở trên)
+     - Mỗi sự kiện có thể có BAO NHIÊU ẢNH CŨNG ĐƯỢC.
+       Thẻ ngoài trang hiện vài ảnh đại diện, bấm vào để xem cả bộ.
+     - Ảnh đặt trong images/events/<tên-thư-mục>/1.jpg, 2.jpg, ...
+     - activities: các hoạt động đã làm (để trống thì ẩn mục này)
      ------------------------------------------------------------------ */
   events: [
     {
-      year: 2017,
-      title: { vi: "Lễ ra mắt CLB & English Day", en: "Club Launch & English Day" },
-      summary: { vi: "Buổi ra mắt chính thức của EEC, mở đầu hành trình lan toả tình yêu tiếng Anh tới sinh viên Khoa.", en: "EEC's official debut, kicking off the journey of spreading the love of English across the faculty." },
-      activities: {
-        vi: ["Giới thiệu sứ mệnh, cơ cấu tổ chức CLB", "Mini game & thử thách nói tiếng Anh 60 giây", "Tuyển thành viên thế hệ đầu tiên"],
-        en: ["Introduced the club's mission and structure", "Mini games & a 60-second English speaking challenge", "Recruited the very first generation of members"]
-      },
-      images: ["images/events/e1-1.jpg", "images/events/e1-2.jpg", "images/events/e1-3.jpg", "images/events/e1-4.jpg"]
-    },
-    {
-      year: 2018,
-      title: { vi: "Cuộc thi hùng biện “Speak Up”", en: "“Speak Up” Speaking Contest" },
-      summary: { vi: "Sân chơi hùng biện tiếng Anh dành cho sinh viên toàn Khoa với chủ đề kinh tế – xã hội.", en: "An English public speaking contest for the whole faculty on socio-economic topics." },
-      activities: {
-        vi: ["Vòng loại online với hơn 80 bài dự thi", "Bán kết thuyết trình trước ban giám khảo", "Chung kết & trao giải tại Hội trường Khoa"],
-        en: ["Online qualifier with 80+ entries", "Semi-final presentations before the judges", "Grand final & award ceremony at the faculty hall"]
-      },
-      images: ["images/events/e2-1.jpg", "images/events/e2-2.jpg", "images/events/e2-3.jpg", "images/events/e2-4.jpg"]
-    },
-    {
-      year: 2019,
-      title: { vi: "Halloween Night", en: "Halloween Night" },
-      summary: { vi: "Đêm hội hoá trang đầy màu sắc, giúp sinh viên tìm hiểu văn hoá phương Tây qua trò chơi tiếng Anh.", en: "A colourful costume party introducing Western culture through English games." },
-      activities: {
-        vi: ["Cuộc thi hoá trang ấn tượng", "Kể chuyện kinh dị bằng tiếng Anh", "Trò chơi “Trick or Treat” giành quà"],
-        en: ["Costume contest", "Spooky storytelling in English", "“Trick or Treat” games with prizes"]
-      },
-      images: ["images/events/e3-1.jpg", "images/events/e3-2.jpg", "images/events/e3-3.jpg", "images/events/e3-4.jpg"]
-    },
-    {
-      year: 2020,
-      title: { vi: "Chuỗi EEC Online Talks", en: "EEC Online Talks Series" },
-      summary: { vi: "Giữ lửa sinh hoạt trong mùa dịch với chuỗi buổi nói chuyện tiếng Anh trực tuyến hằng tuần.", en: "Keeping the spirit alive during the pandemic with weekly online English talks." },
-      activities: {
-        vi: ["12 buổi talk trực tuyến qua Zoom", "Khách mời là cựu sinh viên & giảng viên", "Phòng luyện nói theo nhóm nhỏ"],
-        en: ["12 online sessions via Zoom", "Guest speakers: alumni & lecturers", "Small-group speaking rooms"]
-      },
-      images: ["images/events/e4-1.jpg", "images/events/e4-2.jpg", "images/events/e4-3.jpg", "images/events/e4-4.jpg"]
-    },
-    {
-      year: 2021,
-      title: { vi: "Workshop “Road to IELTS 7.0”", en: "“Road to IELTS 7.0” Workshop" },
-      summary: { vi: "Workshop chia sẻ lộ trình và bí quyết ôn luyện IELTS từ các diễn giả đạt band điểm cao.", en: "A workshop sharing IELTS roadmaps and tips from high-band speakers." },
-      activities: {
-        vi: ["Chia sẻ chiến lược 4 kỹ năng", "Thi thử Speaking 1-1 với diễn giả", "Tặng tài liệu & học bổng khoá học"],
-        en: ["Strategies for all 4 skills", "1-on-1 mock Speaking tests", "Free materials & course scholarships"]
-      },
-      images: ["images/events/e5-1.jpg", "images/events/e5-2.jpg", "images/events/e5-3.jpg", "images/events/e5-4.jpg"]
-    },
-    {
-      year: 2022,
-      title: { vi: "English Camping “Green Camp”", en: "“Green Camp” English Camping" },
-      summary: { vi: "Chuyến cắm trại 2 ngày 1 đêm, kết hợp rèn luyện tiếng Anh và kỹ năng làm việc nhóm.", en: "A 2-day camping trip combining English practice and teamwork." },
-      activities: {
-        vi: ["Trò chơi vận động tập thể bằng tiếng Anh", "Đêm lửa trại & văn nghệ", "Thử thách “Survival English”"],
-        en: ["Team-building games in English", "Campfire night & performances", "“Survival English” challenges"]
-      },
-      images: ["images/events/e6-1.jpg", "images/events/e6-2.jpg", "images/events/e6-3.jpg", "images/events/e6-4.jpg"]
-    },
-    {
-      year: 2023,
-      title: { vi: "Giải tranh biện “Econ Debate”", en: "“Econ Debate” Tournament" },
-      summary: { vi: "Giải tranh biện tiếng Anh theo thể thức British Parliamentary về các vấn đề kinh tế nóng.", en: "A British Parliamentary-style English debate tournament on hot economic issues." },
-      activities: {
-        vi: ["Training kỹ năng tranh biện cho 16 đội", "Vòng bảng & vòng loại trực tiếp", "Chung kết với giám khảo khách mời"],
-        en: ["Debate training for 16 teams", "Group stage & knockout rounds", "Grand final with guest judges"]
-      },
-      images: ["images/events/e7-1.jpg", "images/events/e7-2.jpg", "images/events/e7-3.jpg", "images/events/e7-4.jpg"]
+      year: 2024,
+      title: { vi: "AEON Workshop", en: "AEON Workshop" },
+      summary: { vi: "Buổi workshop AEON do EEC tổ chức dành cho sinh viên.", en: "The AEON Workshop organised by EEC for students." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-aeon-workshop/1.jpg",
+        "images/events/2024-aeon-workshop/2.jpg",
+        "images/events/2024-aeon-workshop/3.jpg",
+        "images/events/2024-aeon-workshop/4.jpg",
+        "images/events/2024-aeon-workshop/5.jpg",
+        "images/events/2024-aeon-workshop/6.jpg",
+        "images/events/2024-aeon-workshop/7.jpg",
+        "images/events/2024-aeon-workshop/8.jpg",
+        "images/events/2024-aeon-workshop/9.jpg",
+        "images/events/2024-aeon-workshop/10.jpg"
+      ]
     },
     {
       year: 2024,
-      title: { vi: "Merry EEC-mas", en: "Merry EEC-mas" },
-      summary: { vi: "Đêm Giáng sinh ấm áp với âm nhạc, trò chơi và trao đổi quà Secret Santa giữa các thành viên.", en: "A warm Christmas night with music, games and a Secret Santa gift exchange." },
-      activities: {
-        vi: ["Biểu diễn ca nhạc tiếng Anh", "Secret Santa & bốc thăm may mắn", "Gửi thiệp chúc mừng bằng tiếng Anh"],
-        en: ["English music performances", "Secret Santa & lucky draw", "Writing English greeting cards"]
-      },
-      images: ["images/events/e8-1.jpg", "images/events/e8-2.jpg", "images/events/e8-3.jpg", "images/events/e8-4.jpg"]
+      title: { vi: "Giao lưu văn hoá cùng ĐH Aoyama Gakuin (lần 1)", en: "Aoyama Gakuin University Cultural Exchange (1st)" },
+      summary: { vi: "Chương trình giao lưu văn hoá lần thứ nhất với sinh viên Đại học Aoyama Gakuin (Nhật Bản).", en: "The first cultural exchange programme with students of Aoyama Gakuin University (Japan)." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-aoyama-gakuin/1.jpg",
+        "images/events/2024-aoyama-gakuin/2.jpg",
+        "images/events/2024-aoyama-gakuin/3.jpg",
+        "images/events/2024-aoyama-gakuin/4.jpg",
+        "images/events/2024-aoyama-gakuin/5.jpg",
+        "images/events/2024-aoyama-gakuin/6.jpg",
+        "images/events/2024-aoyama-gakuin/7.jpg",
+        "images/events/2024-aoyama-gakuin/8.jpg",
+        "images/events/2024-aoyama-gakuin/9.jpg"
+      ]
     },
     {
-      year: 2025,
-      title: { vi: "Thiện nguyện “English for Kids”", en: "“English for Kids” Volunteer Trip" },
-      summary: { vi: "Chuyến đi thiện nguyện dạy tiếng Anh và trao quà cho các em nhỏ vùng nông thôn.", en: "A volunteer trip teaching English and giving gifts to children in rural areas." },
-      activities: {
-        vi: ["Lớp học tiếng Anh vui nhộn cho 100+ em nhỏ", "Trao tặng sách vở, đồ dùng học tập", "Trò chơi & văn nghệ giao lưu"],
-        en: ["Fun English classes for 100+ children", "Donated books and school supplies", "Games & performances"]
-      },
-      images: ["images/events/e9-1.jpg", "images/events/e9-2.jpg", "images/events/e9-3.jpg", "images/events/e9-4.jpg"]
+      year: 2024,
+      title: { vi: "Get Ready for English 2024", en: "Get Ready for English 2024" },
+      summary: { vi: "Sự kiện Get Ready for English 2024 của EEC.", en: "EEC's Get Ready for English 2024 event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-get-ready-for-english/1.jpg",
+        "images/events/2024-get-ready-for-english/2.jpg",
+        "images/events/2024-get-ready-for-english/3.jpg",
+        "images/events/2024-get-ready-for-english/4.jpg"
+      ]
     },
     {
-      year: 2025,
-      title: { vi: "Giao lưu văn hoá quốc tế", en: "International Culture Exchange" },
-      summary: { vi: "Buổi giao lưu cùng sinh viên quốc tế, cùng chia sẻ về văn hoá, ẩm thực và cuộc sống du học.", en: "A meetup with international students sharing culture, food and student life abroad." },
-      activities: {
-        vi: ["Gian hàng văn hoá các quốc gia", "Talkshow “Life as an international student”", "Workshop ẩm thực Việt Nam"],
-        en: ["Country culture booths", "Talk show “Life as an international student”", "Vietnamese food workshop"]
-      },
-      images: ["images/events/e10-1.jpg", "images/events/e10-2.jpg", "images/events/e10-3.jpg", "images/events/e10-4.jpg"]
+      year: 2024,
+      title: { vi: "Gặp gỡ sinh viên Tasmania", en: "Meeting Tasmania Students" },
+      summary: { vi: "Buổi gặp gỡ, giao lưu với sinh viên đến từ Tasmania (Úc).", en: "A meet-up and exchange with students from Tasmania, Australia." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2024-tasmania/1.jpg",
+        "images/events/2024-tasmania/2.jpg",
+        "images/events/2024-tasmania/3.jpg",
+        "images/events/2024-tasmania/4.jpg",
+        "images/events/2024-tasmania/5.jpg"
+      ]
+    },
+    {
+      year: 2023,
+      title: { vi: "Orientation 2023", en: "Orientation 2023" },
+      summary: { vi: "Buổi Orientation 2023 – định hướng và gắn kết các thành viên EEC.", en: "Orientation 2023 – welcoming and connecting EEC members." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2023-orientation/1.jpg",
+        "images/events/2023-orientation/2.jpg",
+        "images/events/2023-orientation/3.jpg",
+        "images/events/2023-orientation/4.jpg",
+        "images/events/2023-orientation/5.jpg",
+        "images/events/2023-orientation/6.jpg",
+        "images/events/2023-orientation/7.jpg",
+        "images/events/2023-orientation/8.jpg"
+      ]
+    },
+    {
+      year: 2023,
+      title: { vi: "Cultural Exchange: Tết Khmer", en: "Cultural Exchange: Khmer New Year" },
+      summary: { vi: "Giao lưu văn hoá, cùng tìm hiểu Tết cổ truyền của người Khmer.", en: "A cultural exchange exploring the traditional Khmer New Year." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2023-tet-khmer/1.jpg",
+        "images/events/2023-tet-khmer/2.jpg",
+        "images/events/2023-tet-khmer/3.jpg"
+      ]
+    },
+    {
+      year: 2020,
+      title: { vi: "Noel 2020", en: "Christmas 2020" },
+      summary: { vi: "Đêm hội Giáng sinh 2020 của EEC.", en: "EEC's Christmas celebration in 2020." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2020-noel/1.jpg",
+        "images/events/2020-noel/2.jpg",
+        "images/events/2020-noel/3.jpg",
+        "images/events/2020-noel/4.jpg",
+        "images/events/2020-noel/5.jpg"
+      ]
+    },
+    {
+      year: 2019,
+      title: { vi: "Sinh nhật CLB", en: "Club Birthday" },
+      summary: { vi: "Kỷ niệm sinh nhật CLB Tiếng Anh EEC.", en: "Celebrating the EEC English Club's birthday." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2019-sinh-nhat/1.jpg",
+        "images/events/2019-sinh-nhat/2.jpg"
+      ]
+    },
+    {
+      year: 2019,
+      title: { vi: "Cặp đôi Kinh tế", en: "Economics Couple" },
+      summary: { vi: "Sự kiện Cặp đôi Kinh tế năm 2019.", en: "The 2019 “Economics Couple” event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2019-cap-doi-kinh-te/1.jpg"
+      ]
+    },
+    {
+      year: 2018,
+      title: { vi: "Passion 2018", en: "Passion 2018" },
+      summary: { vi: "Sự kiện Passion 2018 của EEC.", en: "EEC's Passion 2018 event." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2018-passion/1.jpg",
+        "images/events/2018-passion/2.jpg",
+        "images/events/2018-passion/3.jpg",
+        "images/events/2018-passion/4.jpg",
+        "images/events/2018-passion/5.jpg",
+        "images/events/2018-passion/6.jpg"
+      ]
+    },
+    {
+      year: 2018,
+      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
+      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2018-trip/1.jpg",
+        "images/events/2018-trip/2.jpg",
+        "images/events/2018-trip/3.jpg",
+        "images/events/2018-trip/4.jpg"
+      ]
     }
   ],
 
@@ -287,7 +335,7 @@ window.SITE_DATA = {
     "ev.lead": { vi: "Nhấn vào từng sự kiện để xem ảnh và chi tiết hoạt động.", en: "Tap an event to see photos and what we did." },
     "ev.all": { vi: "Tất cả", en: "All" },
     "ev.view": { vi: "Xem chi tiết", en: "View details" },
-    "ev.photos": { vi: "4 ảnh", en: "4 photos" },
+    "ev.photos": { vi: "{n} ảnh", en: "{n} photos" },
     "ev.did": { vi: "Chúng mình đã làm gì?", en: "What we did" },
     "ev.prev": { vi: "Ảnh trước", en: "Previous photo" },
     "ev.next": { vi: "Ảnh sau", en: "Next photo" },

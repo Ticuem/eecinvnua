@@ -44,7 +44,18 @@ def flatten(img):
 
 def process(src: Path, dst_dir: Path):
     img = Image.open(src)
+    orig_size, orig_fmt = img.size, img.format
+    rotated = img.getexif().get(0x0112, 1) not in (1, None)
     img = ImageOps.exif_transpose(img)  # xoay đúng chiều
+    out = _save(img, src, dst_dir)
+    # Ảnh JPG vốn đã nhỏ & đã nén (vd. tải từ Facebook): nếu nén lại còn nặng hơn thì giữ bản gốc
+    if (orig_fmt == "JPEG" and out.suffix == ".jpg" and not rotated
+            and max(orig_size) <= MAX_SIDE and out.stat().st_size >= src.stat().st_size):
+        out.write_bytes(src.read_bytes())
+    return out
+
+
+def _save(img, src: Path, dst_dir: Path):
     is_logo = "logo" in src.stem.lower()
 
     if is_logo:

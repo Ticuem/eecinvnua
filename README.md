@@ -18,7 +18,7 @@ images/           – ảnh
   tự chuyển "Đang diễn ra" khi tới giờ, tự ẩn khi kết thúc.
 - **Giới thiệu**: `about` – ngày thành lập, tiểu sử, các đời chủ nhiệm, số liệu.
 - **Thành tích**: `achievements`.
-- **Sự kiện**: `events` – 10 sự kiện, mỗi sự kiện 4 ảnh.
+- **Sự kiện**: `events` – mỗi sự kiện bao nhiêu ảnh cũng được (mới nhất ở trên).
 - **Mạng xã hội**: `social` – Facebook, Messenger, Instagram, email.
 
 ⚠️ Thông tin hiện tại là **dữ liệu mẫu** – cần thay bằng thông tin thật của CLB.
@@ -30,7 +30,7 @@ Chép ảnh vào `images/` đúng tên (thiếu ảnh nào web tự hiện ảnh
 | `images/logo.png` | Logo CLB (vuông, nền trong suốt càng tốt) |
 | `images/hero.jpg` | Ảnh tròn lớn ở đầu trang (tuỳ chọn) |
 | `images/upcoming.jpg` | Poster sự kiện sắp diễn ra |
-| `images/events/e1-1.jpg` … `e10-4.jpg` | 4 ảnh × 10 sự kiện |
+| `images/events/<tên-sự-kiện>/1.jpg, 2.jpg…` | Ảnh sự kiện (bao nhiêu ảnh cũng được) |
 | `images/og.jpg` | Ảnh hiển thị khi chia sẻ link (1200×630) |
 
 Nên nén ảnh (~1600px, < 400KB) để web tải nhanh.

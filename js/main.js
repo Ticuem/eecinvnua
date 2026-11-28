@@ -49,6 +49,12 @@
     return '<img src="' + esc(src || ph) + '" data-ph="' + ph + '" alt="' + esc(alt || "") + '" loading="lazy" ' + (extra || "") + ">";
   }
 
+  /* Danh sách ảnh của 1 sự kiện (luôn có ít nhất 1 ảnh để hiển thị) */
+  function imgList(e) {
+    var a = (e.images || []).filter(Boolean);
+    return a.length ? a : [""];
+  }
+
   /* Ảnh lỗi/thiếu: ảnh sự kiện -> ảnh minh hoạ; logo/hero -> ẩn đi */
   function imgFail(img) {
     if (img.dataset.ph) { if (img.getAttribute("src") !== img.dataset.ph) img.src = img.dataset.ph; }
@@ -105,13 +111,16 @@
       .filter(function (x) { return currentFilter === "all" || String(x.e.year) === currentFilter; });
     $("#evGrid").innerHTML = list.map(function (x, k) {
       var e = x.e, n = pad(x.i + 1), title = L(e.title);
-      var imgs = [0, 1, 2, 3].map(function (j) { return imgTag(e.images && e.images[j], x.i + j, "#" + n + " · " + (j + 1) + "/4", j === 0 ? title : ""); }).join("");
+      var all = imgList(e), total = all.length;
       var cls = mode === "pop" ? "ev pop" : "ev reveal";
       // Giữ lưới 3 cột luôn kín hàng: nới rộng thẻ đầu (và cuối) khi số sự kiện lẻ hàng
-      var r = list.length % 3;
-      if (list.length > 3 && ((r >= 1 && k === 0) || (r === 1 && k === list.length - 1))) cls += " ev--wide";
+      var r = list.length % 3, wide = list.length > 3 && ((r >= 1 && k === 0) || (r === 1 && k === list.length - 1));
+      if (wide) cls += " ev--wide";
+      // Ảnh đại diện trên thẻ: tối đa 3 ảnh
+      var shown = all.slice(0, 3);
+      var imgs = shown.map(function (src, j) { return imgTag(src, x.i + j, "#" + n + " · " + (j + 1) + "/" + total, j === 0 ? title : ""); }).join("");
       return '<button type="button" class="' + cls + '" style="--d:' + ((k % 3) * 0.1) + 's" data-ev="' + x.i + '">' +
-        '<div class="ev__media"><span class="ev__year">' + e.year + "</span>" + imgs + '<span class="ev__count">' + icon("image", 14) + esc(t("ev.photos")) + "</span></div>" +
+        '<div class="ev__media" data-n="' + shown.length + '"><span class="ev__year">' + e.year + "</span>" + imgs + '<span class="ev__count">' + icon("image", 14) + esc(t("ev.photos").replace("{n}", total)) + "</span></div>" +
         '<div class="ev__body"><span class="ev__num">EVENT ' + n + '</span><h3 class="ev__title">' + esc(title) + '</h3><p class="ev__summary">' + esc(L(e.summary)) + '</p><span class="ev__more">' + esc(t("ev.view")) + icon("chev-r", 16) + "</span></div></button>";
     }).join("");
   }
@@ -413,30 +422,43 @@
   var evState = { open: false, i: 0, img: 0 };
   function renderGallery(fade) {
     var e = D.events[evState.i], n = pad(evState.i + 1), j = evState.img;
-    var src = e.images && e.images[j];
+    var all = imgList(e), total = all.length, acts = L(e.activities) || [];
+    var nav = total > 1
+      ? '<button type="button" class="gal__nav gal__nav--prev" data-go="-1" aria-label="' + esc(t("ev.prev")) + '">' + icon("chev-l") + "</button>" +
+        '<button type="button" class="gal__nav gal__nav--next" data-go="1" aria-label="' + esc(t("ev.next")) + '">' + icon("chev-r") + "</button>"
+      : "";
+    var thumbs = total > 1
+      ? '<div class="gal__thumbs">' + all.map(function (src, k) {
+          return '<button type="button" class="gal__thumb' + (k === j ? " is-active" : "") + '" data-img="' + k + '" aria-label="' + (k + 1) + "/" + total + '">' + imgTag(src, evState.i + k, "#" + n + " · " + (k + 1) + "/" + total, "") + "</button>";
+        }).join("") + "</div>"
+      : "";
     $("#evContent").innerHTML =
-      '<div class="gal__viewer"><div class="gal__main">' + imgTag(src, evState.i + j, "#" + n + " · " + (j + 1) + "/4", L(e.title) + " – " + (j + 1), fade ? 'class="fade"' : "") +
-        '<button type="button" class="gal__nav gal__nav--prev" data-go="-1" aria-label="' + esc(t("ev.prev")) + '">' + icon("chev-l") + "</button>" +
-        '<button type="button" class="gal__nav gal__nav--next" data-go="1" aria-label="' + esc(t("ev.next")) + '">' + icon("chev-r") + "</button>" +
-        '<span class="gal__counter">' + (j + 1) + " / 4</span></div>" +
-        '<div class="gal__thumbs">' + [0, 1, 2, 3].map(function (k) {
-          return '<button type="button" class="gal__thumb' + (k === j ? " is-active" : "") + '" data-img="' + k + '" aria-label="' + (k + 1) + '/4">' + imgTag(e.images && e.images[k], evState.i + k, "#" + n + " · " + (k + 1) + "/4", "") + "</button>";
-        }).join("") + "</div></div>" +
+      '<div class="gal__viewer"><div class="gal__main">' + imgTag(all[j], evState.i + j, "#" + n + " · " + (j + 1) + "/" + total, L(e.title) + " – " + (j + 1), fade ? 'class="fade"' : "") +
+        nav + '<span class="gal__counter">' + (j + 1) + " / " + total + "</span></div>" + thumbs + "</div>" +
       '<div class="gal__info"><span class="gal__year">' + e.year + '</span><h3 id="evTitle">' + esc(L(e.title)) + "</h3><p>" + esc(L(e.summary)) + "</p>" +
-        "<h4>" + esc(t("ev.did")) + '</h4><ul class="did">' + L(e.activities).map(function (a, k) {
+        (acts.length ? "<h4>" + esc(t("ev.did")) + '</h4><ul class="did">' + acts.map(function (a, k) {
           return '<li style="--d:' + (0.1 + k * 0.08) + 's"><span class="ic">' + icon("check", 14) + "</span><span>" + esc(a) + "</span></li>";
-        }).join("") + "</ul></div>";
+        }).join("") + "</ul>" : "") + "</div>";
   }
-  function galGo(dir) { evState.img = (evState.img + dir + 4) % 4; updateGalleryImage(); }
+  function galGo(dir) {
+    var total = imgList(D.events[evState.i]).length;
+    if (total < 2) return;
+    evState.img = (evState.img + dir + total) % total;
+    updateGalleryImage();
+  }
   function updateGalleryImage() {
     var e = D.events[evState.i], n = pad(evState.i + 1), j = evState.img;
+    var all = imgList(e), total = all.length;
     var main = $(".gal__main", evModal);
     var old = $("img", main);
     var wrap = document.createElement("div");
-    wrap.innerHTML = imgTag(e.images && e.images[j], evState.i + j, "#" + n + " · " + (j + 1) + "/4", L(e.title) + " – " + (j + 1), 'class="fade"');
+    wrap.innerHTML = imgTag(all[j], evState.i + j, "#" + n + " · " + (j + 1) + "/" + total, L(e.title) + " – " + (j + 1), 'class="fade"');
     main.replaceChild(wrap.firstChild, old);
-    $(".gal__counter", main).textContent = (j + 1) + " / 4";
-    $$(".gal__thumb", evModal).forEach(function (b, k) { b.classList.toggle("is-active", k === j); });
+    $(".gal__counter", main).textContent = (j + 1) + " / " + total;
+    $$(".gal__thumb", evModal).forEach(function (b, k) {
+      b.classList.toggle("is-active", k === j);
+      if (k === j && b.scrollIntoView) b.scrollIntoView({ block: "nearest", inline: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+    });
   }
   evModal.addEventListener("click", function (e) {
     var go = e.target.closest("[data-go]");

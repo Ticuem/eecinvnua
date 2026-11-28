@@ -506,8 +506,12 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
   .ev--wide { grid-column: span 2; }
   .ev--wide .ev__media { grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr; aspect-ratio: 32 / 10.6; }
   .ev--wide .ev__media img:first-of-type { grid-row: auto; }
-  .ev--wide .ev__media img:nth-of-type(4) { display: block; }
 }
+/* Số ảnh đại diện trên thẻ: 1 hoặc 2 ảnh */
+.ev .ev__media[data-n="1"] { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.ev .ev__media[data-n="2"] { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
+.ev .ev__media[data-n="1"] img:first-of-type,
+.ev .ev__media[data-n="2"] img:first-of-type { grid-row: auto; }
 @media (max-width: 960px) { .ev-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .ev-grid { grid-template-columns: 1fr; gap: 18px; } }
 
@@ -654,8 +658,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .gal__nav--prev { left: 12px; }
 .gal__nav--next { right: 12px; }
 .gal__counter { position: absolute; bottom: 12px; left: 12px; background: rgba(0, 0, 0, .55); color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
-.gal__thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.gal__thumb { border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; opacity: .55; outline: 2px solid transparent; outline-offset: 2px; transition: opacity .25s, outline-color .25s, transform .25s var(--ease); }
+.gal__thumbs { display: flex; gap: 10px; overflow-x: auto; padding: 4px; margin: -4px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .3) transparent; }
+.gal__thumb { flex: 0 0 calc((100% - 30px) / 4); border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; opacity: .55; outline: 2px solid transparent; outline-offset: 2px; transition: opacity .25s, outline-color .25s, transform .25s var(--ease); }
 .gal__thumb img { width: 100%; height: 100%; object-fit: cover; }
 .gal__thumb:hover { opacity: .9; transform: translateY(-2px); }
 .gal__thumb.is-active { opacity: 1; outline-color: var(--gold); }
