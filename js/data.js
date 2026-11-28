@@ -563,6 +563,10 @@ window.SITE_DATA = {
     "ft.address": { vi: "Tòa nhà Bùi Huy Đáp, Học viện Nông nghiệp Việt Nam – 236 Ngô Xuân Quảng, xã Gia Lâm, Hà Nội", en: "Bui Huy Dap Building, Vietnam National University of Agriculture – 236 Ngo Xuan Quang, Gia Lam, Hanoi" },
     "ft.rights": { vi: "Bản quyền thuộc về EEC – CLB Tiếng Anh Khoa Kinh tế và Quản lý.", en: "All rights reserved by EEC – English Club, Faculty of Economics and Management." },
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
+    "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
+    "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
+    "mail.copy": { vi: "Sao chép", en: "Copy" },
+    "mail.copied": { vi: "Đã sao chép ✓", en: "Copied ✓" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };

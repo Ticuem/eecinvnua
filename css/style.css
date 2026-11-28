@@ -553,6 +553,14 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
   border: 1px solid rgba(255, 255, 255, .25); transition: background .3s, color .3s, transform .35s var(--ease), border-color .3s;
 }
 .social:hover { color: var(--gold); }
+.social-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.copy-btn {
+  font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .3); color: rgba(255, 255, 255, .85);
+  transition: background .25s, color .25s, border-color .25s;
+}
+.copy-btn:hover { background: #fff; color: #000; border-color: #fff; }
+.copy-btn.is-done { background: var(--gold); color: var(--g950); border-color: var(--gold); }
 .social:hover .social__ic { background: #fff; color: #000; border-color: #fff; transform: translateY(-3px) rotate(-6deg); }
 .footer__addr { margin-top: 20px; display: flex; gap: 10px; color: rgba(255, 255, 255, .65); font-size: 14px; }
 .footer__addr svg { flex: none; margin-top: 3px; }
