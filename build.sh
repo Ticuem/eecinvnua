@@ -6,5 +6,5 @@ set -euo pipefail
 cd "$(dirname "$0")"
 rm -rf dist
 mkdir -p dist
-cp -r index.html _headers robots.txt css js images dist/
+cp -r index.html 404.html _headers robots.txt css js images dist/
 echo "Đã tạo dist/ với $(find dist -type f | wc -l) file."
