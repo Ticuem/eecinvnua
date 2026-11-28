@@ -121,7 +121,7 @@ window.SITE_DATA = {
     },
     {
       icon: "users", year: "2018 – nay",
-      title: { vi: "8 thế hệ Ban chủ nhiệm", en: "8 leadership generations" },
+      title: { vi: "8 thế hệ Ban chủ nhiệm tài năng", en: "8 generations of talented leaders" },
       desc: { vi: "Từ người sáng lập Lê Văn Dũng đến nay, mỗi thế hệ Ban chủ nhiệm đều tiếp nối và phát triển CLB.", en: "From founder Lê Văn Dũng to today, every leadership team has carried the club forward." }
     },
     {
