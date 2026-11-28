@@ -58,13 +58,13 @@ window.SITE_DATA = {
     story: {
       vi: [
         "EEC (Economics English Club) là câu lạc bộ tiếng Anh trực thuộc Khoa Kinh tế và Quản lý, Học viện Nông nghiệp Việt Nam, thành lập ngày 18/01/2018.",
-        "Ngay từ năm đầu, EEC đã cùng các CLB trong Khoa tổ chức đêm hội Passion 2018 và có chuyến đi đầu tiên tới Bảo tàng Dân tộc học Việt Nam. Dưới sự dẫn dắt, định hướng của các thầy cô Khoa Kinh tế và Phát triển Nông thôn (nay là Khoa Kinh tế và Quản lý), từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
+        "Ngay từ năm đầu, dưới sự dẫn dắt, định hướng của các thầy cô Khoa Kinh tế và Phát triển Nông thôn (nay là Khoa Kinh tế và Quản lý), từ một nhóm nhỏ, EEC dần trở thành ngôi nhà chung của nhiều thế hệ sinh viên yêu tiếng Anh.",
         "Những năm gần đây, trong xu thế hội nhập quốc tế và nhờ sự kết nối của Khoa Kinh tế và Quản lý, EEC ngày càng mở rộng giao lưu qua nhiều chương trình tiếp đón và trao đổi: Chương trình Trao đổi Sinh viên với Đại học Aoyama Gakuin (Nhật Bản), chương trình UniGO cùng Đại học Tasmania (Úc), giao lưu với Đại học South Dakota (Mỹ) và sinh viên đến từ nhiều quốc gia khác.",
         "Với tinh thần “Together to the Best”, EEC đồng hành cùng sinh viên trên hành trình tự tin sử dụng tiếng Anh và hội nhập."
       ],
       en: [
         "EEC (Economics English Club) is an English club under the Faculty of Economics and Management, Vietnam National University of Agriculture, founded on January 18, 2018.",
-        "In its very first year, EEC co-hosted Passion 2018 with the faculty's clubs and took its first trip to the Vietnam Museum of Ethnology. Guided by the lecturers of the Faculty of Economics and Rural Development (now the Faculty of Economics and Management), EEC grew from a small group into a home for generations of English-loving students.",
+        "From its very first year, guided by the lecturers of the Faculty of Economics and Rural Development (now the Faculty of Economics and Management), EEC grew from a small group into a home for generations of English-loving students.",
         "In recent years, amid growing international integration and with the Faculty of Economics and Management's support, EEC has expanded its exchanges through many hosting and exchange programmes: the Student Exchange Programme with Aoyama Gakuin University (Japan), the UniGO programme with the University of Tasmania (Australia), exchanges with the University of South Dakota (USA) and students from many other countries.",
         "With the spirit of “Together to the Best”, EEC helps students use English with confidence and connect with the world."
       ]
