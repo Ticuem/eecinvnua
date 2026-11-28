@@ -418,8 +418,8 @@ window.SITE_DATA = {
     {
       year: 2025,
       title: { vi: "Sinh viên 5 Tốt 2025", en: "Five-Merit Students 2025" },
-      summary: { vi: "Danh hiệu Sinh viên 5 Tốt năm 2025 là trái ngọt của các thành viên EEC sau một năm nỗ lực bền bỉ. Mỗi thành viên đã không ngừng rèn luyện toàn diện, từ học tập, tình nguyện đến hội nhập.", en: "The 2025 Five-Merit Student title is the reward for a year of steady effort by EEC members, who kept growing in every area – from studies and volunteering to international integration." },
-      activities: { vi: ["Đạo đức tốt – Học tập tốt – Thể lực tốt – Tình nguyện tốt – Hội nhập tốt", "Thành quả từ sự cố gắng chung của cả tập thể EEC"], en: ["Good ethics, studies, health, volunteering and integration", "The result of the whole EEC team's effort"] },
+      summary: { vi: "Năm 2025, anh Nguyễn Minh Chính vinh dự đạt danh hiệu Sinh viên 5 Tốt cấp Thành phố. Đây là trái ngọt sau một năm nỗ lực bền bỉ, cùng sự cố gắng chung của các thành viên EEC trên hành trình rèn luyện toàn diện.", en: "In 2025, Nguyễn Minh Chính was honoured as a city-level Five-Merit Student – the reward for a year of steady effort, alongside the shared commitment of EEC members to all-round growth." },
+      activities: { vi: ["Anh Nguyễn Minh Chính đạt danh hiệu Sinh viên 5 Tốt cấp Thành phố", "Đạo đức tốt – Học tập tốt – Thể lực tốt – Tình nguyện tốt – Hội nhập tốt", "Thành quả từ sự cố gắng chung của cả tập thể EEC"], en: ["Nguyễn Minh Chính earned the city-level Five-Merit Student title", "Good ethics, studies, health, volunteering and integration", "The result of the whole EEC team's effort"] },
       images: [
         "images/events/2025-sinh-vien-5-tot/1.jpg",
         "images/events/2025-sinh-vien-5-tot/2.jpg"
