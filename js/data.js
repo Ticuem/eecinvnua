@@ -484,6 +484,7 @@ window.SITE_DATA = {
         "images/events/2026-aoyama-gakuin-3/18.jpg",
         "images/events/2026-aoyama-gakuin-3/19.jpg",
         "images/events/2026-aoyama-gakuin-3/20.jpg",
+        "images/events/2026-aoyama-gakuin-3/30.jpg",
         "images/events/2026-aoyama-gakuin-3/21.jpg",
         "images/events/2026-aoyama-gakuin-3/22.jpg",
         "images/events/2026-aoyama-gakuin-3/23.jpg",
@@ -492,8 +493,7 @@ window.SITE_DATA = {
         "images/events/2026-aoyama-gakuin-3/26.jpg",
         "images/events/2026-aoyama-gakuin-3/27.jpg",
         "images/events/2026-aoyama-gakuin-3/28.jpg",
-        "images/events/2026-aoyama-gakuin-3/29.jpg",
-        "images/events/2026-aoyama-gakuin-3/30.jpg"
+        "images/events/2026-aoyama-gakuin-3/29.jpg"
       ]
     }
   ],
