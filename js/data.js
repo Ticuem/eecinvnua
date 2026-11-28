@@ -139,18 +139,6 @@ window.SITE_DATA = {
     // Thêm sự kiện mới vào CUỐI danh sách
     {
       year: 2018,
-      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
-      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
-      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
-      images: [
-        "images/events/2018-trip/1.jpg",
-        "images/events/2018-trip/2.jpg",
-        "images/events/2018-trip/3.jpg",
-        "images/events/2018-trip/4.jpg"
-      ]
-    },
-    {
-      year: 2018,
       title: { vi: "Passion 2018", en: "Passion 2018" },
       summary: { vi: "Sự kiện Passion 2018 của EEC.", en: "EEC's Passion 2018 event." },
       activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
@@ -161,6 +149,18 @@ window.SITE_DATA = {
         "images/events/2018-passion/4.jpg",
         "images/events/2018-passion/5.jpg",
         "images/events/2018-passion/6.jpg"
+      ]
+    },
+    {
+      year: 2018,
+      title: { vi: "Chuyến đi EEC 2018", en: "EEC Trip 2018" },
+      summary: { vi: "Chuyến đi dã ngoại của các thành viên EEC năm 2018.", en: "A trip together for EEC members in 2018." },
+      activities: { vi: [], en: [] }, // ⚠️ thêm các hoạt động đã làm, VD: ["Hoạt động 1", "Hoạt động 2"]
+      images: [
+        "images/events/2018-trip/1.jpg",
+        "images/events/2018-trip/2.jpg",
+        "images/events/2018-trip/3.jpg",
+        "images/events/2018-trip/4.jpg"
       ]
     },
     {
