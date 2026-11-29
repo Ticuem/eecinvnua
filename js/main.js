@@ -287,10 +287,14 @@
     [hero, document.querySelector(".ribbon-wrap")].forEach(function (el) { if (el) io.observe(el); });
   })();
 
-  // Điện thoại (không có rê chuột): chạm vào bộ ảnh để xoè ra / gom lại
+  // Điện thoại (không có rê chuột): chạm vào bộ ảnh để xoè ra / gom lại; tự gom lại sau 5 giây
   (function () {
-    var v = document.querySelector(".hero__visual");
-    if (v && !window.matchMedia("(hover: hover)").matches) v.addEventListener("click", function () { v.classList.toggle("is-open"); });
+    var v = document.querySelector(".hero__visual"), timer;
+    if (!v || window.matchMedia("(hover: hover)").matches) return;
+    v.addEventListener("click", function () {
+      clearTimeout(timer);
+      if (v.classList.toggle("is-open")) timer = setTimeout(function () { v.classList.remove("is-open"); }, 5000);
+    });
   })();
 
   // Ánh sáng nhẹ lướt theo chuột (bỏ qua trên điện thoại / khi người dùng tắt hiệu ứng)
