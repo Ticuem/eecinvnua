@@ -1,0 +1,50 @@
+# Nút bấm ĐÓNG / MỞ website (không cần Claude):
+# GitHub → repo → tab "Actions" → "Đóng / mở website" → "Run workflow" → chọn → "Run workflow".
+# Cloudflare tự cập nhật web sau ~30 giây.
+name: Đóng / mở website
+
+on:
+  workflow_dispatch:
+    inputs:
+      hanh_dong:
+        description: "Bạn muốn làm gì?"
+        required: true
+        type: choice
+        options:
+          - "Đóng web (hiện trang thông báo tạm đóng)"
+          - "Mở web (hoạt động bình thường)"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dong-mo-web
+  cancel-in-progress: false
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bật / tắt chế độ tạm đóng
+        env:
+          HANH_DONG: ${{ inputs.hanh_dong }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ "$HANH_DONG" == Đóng* ]]; then
+            echo "Web đang TẠM ĐÓNG. Xoá file này rồi đẩy lên GitHub để mở lại web." > MAINTENANCE
+            git add MAINTENANCE
+            MSG="Tạm đóng web (bấm nút trên GitHub Actions)"
+          else
+            git rm -q --ignore-unmatch MAINTENANCE
+            MSG="Mở lại web (bấm nút trên GitHub Actions)"
+          fi
+          if git diff --cached --quiet; then
+            echo "::notice::Web đã ở trạng thái này rồi – không cần thay đổi."
+          else
+            git commit -m "$MSG"
+            git push
+            echo "::notice::Xong! Cloudflare sẽ cập nhật web sau khoảng 30 giây."
+          fi
