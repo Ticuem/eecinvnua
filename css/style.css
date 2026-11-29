@@ -333,7 +333,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .hero__visual .pol:hover img { filter: none; }
 /* Chú thích viết tay */
 .pol figcaption {
-  font-family: 'Caveat', 'Segoe Print', 'Bradley Hand', cursive; font-size: 21px; font-weight: 600; line-height: 1.1;
+  font-family: 'Caveat', 'Segoe Print', 'Bradley Hand', cursive; font-size: 17px; font-weight: 600; line-height: 1.1;
   color: #4a1c22; text-align: center; padding: 9px 4px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   transform: rotate(-1.5deg);
 }
@@ -400,6 +400,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 @media (max-width: 960px) {
   .hero__inner { grid-template-columns: 1fr; gap: 24px; min-height: 0; }
   .hero__visual { max-width: 360px; margin: 8px auto 0; }
+  .pol figcaption { font-size: 14px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
@@ -408,7 +409,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
   .hero__visual { max-width: 300px; }
   .bubble { font-size: 13px; padding: 8px 12px; }
   .pol { padding: 6px 6px 0; }
-  .pol figcaption { font-size: 13.5px; padding: 6px 2px 8px; }
+  .pol figcaption { font-size: 11.5px; padding: 5px 2px 7px; }
   .pol::before { height: 16px; top: -8px; }
   .tag--1 { left: -2%; }
   .tag--3 { right: -2%; }
