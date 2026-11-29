@@ -16,10 +16,10 @@ if [ -f MAINTENANCE ]; then
   cp maintenance.html dist/index.html
   cp maintenance.html dist/404.html          # mọi đường dẫn khác cũng hiện trang thông báo
   cp images/logo.png images/og.jpg dist/images/
-  cp _headers dist/
+  cp _headers BingSiteAuth.xml dist/   # giữ file xác minh Bing cả khi tạm đóng
   printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
   echo "⚠️  CHẾ ĐỘ TẠM ĐÓNG: dist/ chỉ có trang thông báo ($(find dist -type f | wc -l) file)."
 else
-  cp -r index.html 404.html _headers robots.txt sitemap.xml css js images fonts dist/
+  cp -r index.html 404.html _headers robots.txt sitemap.xml BingSiteAuth.xml css js images fonts dist/
   echo "Đã tạo dist/ với $(find dist -type f | wc -l) file."
 fi
