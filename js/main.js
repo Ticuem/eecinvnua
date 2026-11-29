@@ -260,11 +260,11 @@
 
   /* ---------- Hero rotating word ---------- */
   var rotTimer;
-  // Chữ luân phiên: chạy 1 vòng rồi dừng ở chữ đầu; tạm dừng khi rê chuột / Tab vào phần đầu trang
+  // Chữ luân phiên: chạy liên tục khi phần đầu trang đang hiện trên màn hình; cuộn đi chỗ khác thì tạm dừng
   var rotPaused = false;
   function startRotator() {
     clearInterval(rotTimer);
-    var words = t("hero.words"), i = 0, steps = 0, el = $("#rotator");
+    var words = t("hero.words"), i = 0, el = $("#rotator");
     el.textContent = words[0];
     el.className = "";
     if (reduceMotion) return;
@@ -275,15 +275,20 @@
         i = (i + 1) % words.length;
         el.textContent = words[i];
         el.className = "is-in";
-        if (++steps >= words.length) clearInterval(rotTimer); // đã quay về chữ đầu -> dừng
       }, 340);
     }, 2600);
   }
+  // Theo dõi phần đầu trang + dải chữ chạy: khuất khỏi màn hình thì dừng hoạt ảnh, hiện lại thì chạy tiếp
   (function () {
+    if (!("IntersectionObserver" in window)) return;
     var hero = document.querySelector(".hero");
-    if (!hero) return;
-    ["mouseenter", "focusin"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = true; }); });
-    ["mouseleave", "focusout"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = false; }); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        en.target.classList.toggle("is-offscreen", !en.isIntersecting);
+        if (en.target === hero) rotPaused = !en.isIntersecting;
+      });
+    });
+    [hero, document.querySelector(".ribbon-wrap")].forEach(function (el) { if (el) io.observe(el); });
   })();
 
   // Điện thoại (không có rê chuột): chạm vào bộ ảnh để xoè ra / gom lại

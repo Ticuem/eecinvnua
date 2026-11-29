@@ -238,9 +238,9 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .hero { position: relative; overflow: hidden; padding: 56px 0 40px; }
 .hero__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .55; }
-.blob--1 { width: 520px; height: 520px; background: #f6c9c9; top: -160px; right: -120px; }
-.blob--2 { width: 380px; height: 380px; background: #ffe3a3; bottom: -60px; left: -120px; }
-.blob--3 { width: 260px; height: 260px; background: #ffd0c2; top: 40%; left: 45%; opacity: .35; }
+.blob--1 { width: 520px; height: 520px; background: #f6c9c9; top: -160px; right: -120px; animation: drift 14s ease-in-out infinite alternate; }
+.blob--2 { width: 380px; height: 380px; background: #ffe3a3; bottom: -60px; left: -120px; animation: drift 18s ease-in-out infinite alternate-reverse; }
+.blob--3 { width: 260px; height: 260px; background: #ffd0c2; top: 40%; left: 45%; opacity: .35; animation: drift 16s ease-in-out infinite alternate; }
 @keyframes drift { to { transform: translate(40px, 30px) scale(1.08); } }
 .dots {
   position: absolute; inset: 0;
@@ -290,13 +290,19 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .orb__core img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .orb__logo { font-size: clamp(44px, 6vw, 68px); font-weight: 800; letter-spacing: .02em; line-height: 1; }
 .orb__core small { font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: 11px; opacity: .85; margin-top: 8px; max-width: 80%; text-align: center; line-height: 1.5; }
+/* Nhấp nhô liên tục (dùng thuộc tính translate riêng để không đè hiệu ứng rê chuột) */
+@keyframes bob { 50% { translate: 0 -10px; } }
+@keyframes bobSm { 50% { translate: 0 -6px; } }
+.stack { animation: bobSm 7s ease-in-out 1.2s infinite; }
+/* Khi phần này đã cuộn khỏi màn hình -> tạm dừng mọi hoạt ảnh (đỡ tốn pin), cuộn lại thì chạy tiếp */
+.is-offscreen, .is-offscreen *, .is-offscreen *::before, .is-offscreen *::after { animation-play-state: paused !important; }
 @keyframes popIn { from { opacity: 0; transform: translateY(10px) scale(.92); } }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 
 .bubble {
   position: absolute; padding: 10px 16px; border-radius: 18px; font-weight: 700; font-size: 15px;
   background: #fff; color: var(--g900); box-shadow: var(--shadow); white-space: nowrap;
-  animation: popIn .6s var(--ease) backwards; animation-delay: var(--pd, .4s);
+  animation: popIn .6s var(--ease) var(--pd, .4s) backwards, bob 5s ease-in-out calc(var(--pd, .4s) + .6s) infinite;
 }
 .bubble::after { content: ""; position: absolute; width: 14px; height: 14px; background: inherit; bottom: -5px; left: 22px; transform: rotate(45deg); border-radius: 3px; }
 .bubble--1 { top: 6%; left: 0; --pd: .35s; }
@@ -424,7 +430,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .ribbon__track { display: flex; gap: 28px; width: max-content; animation: marquee 32s linear infinite; font-weight: 700; font-size: 18px; letter-spacing: .02em; align-items: center; }
 .ribbon__track i { color: var(--gold); font-style: normal; }
 .ribbon-wrap { position: relative; }
-.ribbon-wrap:hover .ribbon__track, .ribbon-wrap.is-paused .ribbon__track { animation-play-state: paused; }
+.ribbon-wrap.is-paused .ribbon__track { animation-play-state: paused; }
 .ribbon__toggle {
   position: absolute; z-index: 2; right: max(12px, env(safe-area-inset-right, 0px)); top: 50%; transform: translateY(-50%);
   width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
