@@ -256,6 +256,8 @@
 
   /* ---------- Hero rotating word ---------- */
   var rotTimer;
+  // Chữ luân phiên: chạy liên tục khi phần đầu trang đang hiện trên màn hình; cuộn đi chỗ khác thì tạm dừng
+  var rotPaused = false;
   function startRotator() {
     clearInterval(rotTimer);
     var words = t("hero.words"), i = 0, el = $("#rotator");
@@ -263,6 +265,7 @@
     el.className = "";
     if (reduceMotion) return;
     rotTimer = setInterval(function () {
+      if (rotPaused) return;
       el.className = "is-out";
       setTimeout(function () {
         i = (i + 1) % words.length;
@@ -271,6 +274,42 @@
       }, 340);
     }, 2600);
   }
+  // Theo dõi phần đầu trang + dải chữ chạy: khuất khỏi màn hình thì dừng hoạt ảnh, hiện lại thì chạy tiếp
+  (function () {
+    if (!("IntersectionObserver" in window)) return;
+    var hero = document.querySelector(".hero");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        en.target.classList.toggle("is-offscreen", !en.isIntersecting);
+        if (en.target === hero) rotPaused = !en.isIntersecting;
+      });
+    });
+    [hero, document.querySelector(".ribbon-wrap")].forEach(function (el) { if (el) io.observe(el); });
+  })();
+
+  // Điện thoại (không có rê chuột): chạm vào bộ ảnh để xoè ra / gom lại
+  (function () {
+    var v = document.querySelector(".hero__visual");
+    if (v && !window.matchMedia("(hover: hover)").matches) v.addEventListener("click", function () { v.classList.toggle("is-open"); });
+  })();
+
+  // Ánh sáng nhẹ lướt theo chuột (bỏ qua trên điện thoại / khi người dùng tắt hiệu ứng)
+  (function () {
+    if (reduceMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    var g = document.createElement("div"), x = innerWidth / 2, y = innerHeight / 3, tx = x, ty = y, raf = 0;
+    g.className = "cursor-glow"; g.setAttribute("aria-hidden", "true"); document.body.appendChild(g);
+    function step() {
+      x += (tx - x) * 0.18; y += (ty - y) * 0.18;
+      g.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(step) : 0;
+    }
+    document.addEventListener("pointermove", function (e) {
+      tx = e.clientX; ty = e.clientY; g.classList.add("is-on");
+      if (!raf) raf = requestAnimationFrame(step);
+    }, { passive: true });
+    document.documentElement.addEventListener("mouseleave", function () { g.classList.remove("is-on"); });
+  })();
+
 
   /* ---------- Header, progress, active nav, back-to-top ---------- */
   var header = $("#header"), progress = $("#progress"), toTop = $("#toTop");

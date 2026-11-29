@@ -528,7 +528,7 @@ window.SITE_DATA = {
     "cd.s": { vi: "Giây", en: "Seconds" },
     "cd.short": { vi: "N", en: "d" },
 
-    "hero.eyebrow": { vi: "CLB Tiếng Anh · Khoa Kinh tế và Quản lý · Học viện Nông nghiệp Việt Nam", en: "English Club · Faculty of Economics and Management · VNUA" },
+    "hero.eyebrow": { vi: "CLB Tiếng Anh · Khoa Kinh tế và Quản lý · VNUA", en: "English Club · Faculty of Economics & Management · VNUA" },
     "hero.title": { vi: "Cùng nhau", en: "Together we" },
     "hero.words": { vi: ["nói tiếng Anh", "kết nối", "toả sáng", "trưởng thành"], en: ["speak up", "connect", "shine", "grow"] },
     "hero.lead": { vi: "EEC là nơi sinh viên Khoa Kinh tế và Quản lý rèn luyện tiếng Anh, phát triển kỹ năng và kết nối với những người bạn cùng đam mê.", en: "EEC is where students of the Faculty of Economics and Management practise English, build skills and connect with like-minded friends." },
@@ -559,7 +559,7 @@ window.SITE_DATA = {
     "join.text": { vi: "Nhắn tin cho EEC để nhận thông tin tuyển thành viên và các sự kiện sắp tới.", en: "Message EEC to hear about recruitment and upcoming events." },
     "join.btn": { vi: "Nhắn tin qua Messenger", en: "Message us on Messenger" },
 
-    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam. Together to the Best.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture. Together to the Best." },
+    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture." },
     "ft.links": { vi: "Liên kết nhanh", en: "Quick links" },
     "ft.connect": { vi: "Kết nối với EEC", en: "Connect with EEC" },
     "ft.fb": { vi: "Trang chủ Facebook", en: "Facebook Page" },
@@ -570,6 +570,7 @@ window.SITE_DATA = {
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
     "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
+    "hero.srTitle": { vi: "nói tiếng Anh, kết nối, toả sáng và trưởng thành", en: "speak up, connect, shine and grow" },
     "ev.filterGroup": { vi: "Lọc sự kiện theo năm", en: "Filter events by year" },
     "ev.countLabel": { vi: "{label}, {n} sự kiện", en: "{label}, {n} events" },
     "close": { vi: "Đóng", en: "Close" }
