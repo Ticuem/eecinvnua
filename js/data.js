@@ -559,7 +559,7 @@ window.SITE_DATA = {
     "join.text": { vi: "Nhắn tin cho EEC để nhận thông tin tuyển thành viên và các sự kiện sắp tới.", en: "Message EEC to hear about recruitment and upcoming events." },
     "join.btn": { vi: "Nhắn tin qua Messenger", en: "Message us on Messenger" },
 
-    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam. Together to the Best.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture. Together to the Best." },
+    "ft.desc": { vi: "CLB Tiếng Anh Khoa Kinh tế và Quản lý – Học viện Nông nghiệp Việt Nam.", en: "English Club of the Faculty of Economics and Management – Vietnam National University of Agriculture." },
     "ft.links": { vi: "Liên kết nhanh", en: "Quick links" },
     "ft.connect": { vi: "Kết nối với EEC", en: "Connect with EEC" },
     "ft.fb": { vi: "Trang chủ Facebook", en: "Facebook Page" },

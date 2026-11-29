@@ -286,6 +286,12 @@
     ["mouseleave", "focusout"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = false; }); });
   })();
 
+  // Điện thoại (không có rê chuột): chạm vào bộ ảnh để xoè ra / gom lại
+  (function () {
+    var v = document.querySelector(".hero__visual");
+    if (v && !window.matchMedia("(hover: hover)").matches) v.addEventListener("click", function () { v.classList.toggle("is-open"); });
+  })();
+
   // Ánh sáng nhẹ lướt theo chuột (bỏ qua trên điện thoại / khi người dùng tắt hiệu ứng)
   (function () {
     if (reduceMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
