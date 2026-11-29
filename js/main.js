@@ -286,6 +286,23 @@
     ["mouseleave", "focusout"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = false; }); });
   })();
 
+  // Ánh sáng nhẹ lướt theo chuột (bỏ qua trên điện thoại / khi người dùng tắt hiệu ứng)
+  (function () {
+    if (reduceMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    var g = document.createElement("div"), x = innerWidth / 2, y = innerHeight / 3, tx = x, ty = y, raf = 0;
+    g.className = "cursor-glow"; g.setAttribute("aria-hidden", "true"); document.body.appendChild(g);
+    function step() {
+      x += (tx - x) * 0.18; y += (ty - y) * 0.18;
+      g.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(step) : 0;
+    }
+    document.addEventListener("pointermove", function (e) {
+      tx = e.clientX; ty = e.clientY; g.classList.add("is-on");
+      if (!raf) raf = requestAnimationFrame(step);
+    }, { passive: true });
+    document.documentElement.addEventListener("mouseleave", function () { g.classList.remove("is-on"); });
+  })();
+
   // Nút tạm dừng / chạy tiếp dải chữ chạy
   (function () {
     var btn = $("#ribbonToggle"), wrap = document.querySelector(".ribbon-wrap");
