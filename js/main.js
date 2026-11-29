@@ -123,8 +123,14 @@
     }));
     $("#filters").innerHTML = items.map(function (it) {
       var on = it.k === currentFilter;
-      return '<button type="button" role="tab" class="filter' + (on ? " is-active" : "") + '" aria-selected="' + on + '" data-filter="' + it.k + '">' + esc(it.label) + "<sup>" + it.n + "</sup></button>";
+      var label = t("ev.countLabel").replace("{label}", it.label).replace("{n}", it.n);
+      return '<button type="button" class="filter' + (on ? " is-active" : "") + '" aria-pressed="' + on + '" aria-label="' + esc(label) + '" data-filter="' + it.k + '">' +
+        '<span class="filter__label">' + esc(it.label) + '</span><span class="filter__count" aria-hidden="true">' + it.n + "</span></button>";
     }).join("");
+    // dòng trạng thái: báo số sự kiện đang hiện (trình đọc màn hình đọc khi đổi bộ lọc)
+    var shown = currentFilter === "all" ? D.events.length : D.events.filter(function (e) { return String(e.year) === currentFilter; }).length;
+    var st = $("#evStatus");
+    if (st) st.textContent = currentFilter === "all" ? t("ev.statusAll").replace("{n}", shown) : t("ev.statusYear").replace("{n}", shown).replace("{y}", currentFilter);
   }
 
   function renderEvents(mode) {
@@ -254,21 +260,43 @@
 
   /* ---------- Hero rotating word ---------- */
   var rotTimer;
+  // Chữ luân phiên: chạy 1 vòng rồi dừng ở chữ đầu; tạm dừng khi rê chuột / Tab vào phần đầu trang
+  var rotPaused = false;
   function startRotator() {
     clearInterval(rotTimer);
-    var words = t("hero.words"), i = 0, el = $("#rotator");
+    var words = t("hero.words"), i = 0, steps = 0, el = $("#rotator");
     el.textContent = words[0];
     el.className = "";
     if (reduceMotion) return;
     rotTimer = setInterval(function () {
+      if (rotPaused) return;
       el.className = "is-out";
       setTimeout(function () {
         i = (i + 1) % words.length;
         el.textContent = words[i];
         el.className = "is-in";
+        if (++steps >= words.length) clearInterval(rotTimer); // đã quay về chữ đầu -> dừng
       }, 340);
     }, 2600);
   }
+  (function () {
+    var hero = document.querySelector(".hero");
+    if (!hero) return;
+    ["mouseenter", "focusin"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = true; }); });
+    ["mouseleave", "focusout"].forEach(function (ev) { hero.addEventListener(ev, function () { rotPaused = false; }); });
+  })();
+
+  // Nút tạm dừng / chạy tiếp dải chữ chạy
+  (function () {
+    var btn = $("#ribbonToggle"), wrap = document.querySelector(".ribbon-wrap");
+    if (!btn || !wrap) return;
+    btn.addEventListener("click", function () {
+      var paused = wrap.classList.toggle("is-paused");
+      btn.setAttribute("aria-pressed", paused);
+      btn.setAttribute("data-i18n-aria", paused ? "ribbon.play" : "ribbon.pause");
+      btn.setAttribute("aria-label", t(paused ? "ribbon.play" : "ribbon.pause"));
+    });
+  })();
 
   /* ---------- Header, progress, active nav, back-to-top ---------- */
   var header = $("#header"), progress = $("#progress"), toTop = $("#toTop");

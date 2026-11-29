@@ -528,7 +528,7 @@ window.SITE_DATA = {
     "cd.s": { vi: "Giây", en: "Seconds" },
     "cd.short": { vi: "N", en: "d" },
 
-    "hero.eyebrow": { vi: "CLB Tiếng Anh · Khoa Kinh tế và Quản lý · Học viện Nông nghiệp Việt Nam", en: "English Club · Faculty of Economics and Management · VNUA" },
+    "hero.eyebrow": { vi: "CLB Tiếng Anh · Khoa Kinh tế và Quản lý · VNUA", en: "English Club · Faculty of Economics & Management · VNUA" },
     "hero.title": { vi: "Cùng nhau", en: "Together we" },
     "hero.words": { vi: ["nói tiếng Anh", "kết nối", "toả sáng", "trưởng thành"], en: ["speak up", "connect", "shine", "grow"] },
     "hero.lead": { vi: "EEC là nơi sinh viên Khoa Kinh tế và Quản lý rèn luyện tiếng Anh, phát triển kỹ năng và kết nối với những người bạn cùng đam mê.", en: "EEC is where students of the Faculty of Economics and Management practise English, build skills and connect with like-minded friends." },
@@ -570,6 +570,13 @@ window.SITE_DATA = {
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
     "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
+    "hero.srTitle": { vi: "nói tiếng Anh, kết nối, toả sáng và trưởng thành", en: "speak up, connect, shine and grow" },
+    "ev.filterGroup": { vi: "Lọc sự kiện theo năm", en: "Filter events by year" },
+    "ev.countLabel": { vi: "{label}, {n} sự kiện", en: "{label}, {n} events" },
+    "ev.statusAll": { vi: "Đang hiện tất cả {n} sự kiện", en: "Showing all {n} events" },
+    "ev.statusYear": { vi: "Đang hiện {n} sự kiện năm {y}", en: "Showing {n} events from {y}" },
+    "ribbon.pause": { vi: "Tạm dừng dải chữ chạy", en: "Pause scrolling text" },
+    "ribbon.play": { vi: "Chạy tiếp dải chữ", en: "Resume scrolling text" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };
