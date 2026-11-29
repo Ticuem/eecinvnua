@@ -578,7 +578,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 .footer { background: #000; color: #fff; padding: 72px 0 0; }
 .footer__grid { display: grid; grid-template-columns: 1.4fr .8fr 1.2fr; gap: 48px; padding-bottom: 48px; }
 .footer__brand p { margin-top: 18px; color: rgba(255, 255, 255, .7); max-width: 360px; font-size: 15px; }
-.footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 18px; color: #fff; }
+.footer h3 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 18px; color: #fff; }
 .footer__links { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .footer__links a { color: rgba(255, 255, 255, .75); transition: color .25s, padding .25s; display: inline-flex; align-items: center; min-height: 40px; }
 .footer__links a:hover { color: var(--gold); padding-left: 6px; }

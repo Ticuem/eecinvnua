@@ -11,6 +11,8 @@ css/style.css         giao diện (đỏ đô + vàng)
 js/data.js            ⭐ TOÀN BỘ NỘI DUNG – thường chỉ cần sửa file này
 js/main.js            logic: đổi ngôn ngữ, pop-up sự kiện, thư viện ảnh, hoạt ảnh
 js/focus.js           điểm lấy nét của ảnh (tự tạo bằng tools/compute_focus.py)
+fonts/ · css/fonts.css  phông Be Vietnam Pro tự lưu (không tải từ Google, nhanh hơn)
+sitemap.xml           sơ đồ trang cho Google
 images/logo.png       logo CLB · images/og.jpg ảnh hiện khi chia sẻ link (1200×630)
 images/events/        ảnh sự kiện: <năm-tên>/1.jpg… và bản thu nhỏ trong <năm-tên>/thumb/
 brand/                bộ logo gốc độ phân giải cao
@@ -36,7 +38,10 @@ Cần Python 3: `pip install pillow opencv-contrib-python-headless`
 3. Tạo ảnh thu nhỏ (web nhẹ trên điện thoại): `python tools/make_thumbs.py`
 4. Tính điểm lấy nét (giữ khuôn mặt khi ảnh bị cắt khung): `python tools/compute_focus.py`
 
-Quên bước 3–4 web vẫn chạy, chỉ là nặng hơn / cắt khung kém đẹp hơn.
+5. **Viết sẵn nội dung cho SEO** (bot không chạy JavaScript như ChatGPT Search, Zalo… vẫn đọc được):
+   `npm install playwright` (một lần) rồi `node tools/prerender.js`. **Chạy lại mỗi khi sửa `js/data.js`.**
+
+Quên bước 3–5 web vẫn chạy bình thường với người xem, chỉ là nặng hơn / cắt khung kém đẹp hơn / bot đọc bản cũ.
 
 ## Đưa lên mạng: GitHub + Cloudflare Pages (miễn phí)
 1. **GitHub** – repo Private, nhánh `main`.
