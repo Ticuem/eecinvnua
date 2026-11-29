@@ -30,6 +30,11 @@ Mỗi đoạn chữ có 2 bản `{ vi: "...", en: "..." }` – nhớ sửa cả 
 | `achievements` | Thành tích (web tự sắp xếp mới nhất ở trên). `wide: true` = thẻ nổi bật rộng hết hàng |
 | `events` | Sự kiện – ghi từ **cũ → mới**, thêm sự kiện mới vào **cuối**. Web tự đánh số EVENT và hiển thị mới nhất ở trên |
 
+## Đổi 4 ảnh polaroid ở đầu trang
+Trong `index.html`, tìm `<div class="stack">`: mỗi ảnh là một dòng `<figure class="pol …">` gồm đường dẫn ảnh
+(nên dùng bản `thumb/` cho nhẹ) và chú thích viết tay trong `<figcaption>`. Ảnh `pol--4` nằm trên cùng.
+Chú thích nên ngắn (dưới ~28 ký tự) để không bị cắt trên điện thoại. Sửa xong chạy lại `node tools/prerender.js`.
+
 ## Thêm sự kiện / ảnh mới
 Cần Python 3: `pip install pillow opencv-contrib-python-headless`
 1. Nén ảnh gốc: `python tools/optimize_images.py "<thư-mục-ảnh>"` → chép ảnh đã nén vào

@@ -573,10 +573,6 @@ window.SITE_DATA = {
     "hero.srTitle": { vi: "nói tiếng Anh, kết nối, toả sáng và trưởng thành", en: "speak up, connect, shine and grow" },
     "ev.filterGroup": { vi: "Lọc sự kiện theo năm", en: "Filter events by year" },
     "ev.countLabel": { vi: "{label}, {n} sự kiện", en: "{label}, {n} events" },
-    "ev.statusAll": { vi: "Đang hiện tất cả {n} sự kiện", en: "Showing all {n} events" },
-    "ev.statusYear": { vi: "Đang hiện {n} sự kiện năm {y}", en: "Showing {n} events from {y}" },
-    "ribbon.pause": { vi: "Tạm dừng dải chữ chạy", en: "Pause scrolling text" },
-    "ribbon.play": { vi: "Chạy tiếp dải chữ", en: "Resume scrolling text" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };
