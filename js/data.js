@@ -570,6 +570,8 @@ window.SITE_DATA = {
     "ft.top": { vi: "Lên đầu trang", en: "Back to top" },
     "mail.subject": { vi: "Liên hệ CLB Tiếng Anh EEC", en: "Contact – EEC English Club" },
     "mail.body": { vi: "Chào EEC,\n\n", en: "Hi EEC,\n\n" },
+    "ev.filterGroup": { vi: "Lọc sự kiện theo năm", en: "Filter events by year" },
+    "ev.countLabel": { vi: "{label}, {n} sự kiện", en: "{label}, {n} events" },
     "close": { vi: "Đóng", en: "Close" }
   }
 };

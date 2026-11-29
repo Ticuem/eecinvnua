@@ -496,7 +496,13 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 }
 .filter:hover { border-color: var(--g500); transform: translateY(-2px); }
 .filter.is-active { background: var(--g700); border-color: var(--g700); color: #fff; }
-.filter sup { font-size: 11px; opacity: .7; margin-left: 3px; }
+.filter { display: inline-flex; align-items: center; gap: 8px; }
+.filter__count {
+  display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px;
+  font-size: 12px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums;
+  background: var(--g100); color: var(--g800); transition: background .25s, color .25s;
+}
+.filter.is-active .filter__count { background: rgba(255, 255, 255, .22); color: #fff; }
 
 .ev-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .ev {

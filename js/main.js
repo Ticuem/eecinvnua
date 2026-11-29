@@ -123,7 +123,9 @@
     }));
     $("#filters").innerHTML = items.map(function (it) {
       var on = it.k === currentFilter;
-      return '<button type="button" role="tab" class="filter' + (on ? " is-active" : "") + '" aria-selected="' + on + '" data-filter="' + it.k + '">' + esc(it.label) + "<sup>" + it.n + "</sup></button>";
+      var label = t("ev.countLabel").replace("{label}", it.label).replace("{n}", it.n);
+      return '<button type="button" class="filter' + (on ? " is-active" : "") + '" aria-pressed="' + on + '" aria-label="' + esc(label) + '" data-filter="' + it.k + '">' +
+        '<span class="filter__label">' + esc(it.label) + '</span><span class="filter__count" aria-hidden="true">' + it.n + "</span></button>";
     }).join("");
   }
 
