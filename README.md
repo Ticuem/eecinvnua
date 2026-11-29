@@ -65,7 +65,10 @@ Quên bước 3–5 web vẫn chạy bình thường với người xem, chỉ l
 - Email được lưu dạng `["tên", "tên-miền"]` trong `data.js` để bot quét thư rác không đọc được.
 
 ## Tạm đóng / mở lại web
-- **Đóng:** tạo file `MAINTENANCE` (nội dung tuỳ ý) ở thư mục gốc rồi đẩy lên GitHub → mọi người chỉ thấy trang thông báo `maintenance.html`.
-- **Mở lại:** xoá file `MAINTENANCE` rồi đẩy lên GitHub → web trở lại nguyên vẹn sau ~20 giây.
+**Cách nhanh nhất (bấm nút, làm được trên điện thoại):**
+GitHub → repo → tab **Actions** → **Đóng / mở website** → **Run workflow** → chọn *Đóng web* hoặc *Mở web* → **Run workflow**.
+Khoảng 30 giây sau Cloudflare cập nhật web.
+
+**Cách thủ công:** tạo file `MAINTENANCE` ở thư mục gốc (đóng) / xoá file đó (mở) rồi đẩy lên GitHub.
 
 Xem thử trên máy: mở `index.html`, hoặc trong VS Code cài extension **Live Server** → *Open with Live Server*.
