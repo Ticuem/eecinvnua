@@ -341,12 +341,14 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
 
 /* Ánh sáng nhẹ đi theo chuột (chỉ máy tính có chuột) */
 .cursor-glow {
-  position: fixed; left: 0; top: 0; width: 520px; height: 520px; margin: -260px 0 0 -260px; z-index: 60;
+  position: fixed; left: 0; top: 0; width: 340px; height: 340px; margin: -170px 0 0 -170px; z-index: 0;
   pointer-events: none; border-radius: 50%; opacity: 0; transition: opacity .4s;
-  background: radial-gradient(circle, rgba(255, 196, 92, .2) 0%, rgba(255, 160, 110, .08) 38%, transparent 68%);
+  background: radial-gradient(circle, rgba(255, 192, 86, .27) 0%, rgba(255, 158, 108, .11) 38%, transparent 68%);
   will-change: transform;
 }
 .cursor-glow.is-on { opacity: 1; }
+/* Nội dung (chữ, ảnh, thẻ) nằm TRÊN ánh sáng; ánh sáng chỉ phủ lên nền các mục */
+.container, .ribbon-wrap { position: relative; z-index: 1; }
 @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .cursor-glow { display: none; } }
 
 .stats {
