@@ -65,6 +65,9 @@ section[id], footer[id] { scroll-margin-top: calc(var(--top-h) + 48px); }
   transition-delay: var(--d, 0s);
 }
 .js .reveal.is-in { opacity: 1; transform: none; }
+/* Phần đầu trang: chữ hiện ngay từ khung hình đầu (tốt cho tốc độ/LCP), chỉ giữ hiệu ứng trượt nhẹ */
+.js .hero .reveal { opacity: 1; transform: translateY(14px); }
+.js .hero .reveal.is-in { transform: none; }
 .js .reveal--left { transform: translateX(-40px); }
 .js .reveal--scale { transform: scale(.92); }
 
